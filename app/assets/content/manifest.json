@@ -63,7 +63,8 @@
       "id": "day1-speech-truth-v1",
       "url": "packs/day1/pack.json",
       "sha256": "dev-placeholder",
-      "bytes": 0
+      "bytes": 0,
+      "days": [1]
     }
   ]
 }

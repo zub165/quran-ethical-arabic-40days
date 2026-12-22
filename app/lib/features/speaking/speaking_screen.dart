@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_theme.dart';
-import '../home/home_screen.dart';
+import '../../shared/providers.dart';
+import '../../shared/services/quran_audio_service.dart';
+import '../../shared/widgets/audio_play_button.dart';
 
 class SpeakingScreen extends ConsumerWidget {
   final int day;
@@ -11,6 +13,9 @@ class SpeakingScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final async = ref.watch(speakingDataProvider(day));
+    final recitersAsync = ref.watch(recitersProvider);
+    final selectedReciterId = ref.watch(selectedReciterIdProvider);
+
     return Scaffold(
       appBar: AppBar(title: Text('Speak • Day $day')),
       body: async.when(
@@ -18,19 +23,91 @@ class SpeakingScreen extends ConsumerWidget {
         error: (e, _) =>
             Center(child: Text('Could not load speaking drill: $e')),
         data: (lesson) {
+          final reciters =
+              recitersAsync.valueOrNull ?? QuranAudioService.curatedReciters;
+          final selected = reciters.firstWhere(
+            (r) => r.id == selectedReciterId,
+            orElse: () => reciters.first,
+          );
+          final ayah = lesson.ayahs.isNotEmpty ? lesson.ayahs.first : null;
           return ListView(
             padding: const EdgeInsets.all(16),
             children: [
+              Container(
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  gradient: const LinearGradient(
+                    colors: [Color(0xFFEFF6FF), Color(0xFFF0FDFA)],
+                  ),
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(color: const Color(0xFFBFDBFE)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Text(
+                      'Shadow a Qari',
+                      style: TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    const Text(
+                      'Listen to a real Qari recitation online, then repeat the phrase aloud. Use self-check honestly (ASR comes next).',
+                    ),
+                    const SizedBox(height: 12),
+                    DropdownButtonFormField<int>(
+                      key: ValueKey(selected.id),
+                      // ignore: deprecated_member_use
+                      value: selected.id,
+                      isExpanded: true,
+                      decoration: const InputDecoration(
+                        labelText: 'Qari voice (online)',
+                        border: OutlineInputBorder(),
+                        filled: true,
+                        fillColor: Colors.white,
+                      ),
+                      items: reciters
+                          .map(
+                            (r) => DropdownMenuItem<int>(
+                              value: r.id,
+                              child: Text(
+                                r.label,
+                                overflow: TextOverflow.ellipsis,
+                              ),
+                            ),
+                          )
+                          .toList(),
+                      onChanged: (v) {
+                        if (v != null) {
+                          ref.read(selectedReciterIdProvider.notifier).state =
+                              v;
+                        }
+                      },
+                    ),
+                    if (ayah != null) ...[
+                      const SizedBox(height: 12),
+                      AudioPlayButton(
+                        label:
+                            'Play ayah ${ayah.verseKey} by ${selected.name.split(' ').last}',
+                        urlBuilder: () async => QuranAudioService.everyAyahUrl(
+                          surah: ayah.surah,
+                          ayah: ayah.ayah,
+                          reciterId: selected.id,
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+              const SizedBox(height: 16),
               Text(
-                'Shadow & speak',
-                style: Theme.of(context).textTheme.titleLarge,
+                'Practice phrases',
+                style: Theme.of(context).textTheme.titleLarge
+                    ?.copyWith(fontWeight: FontWeight.w800),
               ),
               const SizedBox(height: 8),
-              const Text(
-                'Listen to the model phrase, then say it aloud. MVP uses self-assessment; '
-                'production adds Arabic ASR (speech_to_text) and pronunciation scoring.',
-              ),
-              const SizedBox(height: 12),
               ...lesson.speakingPhrases.map(
                 (p) => Card(
                   child: Padding(
@@ -52,38 +129,43 @@ class SpeakingScreen extends ConsumerWidget {
                         if (p.transliteration != null)
                           Text(
                             p.transliteration!,
-                            style: const TextStyle(fontStyle: FontStyle.italic),
+                            style: TextStyle(
+                              fontStyle: FontStyle.italic,
+                              color: Colors.grey.shade700,
+                            ),
                           ),
+                        const SizedBox(height: 2),
                         Text(p.translation),
                         const SizedBox(height: 12),
                         Wrap(
                           spacing: 8,
+                          runSpacing: 8,
                           children: [
-                            OutlinedButton.icon(
+                            ActionChip(
+                              avatar: const Icon(Icons.volume_up, size: 18),
+                              label: const Text('Hear model (TTS)'),
                               onPressed: () {
                                 ScaffoldMessenger.of(context).showSnackBar(
                                   const SnackBar(
                                     content: Text(
-                                      'Model audio playback will use just_audio/TTS in the full build.',
+                                      'Phrase TTS uses flutter_tts in full build. Ayah uses real Qari audio above.',
                                     ),
                                   ),
                                 );
                               },
-                              icon: const Icon(Icons.play_arrow),
-                              label: const Text('Play model'),
                             ),
-                            OutlinedButton.icon(
+                            ActionChip(
+                              avatar: const Icon(Icons.mic, size: 18),
+                              label: const Text('Record me'),
                               onPressed: () {
                                 ScaffoldMessenger.of(context).showSnackBar(
                                   const SnackBar(
                                     content: Text(
-                                      'Recording will use speech_to_text / microphone in the full build.',
+                                      'Recording/ASR uses speech_to_text in full build.',
                                     ),
                                   ),
                                 );
                               },
-                              icon: const Icon(Icons.mic),
-                              label: const Text('Record'),
                             ),
                           ],
                         ),
@@ -92,42 +174,10 @@ class SpeakingScreen extends ConsumerWidget {
                   ),
                 ),
               ),
-              const SizedBox(height: 12),
-              Card(
-                child: Padding(
-                  padding: const EdgeInsets.all(16),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        'Self-check',
-                        style: Theme.of(context).textTheme.titleMedium,
-                      ),
-                      const SizedBox(height: 8),
-                      const Text(
-                        'After recording, rate yourself honestly. ASR is a feedback aid, not a gate.',
-                      ),
-                      const SizedBox(height: 8),
-                      Wrap(
-                        spacing: 8,
-                        children: [
-                          ActionChip(
-                            label: const Text('I struggled'),
-                            onPressed: () {},
-                          ),
-                          ActionChip(
-                            label: const Text('Mostly right'),
-                            onPressed: () {},
-                          ),
-                          ActionChip(
-                            label: const Text('Clear & confident'),
-                            onPressed: () {},
-                          ),
-                        ],
-                      ),
-                    ],
-                  ),
-                ),
+              const SizedBox(height: 8),
+              Text(
+                'Voice source: ayah recitation is played from online Qari audio (Quran.com CDN metadata + everyayah.com per-ayah mp3), with selectable reciter. Phrase-level model voice will use device TTS or pre-generated audio in the content pack.',
+                style: TextStyle(fontSize: 12, color: Colors.grey.shade700),
               ),
             ],
           );

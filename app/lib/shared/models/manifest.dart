@@ -64,21 +64,46 @@ class DailyPlan {
   }
 }
 
+class CurriculumPack {
+  final String id;
+  final String url;
+  final List<int> days;
+
+  const CurriculumPack({
+    required this.id,
+    required this.url,
+    required this.days,
+  });
+
+  factory CurriculumPack.fromJson(Map<String, dynamic> json) => CurriculumPack(
+    id: json['id'] as String,
+    url: json['url'] as String,
+    days: (json['days'] as List<dynamic>? ?? []).cast<int>(),
+  );
+
+  String get directory => url.substring(0, url.lastIndexOf('/') + 1);
+}
+
 class CurriculumManifest {
   final String version;
   final String generatedAt;
   final List<SkillDef> skills;
   final List<DailyPlan> dailyPlans;
+  final List<CurriculumPack> packs;
 
   const CurriculumManifest({
     required this.version,
     required this.generatedAt,
     required this.skills,
     required this.dailyPlans,
+    this.packs = const [],
   });
 
   factory CurriculumManifest.fromJson(Map<String, dynamic> json) {
     return CurriculumManifest(
+      packs: (json['packs'] as List<dynamic>? ?? [])
+          .map((e) => CurriculumPack.fromJson(e as Map<String, dynamic>))
+          .toList(),
       version: json['version'] as String,
       generatedAt: json['generatedAt'] as String,
       skills: (json['skills'] as List<dynamic>)

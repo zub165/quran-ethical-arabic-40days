@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_theme.dart';
-import '../home/home_screen.dart';
+import '../../shared/providers.dart';
 
 class WritingScreen extends ConsumerStatefulWidget {
   final int day;
@@ -38,11 +38,12 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
             children: [
               Text(
                 'Trace & copy',
-                style: Theme.of(context).textTheme.titleLarge,
+                style: Theme.of(context).textTheme.titleLarge
+                    ?.copyWith(fontWeight: FontWeight.w800),
               ),
               const SizedBox(height: 8),
               const Text(
-                'Copy these words on paper or type them. Web/mobile handwriting recognition is added in Phase 3.',
+                'Copy these words on paper or type them. Mobile handwriting recognition (ML Kit) and web stroke matching come next.',
               ),
               const SizedBox(height: 12),
               Wrap(
@@ -52,7 +53,7 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
                     .map(
                       (w) => Card(
                         child: Padding(
-                          padding: const EdgeInsets.all(12),
+                          padding: const EdgeInsets.all(14),
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
                             children: [
@@ -82,7 +83,8 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
               const SizedBox(height: 24),
               Text(
                 'Write a sentence',
-                style: Theme.of(context).textTheme.titleLarge,
+                style: Theme.of(context).textTheme.titleLarge
+                    ?.copyWith(fontWeight: FontWeight.w800),
               ),
               const SizedBox(height: 8),
               Text(lesson.sentencePrompt),
@@ -97,6 +99,7 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
                     border: OutlineInputBorder(),
                     hintText: 'اكتب هنا...',
                   ),
+                  onChanged: (_) => setState(() {}),
                 ),
               ),
               const SizedBox(height: 12),
@@ -110,7 +113,7 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
                   ),
                   const SizedBox(width: 12),
                   Text(
-                    '${_sentenceController.text.trim().split(RegExp(r"\s+")).where((s) => s.isNotEmpty).length} words',
+                    '${_sentenceController.text.trim().split(RegExp(r"\\s+")).where((s) => s.isNotEmpty).length} words',
                   ),
                 ],
               ),
@@ -140,16 +143,6 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
                   ),
                 ),
               ],
-              const SizedBox(height: 24),
-              const Card(
-                child: Padding(
-                  padding: EdgeInsets.all(16),
-                  child: Text(
-                    'MVP note: this is self-checked writing. Production adds stroke tracing, '
-                    'ML Kit digital ink recognition on Android/iOS, and a canvas stroke matcher on web.',
-                  ),
-                ),
-              ),
             ],
           );
         },
@@ -166,6 +159,5 @@ final writingDataProvider = FutureProvider.family((ref, int day) async {
       .map((id) => svc.wordById(id))
       .whereType<dynamic>()
       .toList();
-  // cast back safely
   return (lesson, traceWords.cast());
 });

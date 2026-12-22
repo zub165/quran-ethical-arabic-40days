@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_theme.dart';
 import '../../shared/models/word_entry.dart';
-import '../home/home_screen.dart';
+import '../../shared/providers.dart';
 
 /// MVP review: local in-memory queue with self-rating.
 /// Production: persist FSRS Card state in Drift and schedule by due date.
@@ -184,7 +184,7 @@ class _RateButton extends StatelessWidget {
         padding: const EdgeInsets.symmetric(vertical: 14),
       ),
       onPressed: onTap,
-      child: Text(label),
+      child: Text(label, style: const TextStyle(fontSize: 12)),
     );
   }
 }

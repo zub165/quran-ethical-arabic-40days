@@ -1,77 +1,94 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter/services.dart';
 
 import '../models/lesson.dart';
 import '../models/manifest.dart';
 import '../models/word_entry.dart';
 
-/// Loads versioned curriculum content.
-///
-/// MVP: bundled assets. Production: swap to remote manifest fetch + local cache
-/// (Drift) behind the same interface.
+/// Loads bundled curriculum packs listed in the manifest.
+/// Pack URLs currently identify asset directories.
 class ContentService {
+  final AssetBundle _bundle;
+  ContentService({AssetBundle? bundle}) : _bundle = bundle ?? rootBundle;
+
   CurriculumManifest? _manifest;
   final Map<int, DailyLesson> _lessonCache = {};
+  final Map<String, List<WordEntry>> _packCache = {};
   final Map<String, WordEntry> _wordIndex = {};
 
   Future<CurriculumManifest> loadManifest() async {
     if (_manifest != null) return _manifest!;
-    final raw = await rootBundle.loadString('assets/content/manifest.json');
-    _manifest = CurriculumManifest.fromJson(
-      json.decode(raw) as Map<String, dynamic>,
+    final raw = await _bundle.loadString('assets/content/manifest.json');
+    return _manifest = CurriculumManifest.fromJson(
+      jsonDecode(raw) as Map<String, dynamic>,
     );
-    return _manifest!;
+  }
+
+  Future<CurriculumPack> _packForDay(int day) async {
+    final manifest = await loadManifest();
+    for (final pack in manifest.packs) {
+      if (pack.days.contains(day)) return pack;
+    }
+    // Older manifests with one pack can still be read.
+    if (manifest.packs.length == 1 &&
+        manifest.packs.first.days.isEmpty &&
+        manifest.dailyPlans.any((plan) => plan.day == day)) {
+      return manifest.packs.first;
+    }
+    throw StateError('No content pack for day $day');
   }
 
   Future<List<WordEntry>> loadPackWords(String packId) async {
-    // MVP maps pack id to bundled asset path. Remote version would use pack.url.
-    final path = 'assets/content/packs/day1/words.json';
-    final raw = await rootBundle.loadString(path);
-    final list = (json.decode(raw) as List<dynamic>)
+    if (_packCache.containsKey(packId)) return _packCache[packId]!;
+    final manifest = await loadManifest();
+    final pack = manifest.packs.firstWhere(
+      (p) => p.id == packId,
+      orElse: () => throw StateError('Unknown content pack $packId'),
+    );
+    final raw = await _bundle.loadString(
+      'assets/content/${pack.directory}words.json',
+    );
+    final words = (jsonDecode(raw) as List<dynamic>)
         .map((e) => WordEntry.fromJson(e as Map<String, dynamic>))
         .toList();
-    for (final w in list) {
-      _wordIndex[w.id] = w;
+    for (final word in words) {
+      _wordIndex[word.id] = word;
     }
-    return list;
+    return _packCache[packId] = List.unmodifiable(words);
   }
 
   Future<DailyLesson> loadLesson(int day) async {
     if (_lessonCache.containsKey(day)) return _lessonCache[day]!;
-    final path = 'assets/content/packs/day1/lesson_day$day.json';
-    final raw = await rootBundle.loadString(path);
-    final lesson = DailyLesson.fromJson(
-      json.decode(raw) as Map<String, dynamic>,
+    final pack = await _packForDay(day);
+    final raw = await _bundle.loadString(
+      'assets/content/${pack.directory}lesson_day$day.json',
     );
-    _lessonCache[day] = lesson;
-    // Ensure words are indexed.
-    if (_wordIndex.isEmpty) {
-      await loadPackWords('day1-speech-truth-v1');
+    final lesson = DailyLesson.fromJson(
+      jsonDecode(raw) as Map<String, dynamic>,
+    );
+    if (lesson.day != day) throw StateError('Lesson day does not match $day');
+    await loadPackWords(pack.id);
+    final missing = lesson.wordIds.where((id) => !_wordIndex.containsKey(id));
+    if (missing.isNotEmpty) {
+      throw StateError('Missing words: ${missing.join(', ')}');
     }
-    return lesson;
+    return _lessonCache[day] = lesson;
   }
 
   WordEntry? wordById(String id) => _wordIndex[id];
 
-  List<WordEntry> wordsForLesson(DailyLesson lesson) {
-    return lesson.wordIds
-        .map((id) => _wordIndex[id])
-        .whereType<WordEntry>()
-        .toList();
-  }
+  List<WordEntry> wordsForLesson(DailyLesson lesson) => lesson.wordIds
+      .map((id) => _wordIndex[id])
+      .whereType<WordEntry>()
+      .toList();
 
   Future<
     ({CurriculumManifest manifest, DailyLesson lesson, List<WordEntry> words})
   >
   loadDay(int day) async {
     final manifest = await loadManifest();
-    final words = await loadPackWords('day1-speech-truth-v1');
     final lesson = await loadLesson(day);
-    // Ensure index is complete.
-    for (final w in words) {
-      _wordIndex[w.id] = w;
-    }
     return (manifest: manifest, lesson: lesson, words: wordsForLesson(lesson));
   }
 }
