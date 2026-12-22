@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://quranethical.app/schema/manifest.schema.json",
+  "title": "CurriculumManifest",
+  "type": "object",
+  "required": ["version", "generatedAt", "skills", "dailyPlans", "packs"],
+  "properties": {
+    "version": { "type": "string", "description": "Semver-like content version, e.g. 2026.1.0" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "minAppVersion": { "type": "string" },
+    "defaultLocale": { "type": "string", "default": "en" },
+    "skills": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/skill" }
+    },
+    "dailyPlans": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/dailyPlan" }
+    },
+    "packs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/packRef" }
+    }
+  },
+  "$defs": {
+    "skill": {
+      "type": "object",
+      "required": ["id", "title", "prerequisites", "mastery"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "prerequisites": { "type": "array", "items": { "type": "string" } },
+        "mastery": {
+          "type": "object",
+          "required": ["type", "target"],
+          "properties": {
+            "type": { "enum": ["accuracy", "retention", "rubric", "count"] },
+            "target": { "type": "number" },
+            "samples": { "type": "integer" }
+          }
+        }
+      }
+    },
+    "dailyPlan": {
+      "type": "object",
+      "required": ["day", "theme", "skillIds", "wordIds", "ayahRefs", "output"],
+      "properties": {
+        "day": { "type": "integer", "minimum": 1, "maximum": 40 },
+        "theme": { "type": "string" },
+        "skillIds": { "type": "array", "items": { "type": "string" } },
+        "wordIds": { "type": "array", "items": { "type": "string" } },
+        "ayahRefs": { "type": "array", "items": { "type": "string" }, "description": "verse_key like 2:42" },
+        "output": { "type": "string" },
+        "newWordCount": { "type": "integer" },
+        "reviewTarget": { "type": "integer" }
+      }
+    },
+    "packRef": {
+      "type": "object",
+      "required": ["id", "url", "sha256", "bytes"],
+      "properties": {
+        "id": { "type": "string" },
+        "url": { "type": "string" },
+        "sha256": { "type": "string" },
+        "bytes": { "type": "integer" }
+      }
+    }
+  }
+}

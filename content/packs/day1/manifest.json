@@ -1,0 +1,69 @@
+{
+  "version": "2026.1.0-dev",
+  "generatedAt": "2026-12-22T00:00:00Z",
+  "minAppVersion": "1.0.0",
+  "defaultLocale": "en",
+  "skills": [
+    {
+      "id": "script.letters",
+      "title": "Recognize Arabic letters",
+      "description": "Identify Arabic letters in isolation and in words.",
+      "prerequisites": [],
+      "mastery": { "type": "accuracy", "target": 0.85, "samples": 20 }
+    },
+    {
+      "id": "script.harakat",
+      "title": "Read short vowels (harakat)",
+      "description": "Read fatha, kasra, damma, sukun, and shadda on short words.",
+      "prerequisites": ["script.letters"],
+      "mastery": { "type": "accuracy", "target": 0.85, "samples": 20 }
+    },
+    {
+      "id": "vocab.recognition",
+      "title": "Recognize Quranic lemmas in context",
+      "description": "Recognize high-frequency Quranic words in ayah context.",
+      "prerequisites": ["script.harakat"],
+      "mastery": { "type": "retention", "target": 0.8 }
+    },
+    {
+      "id": "writing.core",
+      "title": "Write core ethical words",
+      "description": "Trace and write core words and short ethical sentences.",
+      "prerequisites": ["script.harakat"],
+      "mastery": { "type": "rubric", "target": 0.7 }
+    },
+    {
+      "id": "speaking.guided",
+      "title": "Speak guided fusha phrases",
+      "description": "Shadow and speak guided ethical phrases in clear fusha.",
+      "prerequisites": ["vocab.recognition"],
+      "mastery": { "type": "rubric", "target": 0.7 }
+    }
+  ],
+  "dailyPlans": [
+    {
+      "day": 1,
+      "theme": "Speech ethics and truth",
+      "skillIds": ["script.letters", "script.harakat", "vocab.recognition"],
+      "wordIds": [
+        "w_qala", "w_qawl", "w_haqq", "w_sadaqa", "w_kadhiba",
+        "w_lisan", "w_kalima", "w_sami3a", "w_alima", "w_shahida",
+        "w_aya", "w_kitab", "w_nas", "w_rabb", "w_rahim",
+        "w_adl", "w_ameen", "w_hikma", "w_nur", "w_huda",
+        "w_yaqool", "w_samee3", "w_aleem", "w_khabir", "w_baseer"
+      ],
+      "ayahRefs": ["33:70"],
+      "output": "Read 20 words; speak 3 guided phrases",
+      "newWordCount": 25,
+      "reviewTarget": 0
+    }
+  ],
+  "packs": [
+    {
+      "id": "day1-speech-truth-v1",
+      "url": "packs/day1/pack.json",
+      "sha256": "dev-placeholder",
+      "bytes": 0
+    }
+  ]
+}

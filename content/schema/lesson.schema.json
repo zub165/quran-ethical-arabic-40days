@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://quranethical.app/schema/lesson.schema.json",
+  "title": "DailyLesson",
+  "type": "object",
+  "required": ["day", "theme", "skillIds", "wordIds", "ayahs", "writing", "speaking", "reviewed"],
+  "properties": {
+    "day": { "type": "integer", "minimum": 1, "maximum": 40 },
+    "theme": { "type": "string" },
+    "title": { "type": "string" },
+    "skillIds": { "type": "array", "items": { "type": "string" } },
+    "wordIds": { "type": "array", "items": { "type": "string" } },
+    "ayahs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["verseKey", "textUthmani", "translation", "words"],
+        "properties": {
+          "verseKey": { "type": "string" },
+          "surah": { "type": "integer" },
+          "ayah": { "type": "integer" },
+          "textUthmani": { "type": "string" },
+          "textImlaei": { "type": "string" },
+          "translation": { "type": "string" },
+          "audio": { "type": "string" },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["position", "textUthmani", "gloss"],
+              "properties": {
+                "position": { "type": "integer" },
+                "wordId": { "type": "string", "description": "Links to WordEntry.id when this token is a target lemma" },
+                "textUthmani": { "type": "string" },
+                "textImlaei": { "type": "string" },
+                "transliteration": { "type": "string" },
+                "gloss": { "type": "string" },
+                "root": { "type": "string" },
+                "lemma": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "writing": {
+      "type": "object",
+      "properties": {
+        "traceWordIds": { "type": "array", "items": { "type": "string" } },
+        "sentencePrompt": { "type": "string" },
+        "modelSentence": { "type": "string" }
+      }
+    },
+    "speaking": {
+      "type": "object",
+      "properties": {
+        "phrases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["arabic", "translation"],
+            "properties": {
+              "arabic": { "type": "string" },
+              "transliteration": { "type": "string" },
+              "translation": { "type": "string" },
+              "audio": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "reviewed": { "type": "boolean" }
+  }
+}

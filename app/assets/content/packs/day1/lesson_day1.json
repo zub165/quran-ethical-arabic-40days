@@ -1,0 +1,62 @@
+{
+  "day": 1,
+  "theme": "Speech ethics and truth",
+  "title": "Speak a Straight Word",
+  "skillIds": ["script.letters", "script.harakat", "vocab.recognition", "speaking.guided"],
+  "wordIds": [
+    "w_qala", "w_qawl", "w_haqq", "w_sadaqa", "w_kadhiba",
+    "w_lisan", "w_kalima", "w_sami3a", "w_alima", "w_shahida",
+    "w_aya", "w_kitab", "w_nas", "w_rabb", "w_rahim",
+    "w_adl", "w_ameen", "w_hikma", "w_nur", "w_huda",
+    "w_yaqool", "w_samee3", "w_aleem", "w_khabir", "w_baseer"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "33:70",
+      "surah": 33,
+      "ayah": 70,
+      "textUthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًۭا سَدِيدًۭا",
+      "textImlaei": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا",
+      "translation": "O you who believe! Be mindful of Allah, and speak words that are right and straight.",
+      "audio": "audio/ayah/33_70.mp3",
+      "words": [
+        { "position": 1, "wordId": null, "textUthmani": "يَـٰٓأَيُّهَا", "textImlaei": "يا أيها", "transliteration": "ya ayyuha", "gloss": "O" },
+        { "position": 2, "wordId": null, "textUthmani": "ٱلَّذِينَ", "textImlaei": "الذين", "transliteration": "alladhina", "gloss": "those who" },
+        { "position": 3, "wordId": null, "textUthmani": "ءَامَنُوا۟", "textImlaei": "آمنوا", "transliteration": "amanu", "gloss": "believed" },
+        { "position": 4, "wordId": null, "textUthmani": "ٱتَّقُوا۟", "textImlaei": "اتقوا", "transliteration": "ittaqu", "gloss": "be mindful of" },
+        { "position": 5, "wordId": null, "textUthmani": "ٱللَّهَ", "textImlaei": "الله", "transliteration": "Allaha", "gloss": "Allah" },
+        { "position": 6, "wordId": "w_qala", "textUthmani": "وَقُولُوا۟", "textImlaei": "وقولوا", "transliteration": "wa qulu", "gloss": "and say", "root": "ق و ل", "lemma": "قَالَ" },
+        { "position": 7, "wordId": "w_qawl", "textUthmani": "قَوْلًۭا", "textImlaei": "قولا", "transliteration": "qawlan", "gloss": "a word/speech", "root": "ق و ل", "lemma": "قَوْل" },
+        { "position": 8, "wordId": null, "textUthmani": "سَدِيدًۭا", "textImlaei": "سديدا", "transliteration": "sadidan", "gloss": "right/straight" }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": ["w_qawl", "w_haqq", "w_sadaqa", "w_ameen", "w_kalima"],
+    "sentencePrompt": "Write a short sentence using قَوْل or حَقّ.",
+    "modelSentence": "قَوْلِي حَقٌّ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "أَقُولُ الْحَقَّ.",
+        "transliteration": "aqulu al-haqqa",
+        "translation": "I speak the truth.",
+        "audio": "audio/phrases/day1_p1.mp3"
+      },
+      {
+        "arabic": "قَوْلِي سَدِيدٌ.",
+        "transliteration": "qawli sadidun",
+        "translation": "My speech is straight/right.",
+        "audio": "audio/phrases/day1_p2.mp3"
+      },
+      {
+        "arabic": "أَنَا أَمِينٌ فِي كَلَامِي.",
+        "transliteration": "ana ameenun fi kalami",
+        "translation": "I am trustworthy in my speech.",
+        "audio": "audio/phrases/day1_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

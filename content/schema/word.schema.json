@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://quranethical.app/schema/word.schema.json",
+  "title": "WordEntry",
+  "type": "object",
+  "required": [
+    "id", "lemma", "root", "pattern", "pos", "ethicsTheme",
+    "frequencyRank", "gloss", "simpleMeaning", "reviewed"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "lemma": { "type": "string", "description": "Arabic lemma (Uthmani/standard Arabic script)" },
+    "lemmaImlaei": { "type": "string" },
+    "root": { "type": "string", "description": "Space-separated root letters, e.g. ر ح م" },
+    "pattern": { "type": "string", "description": "Morphological pattern, e.g. فَعِيل" },
+    "pos": { "enum": ["noun", "verb", "adjective", "particle", "pronoun", "phrase", "other"] },
+    "ethicsTheme": { "type": "string" },
+    "frequencyRank": { "type": "integer", "minimum": 1 },
+    "quranRefs": { "type": "array", "items": { "type": "string" } },
+    "gloss": { "type": "string", "description": "Short English gloss" },
+    "simpleMeaning": { "type": "string", "description": "Learner-friendly meaning" },
+    "note": { "type": "string", "description": "Ethics/language note; must be scholar-reviewed before publish" },
+    "audio": { "type": "string", "description": "Relative path or URL to audio" },
+    "writingModel": { "type": "string", "description": "Text to trace/write" },
+    "speakPrompt": { "type": "string", "description": "Guided speaking prompt containing/using the word" },
+    "exampleSentence": { "type": "string" },
+    "exampleSentenceTranslit": { "type": "string" },
+    "exampleSentenceGloss": { "type": "string" },
+    "productionTier": { "enum": ["recognition", "production"], "default": "recognition" },
+    "reviewed": { "type": "boolean", "description": "Must be true before publishing to learners" },
+    "reviewedBy": { "type": "string" },
+    "reviewedAt": { "type": "string", "format": "date" }
+  }
+}
