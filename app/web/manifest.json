@@ -1,11 +1,11 @@
 {
-    "name": "quran_ethical_arabic",
-    "short_name": "quran_ethical_arabic",
+    "name": "Quranic Arabic in 40 Days",
+    "short_name": "Quranic 40 Days",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0F766E",
+    "theme_color": "#0F766E",
+    "description": "Learn 1000 Quranic Arabic words in 40 days through ethics-focused reading, writing, and speaking practice.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
