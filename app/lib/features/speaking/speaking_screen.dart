@@ -70,7 +70,7 @@ class _SpeakingScreenState extends ConsumerState<SpeakingScreen> {
               recitersAsync.valueOrNull ?? QuranAudioService.curatedReciters;
           final selected = reciters.firstWhere(
             (r) => r.id == selectedReciterId,
-            orElse: () => reciters.first,
+            orElse: () => QuranAudioService.reciterById(selectedReciterId),
           );
           final ayah = lesson.ayahs.isNotEmpty ? lesson.ayahs.first : null;
           return ListView(
@@ -100,44 +100,28 @@ class _SpeakingScreenState extends ConsumerState<SpeakingScreen> {
                       'Listen to the ayah, then repeat it slowly. Practice phrases use the device Arabic voice.',
                     ),
                     const SizedBox(height: 12),
-                    DropdownButtonFormField<int>(
-                      key: ValueKey(selected.id),
-                      // ignore: deprecated_member_use
-                      value: selected.id,
-                      isExpanded: true,
-                      decoration: const InputDecoration(
-                        labelText: 'Qari voice (online)',
-                        border: OutlineInputBorder(),
-                        filled: true,
-                        fillColor: Colors.white,
-                      ),
-                      items: reciters
-                          .map(
-                            (r) => DropdownMenuItem<int>(
-                              value: r.id,
-                              child: Text(
-                                r.label,
-                                overflow: TextOverflow.ellipsis,
-                              ),
-                            ),
-                          )
-                          .toList(),
-                      onChanged: (v) {
-                        if (v != null) {
-                          ref.read(selectedReciterIdProvider.notifier).state =
-                              v;
-                        }
-                      },
+                    ListTile(
+                      contentPadding: EdgeInsets.zero,
+                      leading: const Icon(Icons.record_voice_over),
+                      title: Text(selected.label),
+                      subtitle: const Text('Change the Qari in Settings'),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap: () => context.go('/settings'),
                     ),
                     if (ayah != null) ...[
                       const SizedBox(height: 12),
                       AudioPlayButton(
-                        label: 'Play ayah ${ayah.verseKey}',
-                        urlBuilder: () async => QuranAudioService.everyAyahUrl(
-                          surah: ayah.surah,
-                          ayah: ayah.ayah,
-                          reciterId: selected.id,
+                        key: ValueKey(
+                          'speak-${ayah.verseKey}-${selected.id}',
                         ),
+                        label: 'Play ayah ${ayah.verseKey}',
+                        urlBuilder: () => ref
+                            .read(quranAudioServiceProvider)
+                            .fetchVerseAudioUrl(
+                              reciterId: selected.id,
+                              surah: ayah.surah,
+                              ayah: ayah.ayah,
+                            ),
                       ),
                     ],
                   ],

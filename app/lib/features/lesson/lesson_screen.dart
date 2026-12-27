@@ -126,20 +126,49 @@ class LessonScreen extends ConsumerWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              _ReciterDropdown(),
-                              const SizedBox(height: 10),
+                              Consumer(
+                                builder: (context, ref, _) {
+                                  final reciterId = ref.watch(
+                                    selectedReciterIdProvider,
+                                  );
+                                  final reciter = QuranAudioService.reciterById(
+                                    reciterId,
+                                  );
+                                  return ListTile(
+                                    contentPadding: EdgeInsets.zero,
+                                    leading: const Icon(Icons.record_voice_over),
+                                    title: Text(reciter.label),
+                                    subtitle: const Text(
+                                      'Change the Qari in Settings',
+                                    ),
+                                    trailing: const Icon(
+                                      Icons.chevron_right_rounded,
+                                    ),
+                                    onTap: () => context.go('/settings'),
+                                  );
+                                },
+                              ),
                               if (lesson.ayahs.isNotEmpty)
-                                AudioPlayButton(
-                                  label:
-                                      'Play ayah ${lesson.ayahs.first.verseKey}',
-                                  urlBuilder: () async =>
-                                      QuranAudioService.everyAyahUrl(
-                                        surah: lesson.ayahs.first.surah,
-                                        ayah: lesson.ayahs.first.ayah,
-                                        reciterId: ref.read(
-                                          selectedReciterIdProvider,
-                                        ),
+                                Consumer(
+                                  builder: (context, ref, _) {
+                                    final reciterId = ref.watch(
+                                      selectedReciterIdProvider,
+                                    );
+                                    return AudioPlayButton(
+                                      key: ValueKey(
+                                        'lesson-${lesson.ayahs.first.verseKey}-$reciterId',
                                       ),
+                                      label:
+                                          'Play ayah ${lesson.ayahs.first.verseKey}',
+                                      urlBuilder: () => ref
+                                          .read(quranAudioServiceProvider)
+                                          .fetchVerseAudioUrl(
+                                            reciterId: reciterId,
+                                            surah: lesson.ayahs.first.surah,
+                                            ayah: lesson.ayahs.first.ayah,
+                                          ),
+                                    );
+                                  },
                                 ),
                               const SizedBox(height: 6),
                               Text(
@@ -724,48 +753,14 @@ class _AyahPlayButton extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final reciterId = ref.watch(selectedReciterIdProvider);
     return AudioPlayButton(
+      key: ValueKey('ayah-$surah-$ayah-$reciterId'),
       compact: true,
       label: 'Play',
-      urlBuilder: () async => QuranAudioService.everyAyahUrl(
+      urlBuilder: () => ref.read(quranAudioServiceProvider).fetchVerseAudioUrl(
+        reciterId: reciterId,
         surah: surah,
         ayah: ayah,
-        reciterId: reciterId,
       ),
-    );
-  }
-}
-
-class _ReciterDropdown extends ConsumerWidget {
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final recitersAsync = ref.watch(recitersProvider);
-    final selectedId = ref.watch(selectedReciterIdProvider);
-    final reciters =
-        recitersAsync.valueOrNull ?? QuranAudioService.curatedReciters;
-    final selected = reciters.firstWhere(
-      (r) => r.id == selectedId,
-      orElse: () => reciters.first,
-    );
-    return DropdownButtonFormField<int>(
-      key: ValueKey(selected.id),
-      // ignore: deprecated_member_use
-      value: selected.id,
-      isExpanded: true,
-      decoration: const InputDecoration(
-        labelText: 'Qari (reciter)',
-        border: OutlineInputBorder(),
-      ),
-      items: reciters
-          .map(
-            (r) => DropdownMenuItem<int>(
-              value: r.id,
-              child: Text(r.label, overflow: TextOverflow.ellipsis),
-            ),
-          )
-          .toList(),
-      onChanged: (v) {
-        if (v != null) ref.read(selectedReciterIdProvider.notifier).state = v;
-      },
     );
   }
 }

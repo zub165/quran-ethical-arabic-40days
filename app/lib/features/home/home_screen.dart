@@ -199,18 +199,30 @@ class _HomeSkeleton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Column(
-      children: [
-        LinearProgressIndicator(minHeight: 3),
-        Expanded(
-          child: Center(
-            child: Padding(
-              padding: EdgeInsets.all(24),
-              child: Text('Loading your 40-day path…'),
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Quranic Arabic'),
+        actions: [
+          IconButton(
+            tooltip: 'Settings',
+            onPressed: () => context.go('/settings'),
+            icon: const Icon(Icons.settings_outlined),
+          ),
+        ],
+      ),
+      body: const Column(
+        children: [
+          LinearProgressIndicator(minHeight: 3),
+          Expanded(
+            child: Center(
+              child: Padding(
+                padding: EdgeInsets.all(24),
+                child: Text('Loading your 40-day path…'),
+              ),
             ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }

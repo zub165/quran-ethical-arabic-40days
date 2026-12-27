@@ -137,15 +137,20 @@ class ProgressService extends ChangeNotifier {
   bool get loaded => _loaded;
 
   Future<void> load() async {
-    final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString(_key);
-    if (raw != null && raw.isNotEmpty) {
-      _state = LearnerProgress.fromJson(
-        jsonDecode(raw) as Map<String, dynamic>,
-      );
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final raw = prefs.getString(_key);
+      if (raw != null && raw.isNotEmpty) {
+        _state = LearnerProgress.fromJson(
+          jsonDecode(raw) as Map<String, dynamic>,
+        );
+      }
+    } catch (_) {
+      _state = const LearnerProgress();
+    } finally {
+      _loaded = true;
+      notifyListeners();
     }
-    _loaded = true;
-    notifyListeners();
   }
 
   Future<void> _save() async {

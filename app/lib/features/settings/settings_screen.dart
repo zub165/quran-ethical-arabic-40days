@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../shared/providers.dart';
+import '../../shared/services/quran_audio_service.dart';
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -10,6 +11,15 @@ class SettingsScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
+    final recitersAsync = ref.watch(recitersProvider);
+    final selectedId = ref.watch(selectedReciterIdProvider);
+    final reciters =
+        recitersAsync.valueOrNull ?? QuranAudioService.curatedReciters;
+    final selected = reciters.firstWhere(
+      (r) => r.id == selectedId,
+      orElse: () => QuranAudioService.reciterById(selectedId),
+    );
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('Settings'),
@@ -21,6 +31,58 @@ class SettingsScreen extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          const Text(
+            'Qari',
+            style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
+          ),
+          const SizedBox(height: 8),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  DropdownButtonFormField<int>(
+                    key: ValueKey(selected.id),
+                    // ignore: deprecated_member_use
+                    value: selected.id,
+                    isExpanded: true,
+                    decoration: const InputDecoration(
+                      labelText: 'Qari (reciter)',
+                      border: OutlineInputBorder(),
+                    ),
+                    items: reciters
+                        .map(
+                          (r) => DropdownMenuItem<int>(
+                            value: r.id,
+                            child: Text(
+                              r.label,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ),
+                        )
+                        .toList(),
+                    onChanged: (v) {
+                      if (v != null) {
+                        ref.read(appSettingsProvider).setReciterId(v);
+                      }
+                    },
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    'Lesson and speaking audio use this Qari. Current: ${selected.label}.',
+                    style: TextStyle(color: Colors.grey.shade700, height: 1.35),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 16),
+          const Text(
+            'Progress',
+            style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
+          ),
+          const SizedBox(height: 8),
           Card(
             child: ListTile(
               title: const Text('Days completed'),
@@ -36,10 +98,12 @@ class SettingsScreen extends ConsumerWidget {
           Card(
             child: ListTile(
               title: const Text('Words remembered well'),
-              subtitle: Text('${progress.wordsStrong} of ${progress.wordsRated} reviewed'),
+              subtitle: Text(
+                '${progress.wordsStrong} of ${progress.wordsRated} reviewed',
+              ),
             ),
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 16),
           const Text(
             'How this course works',
             style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
@@ -54,9 +118,9 @@ class SettingsScreen extends ConsumerWidget {
               final ok = await showDialog<bool>(
                 context: context,
                 builder: (context) => AlertDialog(
-                  title: const Text('Reset progress?'),
+                  title: const Text('Delete local data?'),
                   content: const Text(
-                    'This clears completed days, ratings, and streak on this device.',
+                    'This clears completed days, ratings, streak, and the saved Qari on this device.',
                   ),
                   actions: [
                     TextButton(
@@ -65,16 +129,17 @@ class SettingsScreen extends ConsumerWidget {
                     ),
                     FilledButton(
                       onPressed: () => Navigator.pop(context, true),
-                      child: const Text('Reset'),
+                      child: const Text('Delete'),
                     ),
                   ],
                 ),
               );
               if (ok == true) {
                 await ref.read(progressServiceProvider).reset();
+                await ref.read(appSettingsProvider).setReciterId(7);
               }
             },
-            child: const Text('Reset local progress'),
+            child: const Text('Delete local data'),
           ),
         ],
       ),
