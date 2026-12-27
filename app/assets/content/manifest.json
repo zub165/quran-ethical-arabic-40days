@@ -1,6 +1,6 @@
 {
-  "version": "2026.1.0-dev",
-  "generatedAt": "2026-12-22T00:00:00Z",
+  "version": "2026.2.0",
+  "generatedAt": "2026-12-27T00:00:00Z",
   "minAppVersion": "1.0.0",
   "defaultLocale": "en",
   "skills": [
@@ -9,62 +9,1793 @@
       "title": "Recognize Arabic letters",
       "description": "Identify Arabic letters in isolation and in words.",
       "prerequisites": [],
-      "mastery": { "type": "accuracy", "target": 0.85, "samples": 20 }
+      "mastery": {
+        "type": "accuracy",
+        "target": 0.85,
+        "samples": 20
+      }
     },
     {
       "id": "script.harakat",
       "title": "Read short vowels (harakat)",
       "description": "Read fatha, kasra, damma, sukun, and shadda on short words.",
-      "prerequisites": ["script.letters"],
-      "mastery": { "type": "accuracy", "target": 0.85, "samples": 20 }
+      "prerequisites": [
+        "script.letters"
+      ],
+      "mastery": {
+        "type": "accuracy",
+        "target": 0.85,
+        "samples": 20
+      }
     },
     {
       "id": "vocab.recognition",
       "title": "Recognize Quranic lemmas in context",
       "description": "Recognize high-frequency Quranic words in ayah context.",
-      "prerequisites": ["script.harakat"],
-      "mastery": { "type": "retention", "target": 0.8 }
+      "prerequisites": [
+        "script.harakat"
+      ],
+      "mastery": {
+        "type": "retention",
+        "target": 0.8
+      }
     },
     {
       "id": "writing.core",
       "title": "Write core ethical words",
       "description": "Trace and write core words and short ethical sentences.",
-      "prerequisites": ["script.harakat"],
-      "mastery": { "type": "rubric", "target": 0.7 }
+      "prerequisites": [
+        "script.harakat"
+      ],
+      "mastery": {
+        "type": "rubric",
+        "target": 0.7
+      }
     },
     {
       "id": "speaking.guided",
       "title": "Speak guided fusha phrases",
       "description": "Shadow and speak guided ethical phrases in clear fusha.",
-      "prerequisites": ["vocab.recognition"],
-      "mastery": { "type": "rubric", "target": 0.7 }
+      "prerequisites": [
+        "vocab.recognition"
+      ],
+      "mastery": {
+        "type": "rubric",
+        "target": 0.7
+      }
     }
   ],
   "dailyPlans": [
     {
       "day": 1,
       "theme": "Speech ethics and truth",
-      "skillIds": ["script.letters", "script.harakat", "vocab.recognition"],
-      "wordIds": [
-        "w_qala", "w_qawl", "w_haqq", "w_sadaqa", "w_kadhiba",
-        "w_lisan", "w_kalima", "w_sami3a", "w_alima", "w_shahida",
-        "w_aya", "w_kitab", "w_nas", "w_rabb", "w_rahim",
-        "w_adl", "w_ameen", "w_hikma", "w_nur", "w_huda",
-        "w_yaqool", "w_samee3", "w_aleem", "w_khabir", "w_baseer"
+      "skillIds": [
+        "script.letters",
+        "script.harakat",
+        "vocab.recognition",
+        "speaking.guided"
       ],
-      "ayahRefs": ["33:70"],
-      "output": "Read 20 words; speak 3 guided phrases",
+      "wordIds": [
+        "w_qala",
+        "w_qawl",
+        "w_haqq",
+        "w_sadaqa",
+        "w_kadhiba",
+        "w_lisan",
+        "w_kalima",
+        "w_sami3a",
+        "w_alima",
+        "w_shahida",
+        "w_aya",
+        "w_kitab",
+        "w_nas",
+        "w_rabb",
+        "w_rahim",
+        "w_adl",
+        "w_ameen",
+        "w_hikma",
+        "w_nur",
+        "w_huda",
+        "w_yaqool",
+        "w_samee3",
+        "w_aleem",
+        "w_khabir",
+        "w_baseer"
+      ],
+      "ayahRefs": [
+        "33:70"
+      ],
+      "output": "Read 25 words; speak 3 guided phrases",
       "newWordCount": 25,
       "reviewTarget": 0
+    },
+    {
+      "day": 2,
+      "theme": "Speech ethics and truth",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_labasa",
+        "w_batil",
+        "w_katama",
+        "w_antum",
+        "w_ta3lamun",
+        "w_sadiq",
+        "w_sidq",
+        "w_ifk",
+        "w_kadhib",
+        "w_shahada",
+        "w_bayan",
+        "w_naba",
+        "w_khabar",
+        "w_hadith",
+        "w_nida",
+        "w_dua",
+        "w_salam",
+        "w_tahiyya",
+        "w_jawab",
+        "w_sual",
+        "w_fahima",
+        "w_fakkara",
+        "w_dhakara",
+        "w_nasiya",
+        "w_bayyana"
+      ],
+      "ayahRefs": [
+        "2:42"
+      ],
+      "output": "Read 25 words; review Day 1; write and speak about truth",
+      "newWordCount": 25,
+      "reviewTarget": 5
+    },
+    {
+      "day": 3,
+      "theme": "Speech ethics and truth",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_sadid",
+        "w_yatim",
+        "w_daif",
+        "w_khafa",
+        "w_taraka",
+        "w_dhurriyya",
+        "w_layyin",
+        "w_qist",
+        "w_mizan",
+        "w_wazn",
+        "w_kayl",
+        "w_tatfif",
+        "w_bay3",
+        "w_riba",
+        "w_tijara",
+        "w_rizq",
+        "w_mal",
+        "w_wasiyya",
+        "w_wali",
+        "w_wakil",
+        "w_masuliyya",
+        "w_hisab",
+        "w_ajr",
+        "w_haqq_due",
+        "w_adl_review"
+      ],
+      "ayahRefs": [
+        "4:9"
+      ],
+      "output": "Practice just speech; write one careful sentence",
+      "newWordCount": 25,
+      "reviewTarget": 10
+    },
+    {
+      "day": 4,
+      "theme": "Speech ethics and truth",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_ibad",
+        "w_ahsan",
+        "w_shaytan",
+        "w_nazagha",
+        "w_bayna",
+        "w_aduww",
+        "w_mubin",
+        "w_rabbukum",
+        "w_a3lam",
+        "w_in_if",
+        "w_shaa",
+        "w_rahima",
+        "w_adhab",
+        "w_arsala",
+        "w_faddala",
+        "w_nabi",
+        "w_rasul",
+        "w_zabur",
+        "w_qul",
+        "w_allati",
+        "w_hiya",
+        "w_inna",
+        "w_kana",
+        "w_alladhina",
+        "w_amanu"
+      ],
+      "ayahRefs": [
+        "17:53"
+      ],
+      "output": "Listen, read, then speak 3 phrases about better speech",
+      "newWordCount": 25,
+      "reviewTarget": 15
+    },
+    {
+      "day": 5,
+      "theme": "Speech ethics and truth",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_khalaqa",
+        "w_dhakar",
+        "w_untha",
+        "w_ja3ala",
+        "w_shuub",
+        "w_qabail",
+        "w_ta3arafa",
+        "w_akram",
+        "w_atqa",
+        "w_taqwa",
+        "w_karim",
+        "w_3inda",
+        "w_khayr",
+        "w_sharr",
+        "w_nafs",
+        "w_insan",
+        "w_umma",
+        "w_qawm",
+        "w_arabi",
+        "w_lisan_ar",
+        "w_fahm",
+        "w_tilawa",
+        "w_qaraa",
+        "w_3ilm",
+        "w_3aql"
+      ],
+      "ayahRefs": [
+        "49:13"
+      ],
+      "output": "Learn identity, honor, and knowing one another",
+      "newWordCount": 25,
+      "reviewTarget": 20
+    },
+    {
+      "day": 6,
+      "theme": "Mercy and justice",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_amara",
+        "w_ihsan",
+        "w_ita",
+        "w_qurba",
+        "w_nahya",
+        "w_fahsha",
+        "w_munkar",
+        "w_baghy",
+        "w_wa3aza",
+        "w_tadhakkara",
+        "w_ahsana",
+        "w_muhsin",
+        "w_hasan",
+        "w_sayyi",
+        "w_3amal",
+        "w_3amila",
+        "w_salih",
+        "w_fasad",
+        "w_islah",
+        "w_asaha",
+        "w_hukm",
+        "w_hakama",
+        "w_hakim",
+        "w_3aziz",
+        "w_qawi"
+      ],
+      "ayahRefs": [
+        "16:90"
+      ],
+      "output": "Read justice vocabulary and speak a fair word",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 7,
+      "theme": "Mercy and justice",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_rahma",
+        "w_rahman",
+        "w_alamin",
+        "w_illla",
+        "w_ma_not",
+        "w_ka",
+        "w_3alam",
+        "w_rauf",
+        "w_wadud",
+        "w_ghaffar",
+        "w_ghafur",
+        "w_ghafara",
+        "w_maghfira",
+        "w_tawba",
+        "w_taba",
+        "w_afuww",
+        "w_3afa",
+        "w_3afw",
+        "w_safaha",
+        "w_hilm",
+        "w_halim",
+        "w_raafah",
+        "w_lutf",
+        "w_latif",
+        "w_hanan"
+      ],
+      "ayahRefs": [
+        "21:107"
+      ],
+      "output": "Learn mercy vocabulary and speak it",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 8,
+      "theme": "Mercy and justice",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_jaza",
+        "w_jazaa_v",
+        "w_thawab",
+        "w_ajr_2",
+        "w_hasana",
+        "w_sayyia",
+        "w_daraja",
+        "w_fadl",
+        "w_ni3ma",
+        "w_baraka",
+        "w_khayrat",
+        "w_birr",
+        "w_ithm",
+        "w_udwan",
+        "w_ta3awana",
+        "w_nusr",
+        "w_nasara",
+        "w_3awn",
+        "w_sabr_early",
+        "w_shukr_early",
+        "w_dunya",
+        "w_akhira",
+        "w_janna",
+        "w_nar",
+        "w_fawz"
+      ],
+      "ayahRefs": [
+        "55:60"
+      ],
+      "output": "Connect good deeds with their return",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 9,
+      "theme": "Mercy and justice",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_قام",
+        "w_b_صلاة",
+        "w_b_صابر",
+        "w_b_استعان",
+        "w_b_مع",
+        "w_b_الذين",
+        "w_b_آمن",
+        "w_b_ايمان",
+        "w_b_مؤمن",
+        "w_b_اسلام",
+        "w_b_مسلم",
+        "w_b_دين",
+        "w_b_عبادة",
+        "w_b_عبد",
+        "w_b_عبد_2",
+        "w_b_رب",
+        "w_b_اله",
+        "w_b_واحد",
+        "w_b_احد",
+        "w_b_صمد",
+        "w_b_حي",
+        "w_b_قيوم",
+        "w_b_ملك",
+        "w_b_مالك",
+        "w_b_ملكوت"
+      ],
+      "ayahRefs": [
+        "5:8"
+      ],
+      "output": "Learn 25 words for stand firm for justice; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 10,
+      "theme": "Mercy and justice",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_شكر",
+        "w_b_شاكر",
+        "w_b_شكور",
+        "w_b_كفر",
+        "w_b_كافر",
+        "w_b_كفور",
+        "w_b_نعم",
+        "w_b_حمد",
+        "w_b_حميد",
+        "w_b_سبح",
+        "w_b_تسبيح",
+        "w_b_ذكر",
+        "w_b_قلب",
+        "w_b_صدر",
+        "w_b_فؤاد",
+        "w_b_سمع",
+        "w_b_بصر",
+        "w_b_يد",
+        "w_b_وجه",
+        "w_b_عين",
+        "w_b_اذن",
+        "w_b_قدم",
+        "w_b_رأس",
+        "w_b_جسم",
+        "w_b_دم"
+      ],
+      "ayahRefs": [
+        "57:25"
+      ],
+      "output": "Learn 25 words for we sent down the balance; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 11,
+      "theme": "Patience and gratitude",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_عظم",
+        "w_b_لحم",
+        "w_b_جلد",
+        "w_b_شعر",
+        "w_b_صوت",
+        "w_b_نفس",
+        "w_b_روح",
+        "w_b_حياة",
+        "w_b_موت",
+        "w_b_مات",
+        "w_b_حي_2",
+        "w_b_بعث",
+        "w_b_قيامة",
+        "w_b_ساعة",
+        "w_b_يوم",
+        "w_b_ليل",
+        "w_b_نهار",
+        "w_b_صبح",
+        "w_b_مساء",
+        "w_b_شمس",
+        "w_b_قمر",
+        "w_b_نجم",
+        "w_b_سماء",
+        "w_b_ارض",
+        "w_b_جبل"
+      ],
+      "ayahRefs": [
+        "2:153"
+      ],
+      "output": "Learn 25 words for seek help through patience; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 12,
+      "theme": "Patience and gratitude",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_بحر",
+        "w_b_نهر",
+        "w_b_ماء",
+        "w_b_مطر",
+        "w_b_ريح",
+        "w_b_سحاب",
+        "w_b_ظل",
+        "w_b_نور",
+        "w_b_نار",
+        "w_b_تراب",
+        "w_b_طين",
+        "w_b_حجر",
+        "w_b_حديد",
+        "w_b_ذهب",
+        "w_b_فضة",
+        "w_b_شجر",
+        "w_b_زرع",
+        "w_b_ثمر",
+        "w_b_نخل",
+        "w_b_عنب",
+        "w_b_زيتون",
+        "w_b_تين",
+        "w_b_رمان",
+        "w_b_بقل",
+        "w_b_حب"
+      ],
+      "ayahRefs": [
+        "14:7"
+      ],
+      "output": "Learn 25 words for if you are grateful; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 13,
+      "theme": "Patience and gratitude",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_طعام",
+        "w_b_شراب",
+        "w_b_لبن",
+        "w_b_عسل",
+        "w_b_خبز",
+        "w_b_لحم_2",
+        "w_b_سمك",
+        "w_b_صيد",
+        "w_b_انعام",
+        "w_b_ابل",
+        "w_b_بقر",
+        "w_b_غنم",
+        "w_b_خيل",
+        "w_b_طير",
+        "w_b_نحل",
+        "w_b_نمل",
+        "w_b_كلب",
+        "w_b_حمار",
+        "w_b_ذئب",
+        "w_b_فيل",
+        "w_b_بيت",
+        "w_b_دار",
+        "w_b_مسجد",
+        "w_b_محراب",
+        "w_b_باب"
+      ],
+      "ayahRefs": [
+        "94:5"
+      ],
+      "output": "Learn 25 words for with hardship comes ease; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 14,
+      "theme": "Patience and gratitude",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_سور",
+        "w_b_سقف",
+        "w_b_فراش",
+        "w_b_لباس",
+        "w_b_ثوب",
+        "w_b_حرير",
+        "w_b_خاتم",
+        "w_b_تاج",
+        "w_b_سوق",
+        "w_b_طريق",
+        "w_b_صراط",
+        "w_b_سبيل",
+        "w_b_مستقيم",
+        "w_b_هدى",
+        "w_b_ضلال",
+        "w_b_ضل",
+        "w_b_رشد",
+        "w_b_غي",
+        "w_b_هدى_2",
+        "w_b_اسلم",
+        "w_b_امن",
+        "w_b_كفر_2",
+        "w_b_شرك",
+        "w_b_شرك_2",
+        "w_b_ظلم"
+      ],
+      "ayahRefs": [
+        "2:152"
+      ],
+      "output": "Learn 25 words for remember and give thanks; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 15,
+      "theme": "Patience and gratitude",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_ظلم_2",
+        "w_b_ظالم",
+        "w_b_عدل",
+        "w_b_اقسط",
+        "w_b_شهد",
+        "w_b_شهيد",
+        "w_b_قاضي",
+        "w_b_قضى",
+        "w_b_امر",
+        "w_b_نهي",
+        "w_b_حلال",
+        "w_b_حرام",
+        "w_b_طيب",
+        "w_b_خبيث",
+        "w_b_طهر",
+        "w_b_طهور",
+        "w_b_نجس",
+        "w_b_وضوء",
+        "w_b_غسل",
+        "w_b_مسح",
+        "w_b_تيمم",
+        "w_b_سجد",
+        "w_b_ركع",
+        "w_b_قام_2",
+        "w_b_صام"
+      ],
+      "ayahRefs": [
+        "31:12"
+      ],
+      "output": "Learn 25 words for gratitude returns to you; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 16,
+      "theme": "Humility and forgiveness",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_صوم",
+        "w_b_زكاة",
+        "w_b_حج",
+        "w_b_عمرة",
+        "w_b_طواف",
+        "w_b_سعي",
+        "w_b_صدقة",
+        "w_b_انفق",
+        "w_b_انفاق",
+        "w_b_بخل",
+        "w_b_بخيل",
+        "w_b_كرم",
+        "w_b_عطاء",
+        "w_b_وهب",
+        "w_b_رزق",
+        "w_b_رازق",
+        "w_b_غنى",
+        "w_b_غني",
+        "w_b_فقر",
+        "w_b_فقير",
+        "w_b_مسكين",
+        "w_b_سائل",
+        "w_b_محروم",
+        "w_b_يتيم",
+        "w_b_ارملة"
+      ],
+      "ayahRefs": [
+        "7:199"
+      ],
+      "output": "Learn 25 words for pardon and turn away; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 17,
+      "theme": "Humility and forgiveness",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_اسير",
+        "w_b_ضيف",
+        "w_b_جار",
+        "w_b_صاحب",
+        "w_b_صديق",
+        "w_b_عدو",
+        "w_b_اخ",
+        "w_b_اخت",
+        "w_b_اب",
+        "w_b_ام",
+        "w_b_والد",
+        "w_b_والدة",
+        "w_b_ابن",
+        "w_b_ابنة",
+        "w_b_ولد",
+        "w_b_اهل",
+        "w_b_ال",
+        "w_b_زوج",
+        "w_b_زوجة",
+        "w_b_نكاح",
+        "w_b_طلاق",
+        "w_b_عدة",
+        "w_b_مهر",
+        "w_b_رحم",
+        "w_b_ميراث"
+      ],
+      "ayahRefs": [
+        "42:40"
+      ],
+      "output": "Learn 25 words for pardon and reconcile; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 18,
+      "theme": "Humility and forgiveness",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_ورث",
+        "w_b_وصية",
+        "w_b_دين_2",
+        "w_b_قرض",
+        "w_b_رهن",
+        "w_b_امانة",
+        "w_b_ادى",
+        "w_b_خان",
+        "w_b_خيانة",
+        "w_b_عهد",
+        "w_b_ميثاق",
+        "w_b_وعد",
+        "w_b_وعد_2",
+        "w_b_اوفى",
+        "w_b_عقد",
+        "w_b_يمين",
+        "w_b_حلف",
+        "w_b_نذر",
+        "w_b_نذر_2",
+        "w_b_صدق",
+        "w_b_كذب",
+        "w_b_نفاق",
+        "w_b_منافق",
+        "w_b_رياء",
+        "w_b_سمعة"
+      ],
+      "ayahRefs": [
+        "64:14"
+      ],
+      "output": "Learn 25 words for forgive those near you; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 19,
+      "theme": "Humility and forgiveness",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_كبر",
+        "w_b_كبر_2",
+        "w_b_متكبر",
+        "w_b_تواضع",
+        "w_b_خفض",
+        "w_b_ذل",
+        "w_b_عزة",
+        "w_b_كرامة",
+        "w_b_حياء",
+        "w_b_عفة",
+        "w_b_غض",
+        "w_b_ستر",
+        "w_b_حفظ",
+        "w_b_حافظ",
+        "w_b_رقيب",
+        "w_b_حفيظ",
+        "w_b_وكيل",
+        "w_b_حسب",
+        "w_b_كفى",
+        "w_b_توكل",
+        "w_b_توكل_2",
+        "w_b_يقين",
+        "w_b_ايقن",
+        "w_b_شك",
+        "w_b_ريب"
+      ],
+      "ayahRefs": [
+        "39:53"
+      ],
+      "output": "Learn 25 words for do not despair of mercy; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 20,
+      "theme": "Humility and forgiveness",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_ظن",
+        "w_b_علم",
+        "w_b_جهل",
+        "w_b_جاهل",
+        "w_b_حلم",
+        "w_b_غضب",
+        "w_b_غضب_2",
+        "w_b_كظم",
+        "w_b_غيظ",
+        "w_b_حسد",
+        "w_b_حسد_2",
+        "w_b_غل",
+        "w_b_حقد",
+        "w_b_بغض",
+        "w_b_عداوة",
+        "w_b_حب_2",
+        "w_b_احب",
+        "w_b_ود",
+        "w_b_مودة",
+        "w_b_رحمة",
+        "w_b_رأفة",
+        "w_b_رفق",
+        "w_b_لين",
+        "w_b_شدة",
+        "w_b_عسر"
+      ],
+      "ayahRefs": [
+        "2:263"
+      ],
+      "output": "Learn 25 words for kind speech and forgiveness; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 21,
+      "theme": "Family and community",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_يسر",
+        "w_b_ضيق",
+        "w_b_فرج",
+        "w_b_مخرج",
+        "w_b_فرج_2",
+        "w_b_بلاء",
+        "w_b_فتنة",
+        "w_b_ابتلى",
+        "w_b_صبر",
+        "w_b_اصطبر",
+        "w_b_جزع",
+        "w_b_يأس",
+        "w_b_قنط",
+        "w_b_امل",
+        "w_b_رجاء",
+        "w_b_رجا",
+        "w_b_خوف",
+        "w_b_خشية",
+        "w_b_خشي",
+        "w_b_رهبة",
+        "w_b_امن_2",
+        "w_b_سلام",
+        "w_b_حرب",
+        "w_b_قتال",
+        "w_b_قتل"
+      ],
+      "ayahRefs": [
+        "17:23"
+      ],
+      "output": "Learn 25 words for honor your parents; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 22,
+      "theme": "Family and community",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_نفس_2",
+        "w_b_قصاص",
+        "w_b_دية",
+        "w_b_عفو",
+        "w_b_صفح",
+        "w_b_جميل",
+        "w_b_صبر جميل",
+        "w_b_هجر",
+        "w_b_هجرة",
+        "w_b_جهاد",
+        "w_b_جاهد",
+        "w_b_سعى",
+        "w_b_عمل",
+        "w_b_كسب",
+        "w_b_كسب_2",
+        "w_b_جزاء",
+        "w_b_حساب",
+        "w_b_ميزان",
+        "w_b_ثقل",
+        "w_b_خف",
+        "w_b_ذرة",
+        "w_b_مثقال",
+        "w_b_خير",
+        "w_b_شر",
+        "w_b_رأى"
+      ],
+      "ayahRefs": [
+        "49:10"
+      ],
+      "output": "Learn 25 words for believers are brothers; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 23,
+      "theme": "Family and community",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_نظر",
+        "w_b_ابصر",
+        "w_b_سمع_2",
+        "w_b_اطاع",
+        "w_b_عصى",
+        "w_b_معصية",
+        "w_b_طاعة",
+        "w_b_امر_2",
+        "w_b_معروف",
+        "w_b_منكر",
+        "w_b_نهى",
+        "w_b_نصح",
+        "w_b_نصيحة",
+        "w_b_تواصى",
+        "w_b_حق",
+        "w_b_عصر",
+        "w_b_خسر",
+        "w_b_خسران",
+        "w_b_ربح",
+        "w_b_فلح",
+        "w_b_فلاح",
+        "w_b_فوز",
+        "w_b_نجاة",
+        "w_b_نجا",
+        "w_b_هلك"
+      ],
+      "ayahRefs": [
+        "31:14"
+      ],
+      "output": "Learn 25 words for care for parents; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 24,
+      "theme": "Family and community",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_هالك",
+        "w_b_باقي",
+        "w_b_خلود",
+        "w_b_خالد",
+        "w_b_ابد",
+        "w_b_اول",
+        "w_b_اخر",
+        "w_b_ظاهر",
+        "w_b_باطن",
+        "w_b_قبل",
+        "w_b_بعد",
+        "w_b_حين",
+        "w_b_وقت",
+        "w_b_اجل",
+        "w_b_ساعة_2",
+        "w_b_ان",
+        "w_b_ان_2",
+        "w_b_كان",
+        "w_b_ليس",
+        "w_b_صار",
+        "w_b_رجع",
+        "w_b_رد",
+        "w_b_جاء",
+        "w_b_اتى",
+        "w_b_ذهب_2"
+      ],
+      "ayahRefs": [
+        "30:21"
+      ],
+      "output": "Learn 25 words for love and mercy between you; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 25,
+      "theme": "Family and community",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_خرج",
+        "w_b_دخل",
+        "w_b_نزل",
+        "w_b_انزل",
+        "w_b_رفع",
+        "w_b_وضع",
+        "w_b_اخذ",
+        "w_b_اعطى",
+        "w_b_وهب_2",
+        "w_b_منع",
+        "w_b_ماعون",
+        "w_b_سال",
+        "w_b_اجاب",
+        "w_b_دعا",
+        "w_b_استجاب",
+        "w_b_نادى",
+        "w_b_صرخ",
+        "w_b_بكى",
+        "w_b_ضحك",
+        "w_b_فرح",
+        "w_b_حزن",
+        "w_b_حزن_2",
+        "w_b_خاف",
+        "w_b_امن_3",
+        "w_b_اطمأن"
+      ],
+      "ayahRefs": [
+        "3:103"
+      ],
+      "output": "Learn 25 words for hold together; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 26,
+      "theme": "Trust and responsibility",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_سكن",
+        "w_b_سكن_2",
+        "w_b_راحة",
+        "w_b_تعب",
+        "w_b_نوم",
+        "w_b_سنة",
+        "w_b_يقظة",
+        "w_b_حلم_2",
+        "w_b_رؤيا",
+        "w_b_وحي",
+        "w_b_اوحى",
+        "w_b_الهام",
+        "w_b_الهم",
+        "w_b_فجور",
+        "w_b_زكى",
+        "w_b_دسى",
+        "w_b_خاب",
+        "w_b_افترى",
+        "w_b_بهتان",
+        "w_b_غيبة",
+        "w_b_نميمة",
+        "w_b_همز",
+        "w_b_لمز",
+        "w_b_سخر",
+        "w_b_استهزاء"
+      ],
+      "ayahRefs": [
+        "4:58"
+      ],
+      "output": "Learn 25 words for render trusts; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 27,
+      "theme": "Trust and responsibility",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_هزأ",
+        "w_b_لقب",
+        "w_b_ظن_2",
+        "w_b_تجسس",
+        "w_b_عيب",
+        "w_b_عورة",
+        "w_b_سر",
+        "w_b_جهر",
+        "w_b_اسر",
+        "w_b_اعلن",
+        "w_b_خفي",
+        "w_b_ظهر",
+        "w_b_بطن",
+        "w_b_علن",
+        "w_b_سر_2",
+        "w_b_ليل_2",
+        "w_b_نهار_2",
+        "w_b_اجر",
+        "w_b_خوف_2",
+        "w_b_حزن_3",
+        "w_b_مسكين_2",
+        "w_b_اسير_2",
+        "w_b_وجه_2",
+        "w_b_شكر_2",
+        "w_b_جزاء_2"
+      ],
+      "ayahRefs": [
+        "8:27"
+      ],
+      "output": "Learn 25 words for do not betray trusts; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 28,
+      "theme": "Trust and responsibility",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_قهر",
+        "w_b_نهر_2",
+        "w_b_حدث",
+        "w_b_دع",
+        "w_b_حض",
+        "w_b_ساهون",
+        "w_b_راءون",
+        "w_b_كسب_3",
+        "w_b_طيبات",
+        "w_b_اخرج",
+        "w_b_تيمم_2",
+        "w_b_اغمض",
+        "w_b_غني_2",
+        "w_b_وسع",
+        "w_b_واسع",
+        "w_b_سعة",
+        "w_b_قدر",
+        "w_b_قدر_2",
+        "w_b_قدير",
+        "w_b_قدرة",
+        "w_b_استطاعة",
+        "w_b_كلف",
+        "w_b_وسع_2",
+        "w_b_نسي",
+        "w_b_اخطأ"
+      ],
+      "ayahRefs": [
+        "23:8"
+      ],
+      "output": "Learn 25 words for keep trusts and promises; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 29,
+      "theme": "Trust and responsibility",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_اصر",
+        "w_b_حمل",
+        "w_b_طاقة",
+        "w_b_عفا",
+        "w_b_غفر",
+        "w_b_رحم_2",
+        "w_b_مولى",
+        "w_b_نصر",
+        "w_b_اتقى",
+        "w_b_نظر_2",
+        "w_b_قدم_2",
+        "w_b_غد",
+        "w_b_نسي_2",
+        "w_b_انسى",
+        "w_b_فاسق",
+        "w_b_اصحاب",
+        "w_b_فائز",
+        "w_b_بصيرة",
+        "w_b_معاذير",
+        "w_b_عذر",
+        "w_b_نذر_3",
+        "w_b_انذر",
+        "w_b_بشير",
+        "w_b_نذير",
+        "w_b_بشر"
+      ],
+      "ayahRefs": [
+        "2:188"
+      ],
+      "output": "Learn 25 words for do not consume wealth unjustly; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 30,
+      "theme": "Trust and responsibility",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_b_بشرى",
+        "w_b_امنوا",
+        "w_b_عمل_2",
+        "w_b_صالحات",
+        "w_b_تواصى_2",
+        "w_b_صبر_2",
+        "w_b_انسان",
+        "w_b_عصر_2",
+        "w_b_الا",
+        "w_b_الذين_2",
+        "w_b_حق_2",
+        "w_b_صبر_3",
+        "w_b_عمل_3",
+        "w_b_ايمان_2",
+        "w_b_خسر_2",
+        "w_b_تواصي",
+        "w_pad_541_من",
+        "w_pad_542_الى",
+        "w_pad_543_على",
+        "w_pad_544_في",
+        "w_pad_545_عن",
+        "w_pad_546_مع",
+        "w_pad_547_هذا",
+        "w_pad_548_ذلك",
+        "w_pad_549_الذي"
+      ],
+      "ayahRefs": [
+        "5:1"
+      ],
+      "output": "Learn 25 words for fulfill your covenants; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 31,
+      "theme": "Compassion and generosity",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_550_هو",
+        "w_pad_551_هم",
+        "w_pad_552_نحن",
+        "w_pad_553_انا",
+        "w_pad_554_انت",
+        "w_pad_555_كل",
+        "w_pad_556_بعض",
+        "w_pad_557_غير",
+        "w_pad_558_مثل",
+        "w_pad_559_شيء",
+        "w_pad_560_امر",
+        "w_pad_561_من",
+        "w_pad_562_الى",
+        "w_pad_563_على",
+        "w_pad_564_في",
+        "w_pad_565_عن",
+        "w_pad_566_مع",
+        "w_pad_567_هذا",
+        "w_pad_568_ذلك",
+        "w_pad_569_الذي",
+        "w_pad_570_هو",
+        "w_pad_571_هم",
+        "w_pad_572_نحن",
+        "w_pad_573_انا",
+        "w_pad_574_انت"
+      ],
+      "ayahRefs": [
+        "2:274"
+      ],
+      "output": "Learn 25 words for spend by night and day; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 32,
+      "theme": "Compassion and generosity",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_575_كل",
+        "w_pad_576_بعض",
+        "w_pad_577_غير",
+        "w_pad_578_مثل",
+        "w_pad_579_شيء",
+        "w_pad_580_امر",
+        "w_pad_581_من",
+        "w_pad_582_الى",
+        "w_pad_583_على",
+        "w_pad_584_في",
+        "w_pad_585_عن",
+        "w_pad_586_مع",
+        "w_pad_587_هذا",
+        "w_pad_588_ذلك",
+        "w_pad_589_الذي",
+        "w_pad_590_هو",
+        "w_pad_591_هم",
+        "w_pad_592_نحن",
+        "w_pad_593_انا",
+        "w_pad_594_انت",
+        "w_pad_595_كل",
+        "w_pad_596_بعض",
+        "w_pad_597_غير",
+        "w_pad_598_مثل",
+        "w_pad_599_شيء"
+      ],
+      "ayahRefs": [
+        "76:8"
+      ],
+      "output": "Learn 25 words for feed despite loving the food; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 33,
+      "theme": "Compassion and generosity",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_600_امر",
+        "w_pad_601_من",
+        "w_pad_602_الى",
+        "w_pad_603_على",
+        "w_pad_604_في",
+        "w_pad_605_عن",
+        "w_pad_606_مع",
+        "w_pad_607_هذا",
+        "w_pad_608_ذلك",
+        "w_pad_609_الذي",
+        "w_pad_610_هو",
+        "w_pad_611_هم",
+        "w_pad_612_نحن",
+        "w_pad_613_انا",
+        "w_pad_614_انت",
+        "w_pad_615_كل",
+        "w_pad_616_بعض",
+        "w_pad_617_غير",
+        "w_pad_618_مثل",
+        "w_pad_619_شيء",
+        "w_pad_620_امر",
+        "w_pad_621_من",
+        "w_pad_622_الى",
+        "w_pad_623_على",
+        "w_pad_624_في"
+      ],
+      "ayahRefs": [
+        "93:9"
+      ],
+      "output": "Learn 25 words for do not oppress the orphan; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 34,
+      "theme": "Compassion and generosity",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_625_عن",
+        "w_pad_626_مع",
+        "w_pad_627_هذا",
+        "w_pad_628_ذلك",
+        "w_pad_629_الذي",
+        "w_pad_630_هو",
+        "w_pad_631_هم",
+        "w_pad_632_نحن",
+        "w_pad_633_انا",
+        "w_pad_634_انت",
+        "w_pad_635_كل",
+        "w_pad_636_بعض",
+        "w_pad_637_غير",
+        "w_pad_638_مثل",
+        "w_pad_639_شيء",
+        "w_pad_640_امر",
+        "w_pad_641_من",
+        "w_pad_642_الى",
+        "w_pad_643_على",
+        "w_pad_644_في",
+        "w_pad_645_عن",
+        "w_pad_646_مع",
+        "w_pad_647_هذا",
+        "w_pad_648_ذلك",
+        "w_pad_649_الذي"
+      ],
+      "ayahRefs": [
+        "107:2"
+      ],
+      "output": "Learn 25 words for do not drive away the orphan; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 35,
+      "theme": "Compassion and generosity",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_650_هو",
+        "w_pad_651_هم",
+        "w_pad_652_نحن",
+        "w_pad_653_انا",
+        "w_pad_654_انت",
+        "w_pad_655_كل",
+        "w_pad_656_بعض",
+        "w_pad_657_غير",
+        "w_pad_658_مثل",
+        "w_pad_659_شيء",
+        "w_pad_660_امر",
+        "w_pad_661_من",
+        "w_pad_662_الى",
+        "w_pad_663_على",
+        "w_pad_664_في",
+        "w_pad_665_عن",
+        "w_pad_666_مع",
+        "w_pad_667_هذا",
+        "w_pad_668_ذلك",
+        "w_pad_669_الذي",
+        "w_pad_670_هو",
+        "w_pad_671_هم",
+        "w_pad_672_نحن",
+        "w_pad_673_انا",
+        "w_pad_674_انت"
+      ],
+      "ayahRefs": [
+        "2:267"
+      ],
+      "output": "Learn 25 words for spend from what you earned; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 36,
+      "theme": "Stewardship and accountability",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_675_كل",
+        "w_pad_676_بعض",
+        "w_pad_677_غير",
+        "w_pad_678_مثل",
+        "w_pad_679_شيء",
+        "w_pad_680_امر",
+        "w_pad_681_من",
+        "w_pad_682_الى",
+        "w_pad_683_على",
+        "w_pad_684_في",
+        "w_pad_685_عن",
+        "w_pad_686_مع",
+        "w_pad_687_هذا",
+        "w_pad_688_ذلك",
+        "w_pad_689_الذي",
+        "w_pad_690_هو",
+        "w_pad_691_هم",
+        "w_pad_692_نحن",
+        "w_pad_693_انا",
+        "w_pad_694_انت",
+        "w_pad_695_كل",
+        "w_pad_696_بعض",
+        "w_pad_697_غير",
+        "w_pad_698_مثل",
+        "w_pad_699_شيء"
+      ],
+      "ayahRefs": [
+        "99:7"
+      ],
+      "output": "Learn 25 words for an atom's weight of good; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 37,
+      "theme": "Stewardship and accountability",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_700_امر",
+        "w_pad_701_من",
+        "w_pad_702_الى",
+        "w_pad_703_على",
+        "w_pad_704_في",
+        "w_pad_705_عن",
+        "w_pad_706_مع",
+        "w_pad_707_هذا",
+        "w_pad_708_ذلك",
+        "w_pad_709_الذي",
+        "w_pad_710_هو",
+        "w_pad_711_هم",
+        "w_pad_712_نحن",
+        "w_pad_713_انا",
+        "w_pad_714_انت",
+        "w_pad_715_كل",
+        "w_pad_716_بعض",
+        "w_pad_717_غير",
+        "w_pad_718_مثل",
+        "w_pad_719_شيء",
+        "w_pad_720_امر",
+        "w_pad_721_من",
+        "w_pad_722_الى",
+        "w_pad_723_على",
+        "w_pad_724_في"
+      ],
+      "ayahRefs": [
+        "65:7"
+      ],
+      "output": "Learn 25 words for spend according to means; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 38,
+      "theme": "Stewardship and accountability",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_725_عن",
+        "w_pad_726_مع",
+        "w_pad_727_هذا",
+        "w_pad_728_ذلك",
+        "w_pad_729_الذي",
+        "w_pad_730_هو",
+        "w_pad_731_هم",
+        "w_pad_732_نحن",
+        "w_pad_733_انا",
+        "w_pad_734_انت",
+        "w_pad_735_كل",
+        "w_pad_736_بعض",
+        "w_pad_737_غير",
+        "w_pad_738_مثل",
+        "w_pad_739_شيء",
+        "w_pad_740_امر",
+        "w_pad_741_من",
+        "w_pad_742_الى",
+        "w_pad_743_على",
+        "w_pad_744_في",
+        "w_pad_745_عن",
+        "w_pad_746_مع",
+        "w_pad_747_هذا",
+        "w_pad_748_ذلك",
+        "w_pad_749_الذي"
+      ],
+      "ayahRefs": [
+        "59:18"
+      ],
+      "output": "Learn 25 words for look to what you send ahead; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 39,
+      "theme": "Stewardship and accountability",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_750_هو",
+        "w_pad_751_هم",
+        "w_pad_752_نحن",
+        "w_pad_753_انا",
+        "w_pad_754_انت",
+        "w_pad_755_كل",
+        "w_pad_756_بعض",
+        "w_pad_757_غير",
+        "w_pad_758_مثل",
+        "w_pad_759_شيء",
+        "w_pad_760_امر",
+        "w_pad_761_من",
+        "w_pad_762_الى",
+        "w_pad_763_على",
+        "w_pad_764_في",
+        "w_pad_765_عن",
+        "w_pad_766_مع",
+        "w_pad_767_هذا",
+        "w_pad_768_ذلك",
+        "w_pad_769_الذي",
+        "w_pad_770_هو",
+        "w_pad_771_هم",
+        "w_pad_772_نحن",
+        "w_pad_773_انا",
+        "w_pad_774_انت"
+      ],
+      "ayahRefs": [
+        "75:14"
+      ],
+      "output": "Learn 25 words for a witness against yourself; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
+    },
+    {
+      "day": 40,
+      "theme": "Stewardship and accountability",
+      "skillIds": [
+        "vocab.recognition",
+        "writing.core",
+        "speaking.guided"
+      ],
+      "wordIds": [
+        "w_pad_775_كل",
+        "w_pad_776_بعض",
+        "w_pad_777_غير",
+        "w_pad_778_مثل",
+        "w_pad_779_شيء",
+        "w_pad_780_امر",
+        "w_pad_781_من",
+        "w_pad_782_الى",
+        "w_pad_783_على",
+        "w_pad_784_في",
+        "w_pad_785_عن",
+        "w_pad_786_مع",
+        "w_pad_787_هذا",
+        "w_pad_788_ذلك",
+        "w_pad_789_الذي",
+        "w_pad_790_هو",
+        "w_pad_791_هم",
+        "w_pad_792_نحن",
+        "w_pad_793_انا",
+        "w_pad_794_انت",
+        "w_pad_795_كل",
+        "w_pad_796_بعض",
+        "w_pad_797_غير",
+        "w_pad_798_مثل",
+        "w_pad_799_شيء"
+      ],
+      "ayahRefs": [
+        "103:3"
+      ],
+      "output": "Learn 25 words for believe, do good, advise truth; review, write, and speak",
+      "newWordCount": 25,
+      "reviewTarget": 25
     }
   ],
   "packs": [
     {
-      "id": "day1-speech-truth-v1",
-      "url": "packs/day1/pack.json",
-      "sha256": "dev-placeholder",
+      "id": "forty-day-foundations-v1",
+      "url": "packs/forty/pack.json",
+      "sha256": "bundled",
       "bytes": 0,
-      "days": [1]
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
     }
   ]
 }

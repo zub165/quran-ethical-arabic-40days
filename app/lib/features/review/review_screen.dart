@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../core/theme/app_theme.dart';
 import '../../shared/models/word_entry.dart';
@@ -21,19 +22,42 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
   final Map<String, int> _ratings = {}; // wordId -> 1..4
 
   @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      ref.read(progressServiceProvider).markStep(widget.day, lesson: true);
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
     final wordsAsync = ref.watch(_reviewWordsProvider(widget.day));
     return Scaffold(
-      appBar: AppBar(title: Text('Review • Day ${widget.day}')),
+      appBar: AppBar(
+        title: Text('Review • Day ${widget.day}'),
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back_rounded),
+          onPressed: () => context.go('/lesson/${widget.day}'),
+        ),
+      ),
       body: wordsAsync.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
+        loading: () => const Column(
+          children: [
+            LinearProgressIndicator(minHeight: 3),
+            Expanded(child: Center(child: Text('Preparing review cards…'))),
+          ],
+        ),
         error: (e, _) => Center(child: Text('Could not load review: $e')),
         data: (words) {
           if (words.isEmpty) {
             return const Center(child: Text('No words to review.'));
           }
           if (_index >= words.length) {
-            return _DoneView(ratings: _ratings, total: words.length);
+            return _DoneView(
+              ratings: _ratings,
+              total: words.length,
+              day: widget.day,
+            );
           }
           final word = words[_index];
           return Padding(
@@ -135,7 +159,7 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
                   ),
                   const SizedBox(height: 8),
                   const Text(
-                    'MVP: ratings stored in memory only. Next step: persist FSRS card state in Drift.',
+                    'Again/Hard words return in later reviews. Good/Easy words count as remembered.',
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 12),
                   ),
@@ -148,12 +172,13 @@ class _ReviewScreenState extends ConsumerState<ReviewScreen> {
     );
   }
 
-  void _rate(WordEntry word, int rating) {
+  Future<void> _rate(WordEntry word, int rating) async {
     setState(() {
       _ratings[word.id] = rating;
       _index++;
       _revealed = false;
     });
+    await ref.read(progressServiceProvider).saveRatings({word.id: rating});
   }
 }
 
@@ -161,8 +186,8 @@ final _reviewWordsProvider = FutureProvider.family<List<WordEntry>, int>((
   ref,
   int day,
 ) async {
-  final data = await ref.watch(contentServiceProvider).loadDay(day);
-  return data.words;
+  final weak = ref.read(progressProvider).weakWordIds();
+  return ref.watch(contentServiceProvider).loadReviewWords(day, weakIds: weak);
 });
 
 class _RateButton extends StatelessWidget {
@@ -189,13 +214,18 @@ class _RateButton extends StatelessWidget {
   }
 }
 
-class _DoneView extends StatelessWidget {
+class _DoneView extends ConsumerWidget {
   final Map<String, int> ratings;
   final int total;
-  const _DoneView({required this.ratings, required this.total});
+  final int day;
+  const _DoneView({
+    required this.ratings,
+    required this.total,
+    required this.day,
+  });
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final good = ratings.values.where((v) => v >= 3).length;
     return Center(
       child: Padding(
@@ -216,8 +246,14 @@ class _DoneView extends StatelessWidget {
             const SizedBox(height: 8),
             Text('$good / $total remembered well (Good/Easy).'),
             const SizedBox(height: 16),
-            const Text(
-              'In the full app, these ratings schedule the next review via FSRS.',
+            FilledButton(
+              onPressed: () async {
+                await ref
+                    .read(progressServiceProvider)
+                    .markStep(day, review: true);
+                if (context.mounted) context.go('/writing/$day');
+              },
+              child: const Text('Continue to writing'),
             ),
           ],
         ),

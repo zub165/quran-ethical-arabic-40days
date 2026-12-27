@@ -1,0 +1,284 @@
+{
+  "day": 26,
+  "theme": "Trust and responsibility",
+  "title": "Render Trusts",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_سكن",
+    "w_b_سكن_2",
+    "w_b_راحة",
+    "w_b_تعب",
+    "w_b_نوم",
+    "w_b_سنة",
+    "w_b_يقظة",
+    "w_b_حلم_2",
+    "w_b_رؤيا",
+    "w_b_وحي",
+    "w_b_اوحى",
+    "w_b_الهام",
+    "w_b_الهم",
+    "w_b_فجور",
+    "w_b_زكى",
+    "w_b_دسى",
+    "w_b_خاب",
+    "w_b_افترى",
+    "w_b_بهتان",
+    "w_b_غيبة",
+    "w_b_نميمة",
+    "w_b_همز",
+    "w_b_لمز",
+    "w_b_سخر",
+    "w_b_استهزاء"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "4:58",
+      "surah": 4,
+      "ayah": 58,
+      "textUthmani": "۞ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ ٱلْأَمَـٰنَـٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُوا۟ بِٱلْعَدْلِ ۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓ ۗ إِنَّ ٱللَّهَ كَانَ سَمِيعًۢا بَصِيرًۭا",
+      "textImlaei": "۞ إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ ۚ إِنَّ اللَّهَ نِعِمَّا يَعِظُكُم بِهِ ۗ إِنَّ اللَّهَ كَانَ سَمِيعًا بَصِيرًا",
+      "translation": "Indeed, Allāh commands you to render trusts to whom they are due and when you judge between people to judge with justice. Excellent is that which Allāh instructs you. Indeed, Allāh is ever Hearing and Seeing.",
+      "audio": "audio/ayah/4_58.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "۞ إِنَّ",
+          "textImlaei": "۞ إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "يَأْمُرُكُمْ",
+          "textImlaei": "يَأْمُرُكُمْ",
+          "transliteration": "yamurukum",
+          "gloss": "orders you"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "أَن",
+          "textImlaei": "أَن",
+          "transliteration": "an",
+          "gloss": "to"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "تُؤَدُّوا۟",
+          "textImlaei": "تُؤَدُّوا",
+          "transliteration": "tu-addū",
+          "gloss": "render"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "ٱلْأَمَـٰنَـٰتِ",
+          "textImlaei": "الْأَمَانَاتِ",
+          "transliteration": "l-amānāti",
+          "gloss": "the trusts"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "إِلَىٰٓ",
+          "textImlaei": "إِلَىٰ",
+          "transliteration": "ilā",
+          "gloss": "to"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "أَهْلِهَا",
+          "textImlaei": "أَهْلِهَا",
+          "transliteration": "ahlihā",
+          "gloss": "their owners"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "وَإِذَا",
+          "textImlaei": "وَإِذَا",
+          "transliteration": "wa-idhā",
+          "gloss": "and when"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "حَكَمْتُم",
+          "textImlaei": "حَكَمْتُم",
+          "transliteration": "ḥakamtum",
+          "gloss": "you judge"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "بَيْنَ",
+          "textImlaei": "بَيْنَ",
+          "transliteration": "bayna",
+          "gloss": "between"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "ٱلنَّاسِ",
+          "textImlaei": "النَّاسِ",
+          "transliteration": "l-nāsi",
+          "gloss": "the people"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "أَن",
+          "textImlaei": "أَن",
+          "transliteration": "an",
+          "gloss": "to"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "تَحْكُمُوا۟",
+          "textImlaei": "تَحْكُمُوا",
+          "transliteration": "taḥkumū",
+          "gloss": "judge"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "بِٱلْعَدْلِ ۚ",
+          "textImlaei": "بِالْعَدْلِ ۚ",
+          "transliteration": "bil-ʿadli",
+          "gloss": "with justice"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "نِعِمَّا",
+          "textImlaei": "نِعِمَّا",
+          "transliteration": "niʿimmā",
+          "gloss": "excellently"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "يَعِظُكُم",
+          "textImlaei": "يَعِظُكُم",
+          "transliteration": "yaʿiẓukum",
+          "gloss": "advises you"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "بِهِۦٓ ۗ",
+          "textImlaei": "بِهِ ۗ",
+          "transliteration": "bihi",
+          "gloss": "with it"
+        },
+        {
+          "position": 21,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 22,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 23,
+          "wordId": null,
+          "textUthmani": "كَانَ",
+          "textImlaei": "كَانَ",
+          "transliteration": "kāna",
+          "gloss": "is"
+        },
+        {
+          "position": 24,
+          "wordId": null,
+          "textUthmani": "سَمِيعًۢا",
+          "textImlaei": "سَمِيعًا",
+          "transliteration": "samīʿan",
+          "gloss": "All-Hearing"
+        },
+        {
+          "position": 25,
+          "wordId": null,
+          "textUthmani": "بَصِيرًۭا",
+          "textImlaei": "بَصِيرًا",
+          "transliteration": "baṣīran",
+          "gloss": "All-Seeing"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_سكن",
+      "w_b_سكن_2",
+      "w_b_راحة",
+      "w_b_تعب",
+      "w_b_نوم"
+    ],
+    "sentencePrompt": "Write a short sentence using سكن.",
+    "modelSentence": "لِتَسْكُنُوا إِلَيْهَا."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "لِتَسْكُنُوا إِلَيْهَا.",
+        "transliteration": "سكن",
+        "translation": "That you may find rest in them.",
+        "audio": "audio/phrases/day26_p1.mp3"
+      },
+      {
+        "arabic": "إِنَّ صَلَاتَكَ سَكَنٌ لَهُمْ.",
+        "transliteration": "سكن_n",
+        "translation": "Indeed your prayer is a comfort for them.",
+        "audio": "audio/phrases/day26_p2.mp3"
+      },
+      {
+        "arabic": "راحة",
+        "transliteration": "راحة",
+        "translation": "rest",
+        "audio": "audio/phrases/day26_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

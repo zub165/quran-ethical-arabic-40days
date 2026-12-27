@@ -1,0 +1,230 @@
+{
+  "day": 4,
+  "theme": "Speech ethics and truth",
+  "title": "Say What Is Best",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_ibad",
+    "w_ahsan",
+    "w_shaytan",
+    "w_nazagha",
+    "w_bayna",
+    "w_aduww",
+    "w_mubin",
+    "w_rabbukum",
+    "w_a3lam",
+    "w_in_if",
+    "w_shaa",
+    "w_rahima",
+    "w_adhab",
+    "w_arsala",
+    "w_faddala",
+    "w_nabi",
+    "w_rasul",
+    "w_zabur",
+    "w_qul",
+    "w_allati",
+    "w_hiya",
+    "w_inna",
+    "w_kana",
+    "w_alladhina",
+    "w_amanu"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "17:53",
+      "surah": 17,
+      "ayah": 53,
+      "textUthmani": "وَقُل لِّعِبَادِى يَقُولُوا۟ ٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ ٱلشَّيْطَـٰنَ يَنزَغُ بَيْنَهُمْ ۚ إِنَّ ٱلشَّيْطَـٰنَ كَانَ لِلْإِنسَـٰنِ عَدُوًّۭا مُّبِينًۭا",
+      "textImlaei": "وَقُل لِّعِبَادِي يَقُولُوا الَّتِي هِيَ أَحْسَنُ ۚ إِنَّ الشَّيْطَانَ يَنزَغُ بَيْنَهُمْ ۚ إِنَّ الشَّيْطَانَ كَانَ لِلْإِنسَانِ عَدُوًّا مُّبِينًا",
+      "translation": "And tell My servants to say that which is best. Indeed, Satan induces [dissension] among them. Indeed Satan is ever, to mankind, a clear enemy.",
+      "audio": "audio/ayah/17_53.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَقُل",
+          "textImlaei": "وَقُل",
+          "transliteration": "waqul",
+          "gloss": "And say"
+        },
+        {
+          "position": 2,
+          "wordId": "w_ibad",
+          "textUthmani": "لِّعِبَادِى",
+          "textImlaei": "لِّعِبَادِي",
+          "transliteration": "liʿibādī",
+          "gloss": "to My slaves",
+          "root": "ع ب د",
+          "lemma": "عِبَاد"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "يَقُولُوا۟",
+          "textImlaei": "يَقُولُوا",
+          "transliteration": "yaqūlū",
+          "gloss": "(to) say"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "ٱلَّتِى",
+          "textImlaei": "الَّتِي",
+          "transliteration": "allatī",
+          "gloss": "that"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "هِىَ",
+          "textImlaei": "هِيَ",
+          "transliteration": "hiya",
+          "gloss": "which"
+        },
+        {
+          "position": 6,
+          "wordId": "w_ahsan",
+          "textUthmani": "أَحْسَنُ ۚ",
+          "textImlaei": "أَحْسَنُ ۚ",
+          "transliteration": "aḥsanu",
+          "gloss": "(is) best",
+          "root": "ح س ن",
+          "lemma": "أَحْسَن"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 8,
+          "wordId": "w_shaytan",
+          "textUthmani": "ٱلشَّيْطَـٰنَ",
+          "textImlaei": "الشَّيْطَانَ",
+          "transliteration": "l-shayṭāna",
+          "gloss": "the Shaitaan",
+          "root": "ش ط ن",
+          "lemma": "شَيْطَان"
+        },
+        {
+          "position": 9,
+          "wordId": "w_nazagha",
+          "textUthmani": "يَنزَغُ",
+          "textImlaei": "يَنزَغُ",
+          "transliteration": "yanzaghu",
+          "gloss": "sows discord",
+          "root": "ن ز غ",
+          "lemma": "نَزَغَ"
+        },
+        {
+          "position": 10,
+          "wordId": "w_bayna",
+          "textUthmani": "بَيْنَهُمْ ۚ",
+          "textImlaei": "بَيْنَهُمْ ۚ",
+          "transliteration": "baynahum",
+          "gloss": "between them",
+          "root": "—",
+          "lemma": "بَيْنَ"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 12,
+          "wordId": "w_shaytan",
+          "textUthmani": "ٱلشَّيْطَـٰنَ",
+          "textImlaei": "الشَّيْطَانَ",
+          "transliteration": "l-shayṭāna",
+          "gloss": "the Shaitaan",
+          "root": "ش ط ن",
+          "lemma": "شَيْطَان"
+        },
+        {
+          "position": 13,
+          "wordId": "w_kana",
+          "textUthmani": "كَانَ",
+          "textImlaei": "كَانَ",
+          "transliteration": "kāna",
+          "gloss": "is",
+          "root": "ك و ن",
+          "lemma": "كَانَ"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "لِلْإِنسَـٰنِ",
+          "textImlaei": "لِلْإِنسَانِ",
+          "transliteration": "lil'insāni",
+          "gloss": "to the man"
+        },
+        {
+          "position": 15,
+          "wordId": "w_aduww",
+          "textUthmani": "عَدُوًّۭا",
+          "textImlaei": "عَدُوًّا",
+          "transliteration": "ʿaduwwan",
+          "gloss": "an enemy",
+          "root": "ع د و",
+          "lemma": "عَدُوّ"
+        },
+        {
+          "position": 16,
+          "wordId": "w_mubin",
+          "textUthmani": "مُّبِينًۭا",
+          "textImlaei": "مُّبِينًا",
+          "transliteration": "mubīnan",
+          "gloss": "clear",
+          "root": "ب ي ن",
+          "lemma": "مُبِين"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_ahsan",
+      "w_qul",
+      "w_rasul",
+      "w_mubin",
+      "w_ibad"
+    ],
+    "sentencePrompt": "Write a sentence using أَحْسَن or قُلْ.",
+    "modelSentence": "أَقُولُ الَّتِي هِيَ أَحْسَنُ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "قُولُوا الَّتِي هِيَ أَحْسَنُ.",
+        "transliteration": "qulu allati hiya ahsan",
+        "translation": "Say that which is best.",
+        "audio": "audio/phrases/day4_p1.mp3"
+      },
+      {
+        "arabic": "الشَّيْطَانُ عَدُوٌّ مُبِينٌ.",
+        "transliteration": "ash-shaytanu aduwwun mubin",
+        "translation": "Satan is a clear enemy.",
+        "audio": "audio/phrases/day4_p2.mp3"
+      },
+      {
+        "arabic": "رَبِّي أَعْلَمُ.",
+        "transliteration": "rabbi a'lam",
+        "translation": "My Lord knows best.",
+        "audio": "audio/phrases/day4_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

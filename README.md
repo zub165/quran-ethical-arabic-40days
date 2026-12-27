@@ -35,4 +35,4 @@ See `content/schema/` and `content/packs/day1/`. The app currently loads bundled
 
 ## Status
 
-MVP vertical-slice scaffold. Next: wire FSRS + Drift persistence, add real audio/STT/handwriting services, connect remote manifest sync (Supabase/CDN), and complete scholar-reviewed 125-word slice.
+The app now ships a complete 40-day loop: 1,000 lemmas, one ayah per day, review, writing, and speaking. All 40 days are open. Progress, completion, and ratings persist on device. Phrase audio uses device Arabic TTS; ayah audio uses online Qari recitation. Sample content remains `reviewed: false` until scholar review.

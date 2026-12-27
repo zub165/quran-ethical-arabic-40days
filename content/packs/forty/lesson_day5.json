@@ -1,0 +1,262 @@
+{
+  "day": 5,
+  "theme": "Speech ethics and truth",
+  "title": "Know One Another",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_khalaqa",
+    "w_dhakar",
+    "w_untha",
+    "w_ja3ala",
+    "w_shuub",
+    "w_qabail",
+    "w_ta3arafa",
+    "w_akram",
+    "w_atqa",
+    "w_taqwa",
+    "w_karim",
+    "w_3inda",
+    "w_khayr",
+    "w_sharr",
+    "w_nafs",
+    "w_insan",
+    "w_umma",
+    "w_qawm",
+    "w_arabi",
+    "w_lisan_ar",
+    "w_fahm",
+    "w_tilawa",
+    "w_qaraa",
+    "w_3ilm",
+    "w_3aql"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "49:13",
+      "surah": 49,
+      "ayah": 13,
+      "textUthmani": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَـٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَـٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+      "textImlaei": "يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ",
+      "translation": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allāh is the most righteous1 of you. Indeed, Allāh is Knowing and Aware.",
+      "audio": "audio/ayah/49_13.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "يَـٰٓأَيُّهَا",
+          "textImlaei": "يَا أَيُّهَا",
+          "transliteration": "yāayyuhā",
+          "gloss": "O mankind"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلنَّاسُ",
+          "textImlaei": "النَّاسُ",
+          "transliteration": "l-nāsu",
+          "gloss": "O mankind"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "إِنَّا",
+          "textImlaei": "إِنَّا",
+          "transliteration": "innā",
+          "gloss": "Indeed, We"
+        },
+        {
+          "position": 4,
+          "wordId": "w_khalaqa",
+          "textUthmani": "خَلَقْنَـٰكُم",
+          "textImlaei": "خَلَقْنَاكُم",
+          "transliteration": "khalaqnākum",
+          "gloss": "created you",
+          "root": "خ ل ق",
+          "lemma": "خَلَقَ"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "مِّن",
+          "textImlaei": "مِّن",
+          "transliteration": "min",
+          "gloss": "from"
+        },
+        {
+          "position": 6,
+          "wordId": "w_dhakar",
+          "textUthmani": "ذَكَرٍۢ",
+          "textImlaei": "ذَكَرٍ",
+          "transliteration": "dhakarin",
+          "gloss": "a male",
+          "root": "ذ ك ر",
+          "lemma": "ذَكَر"
+        },
+        {
+          "position": 7,
+          "wordId": "w_untha",
+          "textUthmani": "وَأُنثَىٰ",
+          "textImlaei": "وَأُنثَىٰ",
+          "transliteration": "wa-unthā",
+          "gloss": "and a female",
+          "root": "أ ن ث",
+          "lemma": "أُنْثَىٰ"
+        },
+        {
+          "position": 8,
+          "wordId": "w_ja3ala",
+          "textUthmani": "وَجَعَلْنَـٰكُمْ",
+          "textImlaei": "وَجَعَلْنَاكُمْ",
+          "transliteration": "wajaʿalnākum",
+          "gloss": "and We made you",
+          "root": "ج ع ل",
+          "lemma": "جَعَلَ"
+        },
+        {
+          "position": 9,
+          "wordId": "w_shuub",
+          "textUthmani": "شُعُوبًۭا",
+          "textImlaei": "شُعُوبًا",
+          "transliteration": "shuʿūban",
+          "gloss": "nations",
+          "root": "ش ع ب",
+          "lemma": "شُعُوب"
+        },
+        {
+          "position": 10,
+          "wordId": "w_qabail",
+          "textUthmani": "وَقَبَآئِلَ",
+          "textImlaei": "وَقَبَائِلَ",
+          "transliteration": "waqabāila",
+          "gloss": "and tribes",
+          "root": "ق ب ل",
+          "lemma": "قَبَائِل"
+        },
+        {
+          "position": 11,
+          "wordId": "w_ta3arafa",
+          "textUthmani": "لِتَعَارَفُوٓا۟ ۚ",
+          "textImlaei": "لِتَعَارَفُوا ۚ",
+          "transliteration": "litaʿārafū",
+          "gloss": "that you may know one another",
+          "root": "ع ر ف",
+          "lemma": "تَعَارَفَ"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 13,
+          "wordId": "w_akram",
+          "textUthmani": "أَكْرَمَكُمْ",
+          "textImlaei": "أَكْرَمَكُمْ",
+          "transliteration": "akramakum",
+          "gloss": "(the) most noble of you",
+          "root": "ك ر م",
+          "lemma": "أَكْرَم"
+        },
+        {
+          "position": 14,
+          "wordId": "w_3inda",
+          "textUthmani": "عِندَ",
+          "textImlaei": "عِندَ",
+          "transliteration": "ʿinda",
+          "gloss": "near",
+          "root": "—",
+          "lemma": "عِنْدَ"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "ٱللَّهِ",
+          "textImlaei": "اللَّهِ",
+          "transliteration": "l-lahi",
+          "gloss": "Allah"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "أَتْقَىٰكُمْ ۚ",
+          "textImlaei": "أَتْقَاكُمْ ۚ",
+          "transliteration": "atqākum",
+          "gloss": "(is the) most righteous of you"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "عَلِيمٌ",
+          "textImlaei": "عَلِيمٌ",
+          "transliteration": "ʿalīmun",
+          "gloss": "(is) All-Knower"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "خَبِيرٌۭ",
+          "textImlaei": "خَبِيرٌ",
+          "transliteration": "khabīrun",
+          "gloss": "All-Aware"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_taqwa",
+      "w_khayr",
+      "w_qaraa",
+      "w_3ilm",
+      "w_khalaqa"
+    ],
+    "sentencePrompt": "Write a sentence using تَقْوَىٰ or عِلْم.",
+    "modelSentence": "أَطْلُبُ الْعِلْمَ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "يَا أَيُّهَا النَّاسُ.",
+        "transliteration": "ya ayyuha an-nas",
+        "translation": "O mankind.",
+        "audio": "audio/phrases/day5_p1.mp3"
+      },
+      {
+        "arabic": "أَطْلُبُ الْعِلْمَ.",
+        "transliteration": "atlubu al-ilm",
+        "translation": "I seek knowledge.",
+        "audio": "audio/phrases/day5_p2.mp3"
+      },
+      {
+        "arabic": "التَّقْوَىٰ خَيْرٌ.",
+        "transliteration": "at-taqwa khayr",
+        "translation": "God-consciousness is good.",
+        "audio": "audio/phrases/day5_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

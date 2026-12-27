@@ -1,0 +1,164 @@
+{
+  "day": 22,
+  "theme": "Family and community",
+  "title": "Believers Are Brothers",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_نفس_2",
+    "w_b_قصاص",
+    "w_b_دية",
+    "w_b_عفو",
+    "w_b_صفح",
+    "w_b_جميل",
+    "w_b_صبر جميل",
+    "w_b_هجر",
+    "w_b_هجرة",
+    "w_b_جهاد",
+    "w_b_جاهد",
+    "w_b_سعى",
+    "w_b_عمل",
+    "w_b_كسب",
+    "w_b_كسب_2",
+    "w_b_جزاء",
+    "w_b_حساب",
+    "w_b_ميزان",
+    "w_b_ثقل",
+    "w_b_خف",
+    "w_b_ذرة",
+    "w_b_مثقال",
+    "w_b_خير",
+    "w_b_شر",
+    "w_b_رأى"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "49:10",
+      "surah": 49,
+      "ayah": 10,
+      "textUthmani": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+      "textImlaei": "إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ ۚ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+      "translation": "The believers are but brothers, so make settlement between your brothers. And fear Allāh that you may receive mercy.",
+      "audio": "audio/ayah/49_10.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "إِنَّمَا",
+          "textImlaei": "إِنَّمَا",
+          "transliteration": "innamā",
+          "gloss": "Only"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلْمُؤْمِنُونَ",
+          "textImlaei": "الْمُؤْمِنُونَ",
+          "transliteration": "l-mu'minūna",
+          "gloss": "the believers"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "إِخْوَةٌۭ",
+          "textImlaei": "إِخْوَةٌ",
+          "transliteration": "ikh'watun",
+          "gloss": "(are) brothers"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "فَأَصْلِحُوا۟",
+          "textImlaei": "فَأَصْلِحُوا",
+          "transliteration": "fa-aṣliḥū",
+          "gloss": "so make peace"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "بَيْنَ",
+          "textImlaei": "بَيْنَ",
+          "transliteration": "bayna",
+          "gloss": "between"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "أَخَوَيْكُمْ ۚ",
+          "textImlaei": "أَخَوَيْكُمْ ۚ",
+          "transliteration": "akhawaykum",
+          "gloss": "your brothers"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَٱتَّقُوا۟",
+          "textImlaei": "وَاتَّقُوا",
+          "transliteration": "wa-ittaqū",
+          "gloss": "and fear Allah"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "and fear Allah"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "لَعَلَّكُمْ",
+          "textImlaei": "لَعَلَّكُمْ",
+          "transliteration": "laʿallakum",
+          "gloss": "so that you may"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "تُرْحَمُونَ",
+          "textImlaei": "تُرْحَمُونَ",
+          "transliteration": "tur'ḥamūna",
+          "gloss": "receive mercy"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_نفس_2",
+      "w_b_قصاص",
+      "w_b_دية",
+      "w_b_عفو",
+      "w_b_صفح"
+    ],
+    "sentencePrompt": "Write a short sentence using نفس_kill.",
+    "modelSentence": "مَنْ قَتَلَ نَفْسًا."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "مَنْ قَتَلَ نَفْسًا.",
+        "transliteration": "نفس_kill",
+        "translation": "Whoever kills a soul.",
+        "audio": "audio/phrases/day22_p1.mp3"
+      },
+      {
+        "arabic": "وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ.",
+        "transliteration": "قصاص",
+        "translation": "And there is life for you in legal retribution.",
+        "audio": "audio/phrases/day22_p2.mp3"
+      },
+      {
+        "arabic": "فَدِيَةٌ مُسَلَّمَةٌ إِلَىٰ أَهْلِهِ.",
+        "transliteration": "دية",
+        "translation": "Then compensation delivered to his family.",
+        "audio": "audio/phrases/day22_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

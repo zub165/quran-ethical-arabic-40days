@@ -1,0 +1,228 @@
+{
+  "day": 18,
+  "theme": "Humility and forgiveness",
+  "title": "Forgive Those Near You",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_ورث",
+    "w_b_وصية",
+    "w_b_دين_2",
+    "w_b_قرض",
+    "w_b_رهن",
+    "w_b_امانة",
+    "w_b_ادى",
+    "w_b_خان",
+    "w_b_خيانة",
+    "w_b_عهد",
+    "w_b_ميثاق",
+    "w_b_وعد",
+    "w_b_وعد_2",
+    "w_b_اوفى",
+    "w_b_عقد",
+    "w_b_يمين",
+    "w_b_حلف",
+    "w_b_نذر",
+    "w_b_نذر_2",
+    "w_b_صدق",
+    "w_b_كذب",
+    "w_b_نفاق",
+    "w_b_منافق",
+    "w_b_رياء",
+    "w_b_سمعة"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "64:14",
+      "surah": 64,
+      "ayah": 14,
+      "textUthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ مِنْ أَزْوَٰجِكُمْ وَأَوْلَـٰدِكُمْ عَدُوًّۭا لَّكُمْ فَٱحْذَرُوهُمْ ۚ وَإِن تَعْفُوا۟ وَتَصْفَحُوا۟ وَتَغْفِرُوا۟ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+      "textImlaei": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِنَّ مِنْ أَزْوَاجِكُمْ وَأَوْلَادِكُمْ عَدُوًّا لَّكُمْ فَاحْذَرُوهُمْ ۚ وَإِن تَعْفُوا وَتَصْفَحُوا وَتَغْفِرُوا فَإِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ",
+      "translation": "O you who have believed, indeed, among your spouses and your children are enemies to you, so beware of them. But if you pardon and overlook and forgive - then indeed, Allāh is Forgiving and Merciful.",
+      "audio": "audio/ayah/64_14.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "يَـٰٓأَيُّهَا",
+          "textImlaei": "يَا أَيُّهَا",
+          "transliteration": "yāayyuhā",
+          "gloss": "O"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "(you) who"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ءَامَنُوٓا۟",
+          "textImlaei": "آمَنُوا",
+          "transliteration": "āmanū",
+          "gloss": "believe"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "مِنْ",
+          "textImlaei": "مِنْ",
+          "transliteration": "min",
+          "gloss": "from"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "أَزْوَٰجِكُمْ",
+          "textImlaei": "أَزْوَاجِكُمْ",
+          "transliteration": "azwājikum",
+          "gloss": "your spouses"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَأَوْلَـٰدِكُمْ",
+          "textImlaei": "وَأَوْلَادِكُمْ",
+          "transliteration": "wa-awlādikum",
+          "gloss": "and your children"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "عَدُوًّۭا",
+          "textImlaei": "عَدُوًّا",
+          "transliteration": "ʿaduwwan",
+          "gloss": "(are) enemies"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "لَّكُمْ",
+          "textImlaei": "لَّكُمْ",
+          "transliteration": "lakum",
+          "gloss": "to you"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "فَٱحْذَرُوهُمْ ۚ",
+          "textImlaei": "فَاحْذَرُوهُمْ ۚ",
+          "transliteration": "fa-iḥ'dharūhum",
+          "gloss": "so beware of them"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "وَإِن",
+          "textImlaei": "وَإِن",
+          "transliteration": "wa-in",
+          "gloss": "But if"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "تَعْفُوا۟",
+          "textImlaei": "تَعْفُوا",
+          "transliteration": "taʿfū",
+          "gloss": "you pardon"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "وَتَصْفَحُوا۟",
+          "textImlaei": "وَتَصْفَحُوا",
+          "transliteration": "wataṣfaḥū",
+          "gloss": "and overlook"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "وَتَغْفِرُوا۟",
+          "textImlaei": "وَتَغْفِرُوا",
+          "transliteration": "wataghfirū",
+          "gloss": "and forgive"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "فَإِنَّ",
+          "textImlaei": "فَإِنَّ",
+          "transliteration": "fa-inna",
+          "gloss": "then indeed"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "غَفُورٌۭ",
+          "textImlaei": "غَفُورٌ",
+          "transliteration": "ghafūrun",
+          "gloss": "(is) Oft-Forgiving"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "رَّحِيمٌ",
+          "textImlaei": "رَّحِيمٌ",
+          "transliteration": "raḥīmun",
+          "gloss": "Most Merciful"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_ورث",
+      "w_b_وصية",
+      "w_b_دين_2",
+      "w_b_قرض",
+      "w_b_رهن"
+    ],
+    "sentencePrompt": "Write a short sentence using ورث.",
+    "modelSentence": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ.",
+        "transliteration": "ورث",
+        "translation": "And Sulayman inherited Dawud.",
+        "audio": "audio/phrases/day18_p1.mp3"
+      },
+      {
+        "arabic": "مِنْ بَعْدِ وَصِيَّةٍ.",
+        "transliteration": "وصية_r",
+        "translation": "After a bequest.",
+        "audio": "audio/phrases/day18_p2.mp3"
+      },
+      {
+        "arabic": "مِنْ بَعْدِ وَصِيَّةٍ يُوصِي بِهَا أَوْ دَيْنٍ.",
+        "transliteration": "دين_debt",
+        "translation": "After a bequest he makes or a debt.",
+        "audio": "audio/phrases/day18_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

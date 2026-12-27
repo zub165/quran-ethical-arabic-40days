@@ -1,0 +1,222 @@
+{
+  "day": 31,
+  "theme": "Compassion and generosity",
+  "title": "Spend by Night and Day",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_550_هو",
+    "w_pad_551_هم",
+    "w_pad_552_نحن",
+    "w_pad_553_انا",
+    "w_pad_554_انت",
+    "w_pad_555_كل",
+    "w_pad_556_بعض",
+    "w_pad_557_غير",
+    "w_pad_558_مثل",
+    "w_pad_559_شيء",
+    "w_pad_560_امر",
+    "w_pad_561_من",
+    "w_pad_562_الى",
+    "w_pad_563_على",
+    "w_pad_564_في",
+    "w_pad_565_عن",
+    "w_pad_566_مع",
+    "w_pad_567_هذا",
+    "w_pad_568_ذلك",
+    "w_pad_569_الذي",
+    "w_pad_570_هو",
+    "w_pad_571_هم",
+    "w_pad_572_نحن",
+    "w_pad_573_انا",
+    "w_pad_574_انت"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "2:274",
+      "surah": 2,
+      "ayah": 274,
+      "textUthmani": "ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُم بِٱلَّيْلِ وَٱلنَّهَارِ سِرًّۭا وَعَلَانِيَةًۭ فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+      "textImlaei": "الَّذِينَ يُنفِقُونَ أَمْوَالَهُم بِاللَّيْلِ وَالنَّهَارِ سِرًّا وَعَلَانِيَةً فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+      "translation": "Those who spend their wealth [in Allāh's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve.",
+      "audio": "audio/ayah/2_274.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "Those who"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "يُنفِقُونَ",
+          "textImlaei": "يُنفِقُونَ",
+          "transliteration": "yunfiqūna",
+          "gloss": "spend"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "أَمْوَٰلَهُم",
+          "textImlaei": "أَمْوَالَهُم",
+          "transliteration": "amwālahum",
+          "gloss": "their wealth"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "بِٱلَّيْلِ",
+          "textImlaei": "بِاللَّيْلِ",
+          "transliteration": "bi-al-layli",
+          "gloss": "by night"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "وَٱلنَّهَارِ",
+          "textImlaei": "وَالنَّهَارِ",
+          "transliteration": "wal-nahāri",
+          "gloss": "and day"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "سِرًّۭا",
+          "textImlaei": "سِرًّا",
+          "transliteration": "sirran",
+          "gloss": "secretly"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَعَلَانِيَةًۭ",
+          "textImlaei": "وَعَلَانِيَةً",
+          "transliteration": "waʿalāniyatan",
+          "gloss": "and openly"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "فَلَهُمْ",
+          "textImlaei": "فَلَهُمْ",
+          "transliteration": "falahum",
+          "gloss": "then for them"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "أَجْرُهُمْ",
+          "textImlaei": "أَجْرُهُمْ",
+          "transliteration": "ajruhum",
+          "gloss": "(is) their reward"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "عِندَ",
+          "textImlaei": "عِندَ",
+          "transliteration": "ʿinda",
+          "gloss": "with"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "رَبِّهِمْ",
+          "textImlaei": "رَبِّهِمْ",
+          "transliteration": "rabbihim",
+          "gloss": "their Lord"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "وَلَا",
+          "textImlaei": "وَلَا",
+          "transliteration": "walā",
+          "gloss": "and no"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "خَوْفٌ",
+          "textImlaei": "خَوْفٌ",
+          "transliteration": "khawfun",
+          "gloss": "fear"
+        },
+        {
+          "position": 14,
+          "wordId": "w_pad_563_على",
+          "textUthmani": "عَلَيْهِمْ",
+          "textImlaei": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "gloss": "on them",
+          "root": "—",
+          "lemma": "على"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "وَلَا",
+          "textImlaei": "وَلَا",
+          "transliteration": "walā",
+          "gloss": "and not"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "هُمْ",
+          "textImlaei": "هُمْ",
+          "transliteration": "hum",
+          "gloss": "they"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "يَحْزَنُونَ",
+          "textImlaei": "يَحْزَنُونَ",
+          "transliteration": "yaḥzanūna",
+          "gloss": "will grieve"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_550_هو",
+      "w_pad_551_هم",
+      "w_pad_552_نحن",
+      "w_pad_553_انا",
+      "w_pad_554_انت"
+    ],
+    "sentencePrompt": "Write a short sentence using هو.",
+    "modelSentence": "هُوَ اللَّهُ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "هُوَ اللَّهُ.",
+        "transliteration": "هو",
+        "translation": "He is Allah.",
+        "audio": "audio/phrases/day31_p1.mp3"
+      },
+      {
+        "arabic": "هُمْ يُوقِنُونَ.",
+        "transliteration": "هم",
+        "translation": "They are certain.",
+        "audio": "audio/phrases/day31_p2.mp3"
+      },
+      {
+        "arabic": "نَحْنُ نَقُصُّ.",
+        "transliteration": "نحن",
+        "translation": "We relate.",
+        "audio": "audio/phrases/day31_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

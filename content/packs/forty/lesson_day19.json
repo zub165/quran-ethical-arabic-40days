@@ -1,0 +1,244 @@
+{
+  "day": 19,
+  "theme": "Humility and forgiveness",
+  "title": "Do Not Despair of Mercy",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_كبر",
+    "w_b_كبر_2",
+    "w_b_متكبر",
+    "w_b_تواضع",
+    "w_b_خفض",
+    "w_b_ذل",
+    "w_b_عزة",
+    "w_b_كرامة",
+    "w_b_حياء",
+    "w_b_عفة",
+    "w_b_غض",
+    "w_b_ستر",
+    "w_b_حفظ",
+    "w_b_حافظ",
+    "w_b_رقيب",
+    "w_b_حفيظ",
+    "w_b_وكيل",
+    "w_b_حسب",
+    "w_b_كفى",
+    "w_b_توكل",
+    "w_b_توكل_2",
+    "w_b_يقين",
+    "w_b_ايقن",
+    "w_b_شك",
+    "w_b_ريب"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "39:53",
+      "surah": 39,
+      "ayah": 53,
+      "textUthmani": "۞ قُلْ يَـٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+      "textImlaei": "۞ قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ",
+      "translation": "Say, \"O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allāh. Indeed, Allāh forgives all sins.1 Indeed, it is He who is the Forgiving, the Merciful.\"",
+      "audio": "audio/ayah/39_53.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "۞ قُلْ",
+          "textImlaei": "۞ قُلْ",
+          "transliteration": "qul",
+          "gloss": "Say"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "يَـٰعِبَادِىَ",
+          "textImlaei": "يَا عِبَادِيَ",
+          "transliteration": "yāʿibādiya",
+          "gloss": "O My slaves"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "Those who"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "أَسْرَفُوا۟",
+          "textImlaei": "أَسْرَفُوا",
+          "transliteration": "asrafū",
+          "gloss": "have transgressed"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "عَلَىٰٓ",
+          "textImlaei": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "gloss": "against"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "أَنفُسِهِمْ",
+          "textImlaei": "أَنفُسِهِمْ",
+          "transliteration": "anfusihim",
+          "gloss": "themselves"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "لَا",
+          "textImlaei": "لَا",
+          "transliteration": "lā",
+          "gloss": "(do) not"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "تَقْنَطُوا۟",
+          "textImlaei": "تَقْنَطُوا",
+          "transliteration": "taqnaṭū",
+          "gloss": "despair"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "مِن",
+          "textImlaei": "مِن",
+          "transliteration": "min",
+          "gloss": "of"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "رَّحْمَةِ",
+          "textImlaei": "رَّحْمَةِ",
+          "transliteration": "raḥmati",
+          "gloss": "(the) Mercy"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "ٱللَّهِ ۚ",
+          "textImlaei": "اللَّهِ ۚ",
+          "transliteration": "l-lahi",
+          "gloss": "(of) Allah"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "يَغْفِرُ",
+          "textImlaei": "يَغْفِرُ",
+          "transliteration": "yaghfiru",
+          "gloss": "forgives"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "ٱلذُّنُوبَ",
+          "textImlaei": "الذُّنُوبَ",
+          "transliteration": "l-dhunūba",
+          "gloss": "the sins"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "جَمِيعًا ۚ",
+          "textImlaei": "جَمِيعًا ۚ",
+          "transliteration": "jamīʿan",
+          "gloss": "all"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "إِنَّهُۥ",
+          "textImlaei": "إِنَّهُ",
+          "transliteration": "innahu",
+          "gloss": "Indeed He"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "هُوَ",
+          "textImlaei": "هُوَ",
+          "transliteration": "huwa",
+          "gloss": "He"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "ٱلْغَفُورُ",
+          "textImlaei": "الْغَفُورُ",
+          "transliteration": "l-ghafūru",
+          "gloss": "(is) the Oft-Forgiving"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "ٱلرَّحِيمُ",
+          "textImlaei": "الرَّحِيمُ",
+          "transliteration": "l-raḥīmu",
+          "gloss": "the Most Merciful"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_كبر",
+      "w_b_كبر_2",
+      "w_b_متكبر",
+      "w_b_تواضع",
+      "w_b_خفض"
+    ],
+    "sentencePrompt": "Write a short sentence using كبر.",
+    "modelSentence": "اسْتَكْبَرُوا."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "اسْتَكْبَرُوا.",
+        "transliteration": "كبر",
+        "translation": "They were arrogant.",
+        "audio": "audio/phrases/day19_p1.mp3"
+      },
+      {
+        "arabic": "إِنْ فِي صُدُورِهِمْ إِلَّا كِبْرٌ.",
+        "transliteration": "كبر_n",
+        "translation": "There is nothing in their chests except pride.",
+        "audio": "audio/phrases/day19_p2.mp3"
+      },
+      {
+        "arabic": "إِنَّهُ لَا يُحِبُّ الْمُسْتَكْبِرِينَ.",
+        "transliteration": "متكبر",
+        "translation": "Indeed He does not love the arrogant.",
+        "audio": "audio/phrases/day19_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

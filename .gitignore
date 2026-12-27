@@ -20,3 +20,10 @@ app/macos/Flutter/ephemeral/
 
 # Misc
 *.log
+__pycache__/
+*.pyc
+
+# Android upload signing (never commit)
+app/android/key.properties
+app/android/app/upload-keystore.jks
+app/android/upload-keystore.jks

@@ -1,0 +1,172 @@
+{
+  "day": 20,
+  "theme": "Humility and forgiveness",
+  "title": "Kind Speech and Forgiveness",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_ظن",
+    "w_b_علم",
+    "w_b_جهل",
+    "w_b_جاهل",
+    "w_b_حلم",
+    "w_b_غضب",
+    "w_b_غضب_2",
+    "w_b_كظم",
+    "w_b_غيظ",
+    "w_b_حسد",
+    "w_b_حسد_2",
+    "w_b_غل",
+    "w_b_حقد",
+    "w_b_بغض",
+    "w_b_عداوة",
+    "w_b_حب_2",
+    "w_b_احب",
+    "w_b_ود",
+    "w_b_مودة",
+    "w_b_رحمة",
+    "w_b_رأفة",
+    "w_b_رفق",
+    "w_b_لين",
+    "w_b_شدة",
+    "w_b_عسر"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "2:263",
+      "surah": 2,
+      "ayah": 263,
+      "textUthmani": "۞ قَوْلٌۭ مَّعْرُوفٌۭ وَمَغْفِرَةٌ خَيْرٌۭ مِّن صَدَقَةٍۢ يَتْبَعُهَآ أَذًۭى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌۭ",
+      "textImlaei": "۞ قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَا أَذًى ۗ وَاللَّهُ غَنِيٌّ حَلِيمٌ",
+      "translation": "Kind speech and forgiveness are better than charity followed by injury. And Allāh is Free of need and Forbearing.",
+      "audio": "audio/ayah/2_263.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "۞ قَوْلٌۭ",
+          "textImlaei": "۞ قَوْلٌ",
+          "transliteration": "qawlun",
+          "gloss": "A word"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "مَّعْرُوفٌۭ",
+          "textImlaei": "مَّعْرُوفٌ",
+          "transliteration": "maʿrūfun",
+          "gloss": "kind"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "وَمَغْفِرَةٌ",
+          "textImlaei": "وَمَغْفِرَةٌ",
+          "transliteration": "wamaghfiratun",
+          "gloss": "and (seeking) forgiveness"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "خَيْرٌۭ",
+          "textImlaei": "خَيْرٌ",
+          "transliteration": "khayrun",
+          "gloss": "(are) better"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "مِّن",
+          "textImlaei": "مِّن",
+          "transliteration": "min",
+          "gloss": "than"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "صَدَقَةٍۢ",
+          "textImlaei": "صَدَقَةٍ",
+          "transliteration": "ṣadaqatin",
+          "gloss": "a charity"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "يَتْبَعُهَآ",
+          "textImlaei": "يَتْبَعُهَا",
+          "transliteration": "yatbaʿuhā",
+          "gloss": "followed [it]"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "أَذًۭى ۗ",
+          "textImlaei": "أَذًى ۗ",
+          "transliteration": "adhan",
+          "gloss": "(by) hurt"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "وَٱللَّهُ",
+          "textImlaei": "وَاللَّهُ",
+          "transliteration": "wal-lahu",
+          "gloss": "And Allah"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "غَنِىٌّ",
+          "textImlaei": "غَنِيٌّ",
+          "transliteration": "ghaniyyun",
+          "gloss": "(is) All-Sufficient"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "حَلِيمٌۭ",
+          "textImlaei": "حَلِيمٌ",
+          "transliteration": "ḥalīmun",
+          "gloss": "All-Forbearing"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_ظن",
+      "w_b_علم",
+      "w_b_جهل",
+      "w_b_جاهل",
+      "w_b_حلم"
+    ],
+    "sentencePrompt": "Write a short sentence using ظن.",
+    "modelSentence": "إِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "إِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا.",
+        "transliteration": "ظن",
+        "translation": "Indeed assumption does not avail against the truth at all.",
+        "audio": "audio/phrases/day20_p1.mp3"
+      },
+      {
+        "arabic": "اللَّهُ يَعْلَمُ.",
+        "transliteration": "علم_v",
+        "translation": "Allah knows.",
+        "audio": "audio/phrases/day20_p2.mp3"
+      },
+      {
+        "arabic": "إِنِّي أَعِظُكَ أَنْ تَكُونَ مِنَ الْجَاهِلِينَ.",
+        "transliteration": "جهل",
+        "translation": "I advise you lest you be of the ignorant.",
+        "audio": "audio/phrases/day20_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

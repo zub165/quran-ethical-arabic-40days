@@ -1,0 +1,172 @@
+{
+  "day": 12,
+  "theme": "Patience and gratitude",
+  "title": "If You Are Grateful",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_بحر",
+    "w_b_نهر",
+    "w_b_ماء",
+    "w_b_مطر",
+    "w_b_ريح",
+    "w_b_سحاب",
+    "w_b_ظل",
+    "w_b_نور",
+    "w_b_نار",
+    "w_b_تراب",
+    "w_b_طين",
+    "w_b_حجر",
+    "w_b_حديد",
+    "w_b_ذهب",
+    "w_b_فضة",
+    "w_b_شجر",
+    "w_b_زرع",
+    "w_b_ثمر",
+    "w_b_نخل",
+    "w_b_عنب",
+    "w_b_زيتون",
+    "w_b_تين",
+    "w_b_رمان",
+    "w_b_بقل",
+    "w_b_حب"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "14:7",
+      "surah": 14,
+      "ayah": 7,
+      "textUthmani": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌۭ",
+      "textImlaei": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
+      "translation": "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.'\"",
+      "audio": "audio/ayah/14_7.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَإِذْ",
+          "textImlaei": "وَإِذْ",
+          "transliteration": "wa-idh",
+          "gloss": "And when"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "تَأَذَّنَ",
+          "textImlaei": "تَأَذَّنَ",
+          "transliteration": "ta-adhana",
+          "gloss": "proclaimed"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "رَبُّكُمْ",
+          "textImlaei": "رَبُّكُمْ",
+          "transliteration": "rabbukum",
+          "gloss": "your Lord"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "لَئِن",
+          "textImlaei": "لَئِن",
+          "transliteration": "la-in",
+          "gloss": "If"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "شَكَرْتُمْ",
+          "textImlaei": "شَكَرْتُمْ",
+          "transliteration": "shakartum",
+          "gloss": "you are thankful"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "لَأَزِيدَنَّكُمْ ۖ",
+          "textImlaei": "لَأَزِيدَنَّكُمْ ۖ",
+          "transliteration": "la-azīdannakum",
+          "gloss": "surely I will increase you"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَلَئِن",
+          "textImlaei": "وَلَئِن",
+          "transliteration": "wala-in",
+          "gloss": "but if"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "كَفَرْتُمْ",
+          "textImlaei": "كَفَرْتُمْ",
+          "transliteration": "kafartum",
+          "gloss": "you are ungrateful"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "indeed"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "عَذَابِى",
+          "textImlaei": "عَذَابِي",
+          "transliteration": "ʿadhābī",
+          "gloss": "My punishment"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "لَشَدِيدٌۭ",
+          "textImlaei": "لَشَدِيدٌ",
+          "transliteration": "lashadīdun",
+          "gloss": "(is) surely severe"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_بحر",
+      "w_b_نهر",
+      "w_b_ماء",
+      "w_b_مطر",
+      "w_b_ريح"
+    ],
+    "sentencePrompt": "Write a short sentence using بحر.",
+    "modelSentence": "وَالْبَحْرِ الْمَسْجُورِ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "وَالْبَحْرِ الْمَسْجُورِ.",
+        "transliteration": "بحر",
+        "translation": "By the sea set on fire.",
+        "audio": "audio/phrases/day12_p1.mp3"
+      },
+      {
+        "arabic": "تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ.",
+        "transliteration": "نهر",
+        "translation": "Rivers flow beneath them.",
+        "audio": "audio/phrases/day12_p2.mp3"
+      },
+      {
+        "arabic": "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ.",
+        "transliteration": "ماء",
+        "translation": "We made from water every living thing.",
+        "audio": "audio/phrases/day12_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

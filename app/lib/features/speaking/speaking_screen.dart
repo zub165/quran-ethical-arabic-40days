@@ -1,25 +1,68 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_tts/flutter_tts.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../core/theme/app_theme.dart';
+import '../../shared/models/lesson.dart';
 import '../../shared/providers.dart';
 import '../../shared/services/quran_audio_service.dart';
 import '../../shared/widgets/audio_play_button.dart';
 
-class SpeakingScreen extends ConsumerWidget {
+class SpeakingScreen extends ConsumerStatefulWidget {
   final int day;
   const SpeakingScreen({super.key, required this.day});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final async = ref.watch(speakingDataProvider(day));
+  ConsumerState<SpeakingScreen> createState() => _SpeakingScreenState();
+}
+
+class _SpeakingScreenState extends ConsumerState<SpeakingScreen> {
+  final FlutterTts _tts = FlutterTts();
+  final Set<int> _practiced = {};
+
+  @override
+  void initState() {
+    super.initState();
+    _tts.setLanguage('ar');
+    _tts.setSpeechRate(0.4);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      ref.read(progressServiceProvider).markStep(widget.day, lesson: true);
+    });
+  }
+
+  @override
+  void dispose() {
+    _tts.stop();
+    super.dispose();
+  }
+
+  Future<void> _speak(String text) async {
+    await _tts.stop();
+    await _tts.speak(text);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final async = ref.watch(speakingDataProvider(widget.day));
     final recitersAsync = ref.watch(recitersProvider);
     final selectedReciterId = ref.watch(selectedReciterIdProvider);
 
     return Scaffold(
-      appBar: AppBar(title: Text('Speak • Day $day')),
+      appBar: AppBar(
+        title: Text('Speak • Day ${widget.day}'),
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back_rounded),
+          onPressed: () => context.go('/writing/${widget.day}'),
+        ),
+      ),
       body: async.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
+        loading: () => const Column(
+          children: [
+            LinearProgressIndicator(minHeight: 3),
+            Expanded(child: Center(child: Text('Loading speaking drill…'))),
+          ],
+        ),
         error: (e, _) =>
             Center(child: Text('Could not load speaking drill: $e')),
         data: (lesson) {
@@ -54,7 +97,7 @@ class SpeakingScreen extends ConsumerWidget {
                     ),
                     const SizedBox(height: 6),
                     const Text(
-                      'Listen to a real Qari recitation online, then repeat the phrase aloud. Use self-check honestly (ASR comes next).',
+                      'Listen to the ayah, then repeat it slowly. Practice phrases use the device Arabic voice.',
                     ),
                     const SizedBox(height: 12),
                     DropdownButtonFormField<int>(
@@ -89,8 +132,7 @@ class SpeakingScreen extends ConsumerWidget {
                     if (ayah != null) ...[
                       const SizedBox(height: 12),
                       AudioPlayButton(
-                        label:
-                            'Play ayah ${ayah.verseKey} by ${selected.name.split(' ').last}',
+                        label: 'Play ayah ${ayah.verseKey}',
                         urlBuilder: () async => QuranAudioService.everyAyahUrl(
                           surah: ayah.surah,
                           ayah: ayah.ayah,
@@ -108,8 +150,11 @@ class SpeakingScreen extends ConsumerWidget {
                     ?.copyWith(fontWeight: FontWeight.w800),
               ),
               const SizedBox(height: 8),
-              ...lesson.speakingPhrases.map(
-                (p) => Card(
+              ...lesson.speakingPhrases.asMap().entries.map((entry) {
+                final i = entry.key;
+                final p = entry.value;
+                final done = _practiced.contains(i);
+                return Card(
                   child: Padding(
                     padding: const EdgeInsets.all(16),
                     child: Column(
@@ -126,7 +171,8 @@ class SpeakingScreen extends ConsumerWidget {
                           ),
                         ),
                         const SizedBox(height: 8),
-                        if (p.transliteration != null)
+                        if (p.transliteration != null &&
+                            p.transliteration!.isNotEmpty)
                           Text(
                             p.transliteration!,
                             style: TextStyle(
@@ -143,41 +189,48 @@ class SpeakingScreen extends ConsumerWidget {
                           children: [
                             ActionChip(
                               avatar: const Icon(Icons.volume_up, size: 18),
-                              label: const Text('Hear model (TTS)'),
-                              onPressed: () {
-                                ScaffoldMessenger.of(context).showSnackBar(
-                                  const SnackBar(
-                                    content: Text(
-                                      'Phrase TTS uses flutter_tts in full build. Ayah uses real Qari audio above.',
-                                    ),
-                                  ),
-                                );
-                              },
+                              label: const Text('Hear model'),
+                              onPressed: () => _speak(p.arabic),
                             ),
                             ActionChip(
-                              avatar: const Icon(Icons.mic, size: 18),
-                              label: const Text('Record me'),
-                              onPressed: () {
-                                ScaffoldMessenger.of(context).showSnackBar(
-                                  const SnackBar(
-                                    content: Text(
-                                      'Recording/ASR uses speech_to_text in full build.',
-                                    ),
-                                  ),
-                                );
-                              },
+                              avatar: Icon(
+                                done ? Icons.check : Icons.record_voice_over,
+                                size: 18,
+                              ),
+                              label: Text(done ? 'Practiced' : 'I repeated it'),
+                              onPressed: () =>
+                                  setState(() => _practiced.add(i)),
                             ),
                           ],
                         ),
                       ],
                     ),
                   ),
+                );
+              }),
+              const SizedBox(height: 12),
+              FilledButton(
+                onPressed: () async {
+                  await ref
+                      .read(progressServiceProvider)
+                      .markStep(widget.day, speaking: true);
+                  if (!context.mounted) return;
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text(
+                        widget.day < 40
+                            ? 'Day ${widget.day} speaking saved. Finish any remaining steps to mark the day complete.'
+                            : 'You completed the 40-day track.',
+                      ),
+                    ),
+                  );
+                  context.go('/');
+                },
+                child: Text(
+                  widget.day < 40
+                      ? 'Finish Day ${widget.day}'
+                      : 'Finish the 40-day track',
                 ),
-              ),
-              const SizedBox(height: 8),
-              Text(
-                'Voice source: ayah recitation is played from online Qari audio (Quran.com CDN metadata + everyayah.com per-ayah mp3), with selectable reciter. Phrase-level model voice will use device TTS or pre-generated audio in the content pack.',
-                style: TextStyle(fontSize: 12, color: Colors.grey.shade700),
               ),
             ],
           );
@@ -187,8 +240,11 @@ class SpeakingScreen extends ConsumerWidget {
   }
 }
 
-final speakingDataProvider = FutureProvider.family((ref, int day) async {
+final speakingDataProvider = FutureProvider.family<DailyLesson, int>((
+  ref,
+  int day,
+) async {
   final svc = ref.watch(contentServiceProvider);
-  await svc.loadPackWords('day1-speech-truth-v1');
+  await svc.ensureAllWordsLoaded();
   return svc.loadLesson(day);
 });

@@ -1,0 +1,158 @@
+{
+  "day": 2,
+  "theme": "Speech ethics and truth",
+  "title": "Do Not Mix Truth with Falsehood",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_labasa",
+    "w_batil",
+    "w_katama",
+    "w_antum",
+    "w_ta3lamun",
+    "w_sadiq",
+    "w_sidq",
+    "w_ifk",
+    "w_kadhib",
+    "w_shahada",
+    "w_bayan",
+    "w_naba",
+    "w_khabar",
+    "w_hadith",
+    "w_nida",
+    "w_dua",
+    "w_salam",
+    "w_tahiyya",
+    "w_jawab",
+    "w_sual",
+    "w_fahima",
+    "w_fakkara",
+    "w_dhakara",
+    "w_nasiya",
+    "w_bayyana"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "2:42",
+      "surah": 2,
+      "ayah": 42,
+      "textUthmani": "وَلَا تَلْبِسُوا۟ ٱلْحَقَّ بِٱلْبَـٰطِلِ وَتَكْتُمُوا۟ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ",
+      "textImlaei": "وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ وَتَكْتُمُوا الْحَقَّ وَأَنتُمْ تَعْلَمُونَ",
+      "translation": "And do not mix the truth with falsehood or conceal the truth while you know [it].",
+      "audio": "audio/ayah/2_42.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَلَا",
+          "textImlaei": "وَلَا",
+          "transliteration": "walā",
+          "gloss": "And (do) not"
+        },
+        {
+          "position": 2,
+          "wordId": "w_labasa",
+          "textUthmani": "تَلْبِسُوا۟",
+          "textImlaei": "تَلْبِسُوا",
+          "transliteration": "talbisū",
+          "gloss": "mix",
+          "root": "ل ب س",
+          "lemma": "لَبَسَ"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ٱلْحَقَّ",
+          "textImlaei": "الْحَقَّ",
+          "transliteration": "l-ḥaqa",
+          "gloss": "the Truth"
+        },
+        {
+          "position": 4,
+          "wordId": "w_batil",
+          "textUthmani": "بِٱلْبَـٰطِلِ",
+          "textImlaei": "بِالْبَاطِلِ",
+          "transliteration": "bil-bāṭili",
+          "gloss": "with [the] falsehood",
+          "root": "ب ط ل",
+          "lemma": "بَاطِل"
+        },
+        {
+          "position": 5,
+          "wordId": "w_katama",
+          "textUthmani": "وَتَكْتُمُوا۟",
+          "textImlaei": "وَتَكْتُمُوا",
+          "transliteration": "wataktumū",
+          "gloss": "and conceal",
+          "root": "ك ت م",
+          "lemma": "كَتَمَ"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "ٱلْحَقَّ",
+          "textImlaei": "الْحَقَّ",
+          "transliteration": "l-ḥaqa",
+          "gloss": "the Truth"
+        },
+        {
+          "position": 7,
+          "wordId": "w_antum",
+          "textUthmani": "وَأَنتُمْ",
+          "textImlaei": "وَأَنتُمْ",
+          "transliteration": "wa-antum",
+          "gloss": "while you",
+          "root": "—",
+          "lemma": "أَنْتُمْ"
+        },
+        {
+          "position": 8,
+          "wordId": "w_ta3lamun",
+          "textUthmani": "تَعْلَمُونَ",
+          "textImlaei": "تَعْلَمُونَ",
+          "transliteration": "taʿlamūna",
+          "gloss": "[you] know",
+          "root": "ع ل م",
+          "lemma": "تَعْلَمُونَ"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_batil",
+      "w_katama",
+      "w_sadiq",
+      "w_sidq",
+      "w_salam"
+    ],
+    "sentencePrompt": "Write a short sentence using حَقّ or بَاطِل.",
+    "modelSentence": "لَا أَكْتُمُ الْحَقَّ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "لَا أَلْبِسُ الْحَقَّ بِالْبَاطِلِ.",
+        "transliteration": "la albis al-haqqa bil-batil",
+        "translation": "I do not mix truth with falsehood.",
+        "audio": "audio/phrases/day2_p1.mp3"
+      },
+      {
+        "arabic": "أَقُولُ الصِّدْقَ.",
+        "transliteration": "aqulu as-sidq",
+        "translation": "I speak truthfully.",
+        "audio": "audio/phrases/day2_p2.mp3"
+      },
+      {
+        "arabic": "السَّلَامُ عَلَيْكُمْ.",
+        "transliteration": "as-salamu alaykum",
+        "translation": "Peace be upon you.",
+        "audio": "audio/phrases/day2_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

@@ -23,11 +23,34 @@ class LessonScreen extends ConsumerWidget {
 
     return Scaffold(
       body: async.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
+        loading: () => const Column(
+          children: [
+            LinearProgressIndicator(minHeight: 3),
+            Expanded(child: Center(child: Text('Loading today’s lesson…'))),
+          ],
+        ),
         error: (e, _) => Center(child: Text('Could not load lesson: $e')),
         data: (data) {
           final lesson = data.lesson;
           final words = data.words;
+          if (day < 1 || day > 40) {
+            return Center(
+              child: Padding(
+                padding: const EdgeInsets.all(24),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text('Day $day is not part of this 40-day course.'),
+                    const SizedBox(height: 12),
+                    FilledButton(
+                      onPressed: () => context.go('/'),
+                      child: const Text('Back to path'),
+                    ),
+                  ],
+                ),
+              ),
+            );
+          }
 
           return CustomScrollView(
             slivers: [
@@ -156,6 +179,17 @@ class LessonScreen extends ConsumerWidget {
                         subtitle: 'Complete the loop',
                       ),
                       _PracticeGrid(day: day),
+                      const SizedBox(height: 16),
+                      FilledButton.icon(
+                        onPressed: () async {
+                          await ref
+                              .read(progressServiceProvider)
+                              .markStep(day, lesson: true);
+                          if (context.mounted) context.go('/review/$day');
+                        },
+                        icon: const Icon(Icons.style_rounded),
+                        label: const Text('I read today’s words — start review'),
+                      ),
                       const SizedBox(height: 16),
                       Container(
                         padding: const EdgeInsets.all(14),

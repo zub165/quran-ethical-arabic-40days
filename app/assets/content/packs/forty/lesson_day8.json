@@ -1,0 +1,126 @@
+{
+  "day": 8,
+  "theme": "Mercy and justice",
+  "title": "The Reward of Good",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_jaza",
+    "w_jazaa_v",
+    "w_thawab",
+    "w_ajr_2",
+    "w_hasana",
+    "w_sayyia",
+    "w_daraja",
+    "w_fadl",
+    "w_ni3ma",
+    "w_baraka",
+    "w_khayrat",
+    "w_birr",
+    "w_ithm",
+    "w_udwan",
+    "w_ta3awana",
+    "w_nusr",
+    "w_nasara",
+    "w_3awn",
+    "w_sabr_early",
+    "w_shukr_early",
+    "w_dunya",
+    "w_akhira",
+    "w_janna",
+    "w_nar",
+    "w_fawz"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "55:60",
+      "surah": 55,
+      "ayah": 60,
+      "textUthmani": "هَلْ جَزَآءُ ٱلْإِحْسَـٰنِ إِلَّا ٱلْإِحْسَـٰنُ",
+      "textImlaei": "هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ",
+      "translation": "Is the reward for good [anything] but good?",
+      "audio": "audio/ayah/55_60.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "هَلْ",
+          "textImlaei": "هَلْ",
+          "transliteration": "hal",
+          "gloss": "Is"
+        },
+        {
+          "position": 2,
+          "wordId": "w_jaza",
+          "textUthmani": "جَزَآءُ",
+          "textImlaei": "جَزَاءُ",
+          "transliteration": "jazāu",
+          "gloss": "(the) reward",
+          "root": "ج ز ي",
+          "lemma": "جَزَاء"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ٱلْإِحْسَـٰنِ",
+          "textImlaei": "الْإِحْسَانِ",
+          "transliteration": "l-iḥ'sāni",
+          "gloss": "for the good"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "إِلَّا",
+          "textImlaei": "إِلَّا",
+          "transliteration": "illā",
+          "gloss": "but"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "ٱلْإِحْسَـٰنُ",
+          "textImlaei": "الْإِحْسَانُ",
+          "transliteration": "l-iḥ'sānu",
+          "gloss": "good"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_hasana",
+      "w_birr",
+      "w_ni3ma",
+      "w_ta3awana",
+      "w_jaza"
+    ],
+    "sentencePrompt": "Write a sentence using إِحْسَان or حَسَنَة.",
+    "modelSentence": "جَزَاءُ الْإِحْسَانِ الْإِحْسَانُ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "هَلْ جَزَاءُ الْإِحْسَانِ إِلَّا الْإِحْسَانُ؟",
+        "transliteration": "hal jaza al-ihsan illa al-ihsan",
+        "translation": "Is the reward of good anything but good?",
+        "audio": "audio/phrases/day8_p1.mp3"
+      },
+      {
+        "arabic": "أَعْمَلُ حَسَنَةً.",
+        "transliteration": "a'malu hasanah",
+        "translation": "I do a good deed.",
+        "audio": "audio/phrases/day8_p2.mp3"
+      },
+      {
+        "arabic": "نَتَعَاوَنُ عَلَى الْبِرِّ.",
+        "transliteration": "nata'awanu ala al-birr",
+        "translation": "We help one another in righteousness.",
+        "audio": "audio/phrases/day8_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

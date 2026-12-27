@@ -1,0 +1,5 @@
+-keep class io.flutter.** { *; }
+-keep class com.quranethical.quran_ethical_arabic.** { *; }
+-keep class io.flutter.plugins.** { *; }
+-dontwarn io.flutter.embedding.**
+-dontwarn com.google.android.play.core.**

@@ -1,0 +1,142 @@
+{
+  "day": 32,
+  "theme": "Compassion and generosity",
+  "title": "Feed Despite Loving the Food",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_575_كل",
+    "w_pad_576_بعض",
+    "w_pad_577_غير",
+    "w_pad_578_مثل",
+    "w_pad_579_شيء",
+    "w_pad_580_امر",
+    "w_pad_581_من",
+    "w_pad_582_الى",
+    "w_pad_583_على",
+    "w_pad_584_في",
+    "w_pad_585_عن",
+    "w_pad_586_مع",
+    "w_pad_587_هذا",
+    "w_pad_588_ذلك",
+    "w_pad_589_الذي",
+    "w_pad_590_هو",
+    "w_pad_591_هم",
+    "w_pad_592_نحن",
+    "w_pad_593_انا",
+    "w_pad_594_انت",
+    "w_pad_595_كل",
+    "w_pad_596_بعض",
+    "w_pad_597_غير",
+    "w_pad_598_مثل",
+    "w_pad_599_شيء"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "76:8",
+      "surah": 76,
+      "ayah": 8,
+      "textUthmani": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًۭا وَيَتِيمًۭا وَأَسِيرًا",
+      "textImlaei": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا",
+      "translation": "And they give food in spite of love for it1 to the needy, the orphan, and the captive,",
+      "audio": "audio/ayah/76_8.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَيُطْعِمُونَ",
+          "textImlaei": "وَيُطْعِمُونَ",
+          "transliteration": "wayuṭ'ʿimūna",
+          "gloss": "And they feed"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلطَّعَامَ",
+          "textImlaei": "الطَّعَامَ",
+          "transliteration": "l-ṭaʿāma",
+          "gloss": "the food"
+        },
+        {
+          "position": 3,
+          "wordId": "w_pad_583_على",
+          "textUthmani": "عَلَىٰ",
+          "textImlaei": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "gloss": "in spite of",
+          "root": "—",
+          "lemma": "على"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "حُبِّهِۦ",
+          "textImlaei": "حُبِّهِ",
+          "transliteration": "ḥubbihi",
+          "gloss": "love (for) it"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "مِسْكِينًۭا",
+          "textImlaei": "مِسْكِينًا",
+          "transliteration": "mis'kīnan",
+          "gloss": "(to the) needy"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "وَيَتِيمًۭا",
+          "textImlaei": "وَيَتِيمًا",
+          "transliteration": "wayatīman",
+          "gloss": "and (the) orphan"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَأَسِيرًا",
+          "textImlaei": "وَأَسِيرًا",
+          "transliteration": "wa-asīran",
+          "gloss": "and (the) captive"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_575_كل",
+      "w_pad_576_بعض",
+      "w_pad_577_غير",
+      "w_pad_578_مثل",
+      "w_pad_579_شيء"
+    ],
+    "sentencePrompt": "Write a short sentence using كل.",
+    "modelSentence": "كُلُّ نَفْسٍ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "كُلُّ نَفْسٍ.",
+        "transliteration": "كل",
+        "translation": "Every soul.",
+        "audio": "audio/phrases/day32_p1.mp3"
+      },
+      {
+        "arabic": "بَعْضُكُمْ لِبَعْضٍ.",
+        "transliteration": "بعض",
+        "translation": "Some of you to others.",
+        "audio": "audio/phrases/day32_p2.mp3"
+      },
+      {
+        "arabic": "غَيْرِ الْمَغْضُوبِ.",
+        "transliteration": "غير",
+        "translation": "Other than those who earned anger.",
+        "audio": "audio/phrases/day32_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

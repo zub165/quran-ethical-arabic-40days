@@ -1,0 +1,134 @@
+{
+  "day": 14,
+  "theme": "Patience and gratitude",
+  "title": "Remember and Give Thanks",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_سور",
+    "w_b_سقف",
+    "w_b_فراش",
+    "w_b_لباس",
+    "w_b_ثوب",
+    "w_b_حرير",
+    "w_b_خاتم",
+    "w_b_تاج",
+    "w_b_سوق",
+    "w_b_طريق",
+    "w_b_صراط",
+    "w_b_سبيل",
+    "w_b_مستقيم",
+    "w_b_هدى",
+    "w_b_ضلال",
+    "w_b_ضل",
+    "w_b_رشد",
+    "w_b_غي",
+    "w_b_هدى_2",
+    "w_b_اسلم",
+    "w_b_امن",
+    "w_b_كفر_2",
+    "w_b_شرك",
+    "w_b_شرك_2",
+    "w_b_ظلم"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "2:152",
+      "surah": 2,
+      "ayah": 152,
+      "textUthmani": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+      "textImlaei": "فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ",
+      "translation": "So remember Me; I will remember you. And be grateful to Me and do not deny Me.",
+      "audio": "audio/ayah/2_152.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "فَٱذْكُرُونِىٓ",
+          "textImlaei": "فَاذْكُرُونِي",
+          "transliteration": "fa-udh'kurūnī",
+          "gloss": "So remember Me"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "أَذْكُرْكُمْ",
+          "textImlaei": "أَذْكُرْكُمْ",
+          "transliteration": "adhkur'kum",
+          "gloss": "I will remember you"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "وَٱشْكُرُوا۟",
+          "textImlaei": "وَاشْكُرُوا",
+          "transliteration": "wa-ush'kurū",
+          "gloss": "and be grateful"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "لِى",
+          "textImlaei": "لِي",
+          "transliteration": "lī",
+          "gloss": "to Me"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "وَلَا",
+          "textImlaei": "وَلَا",
+          "transliteration": "walā",
+          "gloss": "and (do) not"
+        },
+        {
+          "position": 6,
+          "wordId": "w_b_كفر_2",
+          "textUthmani": "تَكْفُرُونِ",
+          "textImlaei": "تَكْفُرُونِ",
+          "transliteration": "takfurūni",
+          "gloss": "(be) ungrateful to Me",
+          "root": "ك ف ر",
+          "lemma": "كفر_r"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_سور",
+      "w_b_سقف",
+      "w_b_فراش",
+      "w_b_لباس",
+      "w_b_ثوب"
+    ],
+    "sentencePrompt": "Write a short sentence using سور.",
+    "modelSentence": "فَضُرِبَ بَيْنَهُمْ بِسُورٍ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "فَضُرِبَ بَيْنَهُمْ بِسُورٍ.",
+        "transliteration": "سور",
+        "translation": "A wall will be placed between them.",
+        "audio": "audio/phrases/day14_p1.mp3"
+      },
+      {
+        "arabic": "وَالسَّقْفِ الْمَرْفُوعِ.",
+        "transliteration": "سقف",
+        "translation": "By the raised canopy.",
+        "audio": "audio/phrases/day14_p2.mp3"
+      },
+      {
+        "arabic": "الَّذِي جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا.",
+        "transliteration": "فراش",
+        "translation": "He who made the earth a resting place.",
+        "audio": "audio/phrases/day14_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

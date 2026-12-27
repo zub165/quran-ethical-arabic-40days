@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../core/theme/app_theme.dart';
+import '../../shared/models/lesson.dart';
+import '../../shared/models/word_entry.dart';
 import '../../shared/providers.dart';
 
 class WritingScreen extends ConsumerStatefulWidget {
@@ -14,25 +17,58 @@ class WritingScreen extends ConsumerStatefulWidget {
 
 class _WritingScreenState extends ConsumerState<WritingScreen> {
   final _sentenceController = TextEditingController();
+  final Map<String, TextEditingController> _copies = {};
   bool _showModel = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      ref.read(progressServiceProvider).markStep(widget.day, lesson: true);
+    });
+  }
 
   @override
   void dispose() {
     _sentenceController.dispose();
+    for (final c in _copies.values) {
+      c.dispose();
+    }
     super.dispose();
+  }
+
+  TextEditingController _copyFor(String id) {
+    return _copies.putIfAbsent(id, TextEditingController.new);
   }
 
   @override
   Widget build(BuildContext context) {
     final async = ref.watch(writingDataProvider(widget.day));
     return Scaffold(
-      appBar: AppBar(title: Text('Write • Day ${widget.day}')),
+      appBar: AppBar(
+        title: Text('Write • Day ${widget.day}'),
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back_rounded),
+          onPressed: () => context.go('/review/${widget.day}'),
+        ),
+      ),
       body: async.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
+        loading: () => const Column(
+          children: [
+            LinearProgressIndicator(minHeight: 3),
+            Expanded(child: Center(child: Text('Loading writing drill…'))),
+          ],
+        ),
         error: (e, _) =>
             Center(child: Text('Could not load writing drill: $e')),
         data: (data) {
-          final (lesson, traceWords) = data;
+          final lesson = data.lesson;
+          final traceWords = data.traceWords;
+          final wordCount = _sentenceController.text
+              .trim()
+              .split(RegExp(r'\s+'))
+              .where((s) => s.isNotEmpty)
+              .length;
           return ListView(
             padding: const EdgeInsets.all(16),
             children: [
@@ -43,43 +79,43 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
               ),
               const SizedBox(height: 8),
               const Text(
-                'Copy these words on paper or type them. Mobile handwriting recognition (ML Kit) and web stroke matching come next.',
+                'Look at each model word, then type it in Arabic. On paper, copy the same letters and harakat.',
               ),
               const SizedBox(height: 12),
-              Wrap(
-                spacing: 12,
-                runSpacing: 12,
-                children: traceWords
-                    .map(
-                      (w) => Card(
-                        child: Padding(
-                          padding: const EdgeInsets.all(14),
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Directionality(
-                                textDirection: TextDirection.rtl,
-                                child: Text(
-                                  w.lemma,
-                                  style: AppTheme.arabicDisplay(size: 36),
-                                ),
-                              ),
-                              const SizedBox(height: 4),
-                              Text(
-                                w.gloss,
-                                style: Theme.of(context).textTheme.bodySmall,
-                              ),
-                              Text(
-                                w.root,
-                                style: Theme.of(context).textTheme.bodySmall,
-                              ),
-                            ],
+              ...traceWords.map((w) {
+                final controller = _copyFor(w.id);
+                return Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(14),
+                    child: Column(
+                      children: [
+                        Directionality(
+                          textDirection: TextDirection.rtl,
+                          child: Text(
+                            w.lemma,
+                            style: AppTheme.arabicDisplay(size: 36),
                           ),
                         ),
-                      ),
-                    )
-                    .toList(),
-              ),
+                        Text(w.gloss),
+                        const SizedBox(height: 8),
+                        Directionality(
+                          textDirection: TextDirection.rtl,
+                          child: TextField(
+                            controller: controller,
+                            textAlign: TextAlign.right,
+                            style: AppTheme.arabicDisplay(size: 24),
+                            decoration: const InputDecoration(
+                              border: OutlineInputBorder(),
+                              hintText: 'انسخ الكلمة هنا',
+                            ),
+                            onChanged: (_) => setState(() {}),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                );
+              }),
               const SizedBox(height: 24),
               Text(
                 'Write a sentence',
@@ -112,9 +148,7 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
                     ),
                   ),
                   const SizedBox(width: 12),
-                  Text(
-                    '${_sentenceController.text.trim().split(RegExp(r"\\s+")).where((s) => s.isNotEmpty).length} words',
-                  ),
+                  Text('$wordCount words'),
                 ],
               ),
               if (_showModel) ...[
@@ -143,6 +177,16 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
                   ),
                 ),
               ],
+              const SizedBox(height: 20),
+              FilledButton(
+                onPressed: () async {
+                  await ref
+                      .read(progressServiceProvider)
+                      .markStep(widget.day, writing: true);
+                  if (context.mounted) context.go('/speaking/${widget.day}');
+                },
+                child: const Text('Writing done — continue to speaking'),
+              ),
             ],
           );
         },
@@ -151,13 +195,17 @@ class _WritingScreenState extends ConsumerState<WritingScreen> {
   }
 }
 
-final writingDataProvider = FutureProvider.family((ref, int day) async {
-  final svc = ref.watch(contentServiceProvider);
-  final lesson = await svc.loadLesson(day);
-  await svc.loadPackWords('day1-speech-truth-v1');
-  final traceWords = lesson.traceWordIds
-      .map((id) => svc.wordById(id))
-      .whereType<dynamic>()
-      .toList();
-  return (lesson, traceWords.cast());
-});
+final writingDataProvider =
+    FutureProvider.family<({DailyLesson lesson, List<WordEntry> traceWords}), int>((
+      ref,
+      int day,
+    ) async {
+      final svc = ref.watch(contentServiceProvider);
+      await svc.ensureAllWordsLoaded();
+      final lesson = await svc.loadLesson(day);
+      final traceWords = lesson.traceWordIds
+          .map((id) => svc.wordById(id))
+          .whereType<WordEntry>()
+          .toList();
+      return (lesson: lesson, traceWords: traceWords);
+    });

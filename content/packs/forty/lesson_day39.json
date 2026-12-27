@@ -1,0 +1,126 @@
+{
+  "day": 39,
+  "theme": "Stewardship and accountability",
+  "title": "A Witness Against Yourself",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_750_هو",
+    "w_pad_751_هم",
+    "w_pad_752_نحن",
+    "w_pad_753_انا",
+    "w_pad_754_انت",
+    "w_pad_755_كل",
+    "w_pad_756_بعض",
+    "w_pad_757_غير",
+    "w_pad_758_مثل",
+    "w_pad_759_شيء",
+    "w_pad_760_امر",
+    "w_pad_761_من",
+    "w_pad_762_الى",
+    "w_pad_763_على",
+    "w_pad_764_في",
+    "w_pad_765_عن",
+    "w_pad_766_مع",
+    "w_pad_767_هذا",
+    "w_pad_768_ذلك",
+    "w_pad_769_الذي",
+    "w_pad_770_هو",
+    "w_pad_771_هم",
+    "w_pad_772_نحن",
+    "w_pad_773_انا",
+    "w_pad_774_انت"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "75:14",
+      "surah": 75,
+      "ayah": 14,
+      "textUthmani": "بَلِ ٱلْإِنسَـٰنُ عَلَىٰ نَفْسِهِۦ بَصِيرَةٌۭ",
+      "textImlaei": "بَلِ الْإِنسَانُ عَلَىٰ نَفْسِهِ بَصِيرَةٌ",
+      "translation": "Rather, man, against himself, will be a witness,1",
+      "audio": "audio/ayah/75_14.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "بَلِ",
+          "textImlaei": "بَلِ",
+          "transliteration": "bali",
+          "gloss": "Nay"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلْإِنسَـٰنُ",
+          "textImlaei": "الْإِنسَانُ",
+          "transliteration": "l-insānu",
+          "gloss": "[The] man"
+        },
+        {
+          "position": 3,
+          "wordId": "w_pad_763_على",
+          "textUthmani": "عَلَىٰ",
+          "textImlaei": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "gloss": "against",
+          "root": "—",
+          "lemma": "على"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "نَفْسِهِۦ",
+          "textImlaei": "نَفْسِهِ",
+          "transliteration": "nafsihi",
+          "gloss": "himself"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "بَصِيرَةٌۭ",
+          "textImlaei": "بَصِيرَةٌ",
+          "transliteration": "baṣīratun",
+          "gloss": "(will be) a witness"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_750_هو",
+      "w_pad_751_هم",
+      "w_pad_752_نحن",
+      "w_pad_753_انا",
+      "w_pad_754_انت"
+    ],
+    "sentencePrompt": "Write a short sentence using هو.",
+    "modelSentence": "هُوَ اللَّهُ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "هُوَ اللَّهُ.",
+        "transliteration": "هو",
+        "translation": "He is Allah.",
+        "audio": "audio/phrases/day39_p1.mp3"
+      },
+      {
+        "arabic": "هُمْ يُوقِنُونَ.",
+        "transliteration": "هم",
+        "translation": "They are certain.",
+        "audio": "audio/phrases/day39_p2.mp3"
+      },
+      {
+        "arabic": "نَحْنُ نَقُصُّ.",
+        "transliteration": "نحن",
+        "translation": "We relate.",
+        "audio": "audio/phrases/day39_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

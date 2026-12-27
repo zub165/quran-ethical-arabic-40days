@@ -1,0 +1,308 @@
+{
+  "day": 10,
+  "theme": "Mercy and justice",
+  "title": "We Sent Down the Balance",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_شكر",
+    "w_b_شاكر",
+    "w_b_شكور",
+    "w_b_كفر",
+    "w_b_كافر",
+    "w_b_كفور",
+    "w_b_نعم",
+    "w_b_حمد",
+    "w_b_حميد",
+    "w_b_سبح",
+    "w_b_تسبيح",
+    "w_b_ذكر",
+    "w_b_قلب",
+    "w_b_صدر",
+    "w_b_فؤاد",
+    "w_b_سمع",
+    "w_b_بصر",
+    "w_b_يد",
+    "w_b_وجه",
+    "w_b_عين",
+    "w_b_اذن",
+    "w_b_قدم",
+    "w_b_رأس",
+    "w_b_جسم",
+    "w_b_دم"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "57:25",
+      "surah": 57,
+      "ayah": 25,
+      "textUthmani": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِٱلْبَيِّنَـٰتِ وَأَنزَلْنَا مَعَهُمُ ٱلْكِتَـٰبَ وَٱلْمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلْقِسْطِ ۖ وَأَنزَلْنَا ٱلْحَدِيدَ فِيهِ بَأْسٌۭ شَدِيدٌۭ وَمَنَـٰفِعُ لِلنَّاسِ وَلِيَعْلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلْغَيْبِ ۚ إِنَّ ٱللَّهَ قَوِىٌّ عَزِيزٌۭ",
+      "textImlaei": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ ۖ وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ وَلِيَعْلَمَ اللَّهُ مَن يَنصُرُهُ وَرُسُلَهُ بِالْغَيْبِ ۚ إِنَّ اللَّهَ قَوِيٌّ عَزِيزٌ",
+      "translation": "We have already sent Our messengers with clear evidences and sent down with them the Scripture and the balance that the people may maintain [their affairs] in justice. And We sent down iron, wherein is great military might and benefits for the people, and so that Allāh may make evident those who support Him and His messengers unseen. Indeed, Allāh is Powerful and Exalted in Might.",
+      "audio": "audio/ayah/57_25.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "لَقَدْ",
+          "textImlaei": "لَقَدْ",
+          "transliteration": "laqad",
+          "gloss": "Certainly"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "أَرْسَلْنَا",
+          "textImlaei": "أَرْسَلْنَا",
+          "transliteration": "arsalnā",
+          "gloss": "We sent"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "رُسُلَنَا",
+          "textImlaei": "رُسُلَنَا",
+          "transliteration": "rusulanā",
+          "gloss": "Our Messengers"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "بِٱلْبَيِّنَـٰتِ",
+          "textImlaei": "بِالْبَيِّنَاتِ",
+          "transliteration": "bil-bayināti",
+          "gloss": "with clear proofs"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "وَأَنزَلْنَا",
+          "textImlaei": "وَأَنزَلْنَا",
+          "transliteration": "wa-anzalnā",
+          "gloss": "and We sent down"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "مَعَهُمُ",
+          "textImlaei": "مَعَهُمُ",
+          "transliteration": "maʿahumu",
+          "gloss": "with them"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "ٱلْكِتَـٰبَ",
+          "textImlaei": "الْكِتَابَ",
+          "transliteration": "l-kitāba",
+          "gloss": "the Scripture"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "وَٱلْمِيزَانَ",
+          "textImlaei": "وَالْمِيزَانَ",
+          "transliteration": "wal-mīzāna",
+          "gloss": "and the Balance"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "لِيَقُومَ",
+          "textImlaei": "لِيَقُومَ",
+          "transliteration": "liyaqūma",
+          "gloss": "that may establish"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "ٱلنَّاسُ",
+          "textImlaei": "النَّاسُ",
+          "transliteration": "l-nāsu",
+          "gloss": "the people"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "بِٱلْقِسْطِ ۖ",
+          "textImlaei": "بِالْقِسْطِ ۖ",
+          "transliteration": "bil-qis'ṭi",
+          "gloss": "justice"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "وَأَنزَلْنَا",
+          "textImlaei": "وَأَنزَلْنَا",
+          "transliteration": "wa-anzalnā",
+          "gloss": "And We sent down"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "ٱلْحَدِيدَ",
+          "textImlaei": "الْحَدِيدَ",
+          "transliteration": "l-ḥadīda",
+          "gloss": "[the] iron"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "فِيهِ",
+          "textImlaei": "فِيهِ",
+          "transliteration": "fīhi",
+          "gloss": "wherein"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "بَأْسٌۭ",
+          "textImlaei": "بَأْسٌ",
+          "transliteration": "basun",
+          "gloss": "(is) power"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "شَدِيدٌۭ",
+          "textImlaei": "شَدِيدٌ",
+          "transliteration": "shadīdun",
+          "gloss": "mighty"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "وَمَنَـٰفِعُ",
+          "textImlaei": "وَمَنَافِعُ",
+          "transliteration": "wamanāfiʿu",
+          "gloss": "and benefits"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "لِلنَّاسِ",
+          "textImlaei": "لِلنَّاسِ",
+          "transliteration": "lilnnāsi",
+          "gloss": "for the people"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "وَلِيَعْلَمَ",
+          "textImlaei": "وَلِيَعْلَمَ",
+          "transliteration": "waliyaʿlama",
+          "gloss": "and so that Allah may make evident"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "ٱللَّهُ",
+          "textImlaei": "اللَّهُ",
+          "transliteration": "l-lahu",
+          "gloss": "and so that Allah may make evident"
+        },
+        {
+          "position": 21,
+          "wordId": null,
+          "textUthmani": "مَن",
+          "textImlaei": "مَن",
+          "transliteration": "man",
+          "gloss": "(he) who"
+        },
+        {
+          "position": 22,
+          "wordId": null,
+          "textUthmani": "يَنصُرُهُۥ",
+          "textImlaei": "يَنصُرُهُ",
+          "transliteration": "yanṣuruhu",
+          "gloss": "helps Him"
+        },
+        {
+          "position": 23,
+          "wordId": null,
+          "textUthmani": "وَرُسُلَهُۥ",
+          "textImlaei": "وَرُسُلَهُ",
+          "transliteration": "warusulahu",
+          "gloss": "and His Messengers"
+        },
+        {
+          "position": 24,
+          "wordId": null,
+          "textUthmani": "بِٱلْغَيْبِ ۚ",
+          "textImlaei": "بِالْغَيْبِ ۚ",
+          "transliteration": "bil-ghaybi",
+          "gloss": "unseen"
+        },
+        {
+          "position": 25,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 26,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 27,
+          "wordId": null,
+          "textUthmani": "قَوِىٌّ",
+          "textImlaei": "قَوِيٌّ",
+          "transliteration": "qawiyyun",
+          "gloss": "(is) All-Strong"
+        },
+        {
+          "position": 28,
+          "wordId": null,
+          "textUthmani": "عَزِيزٌۭ",
+          "textImlaei": "عَزِيزٌ",
+          "transliteration": "ʿazīzun",
+          "gloss": "All-Mighty"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_شكر",
+      "w_b_شاكر",
+      "w_b_شكور",
+      "w_b_كفر",
+      "w_b_كافر"
+    ],
+    "sentencePrompt": "Write a short sentence using شكر.",
+    "modelSentence": "اشْكُرُوا لِي."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "اشْكُرُوا لِي.",
+        "transliteration": "شكر",
+        "translation": "Be grateful to Me.",
+        "audio": "audio/phrases/day10_p1.mp3"
+      },
+      {
+        "arabic": "وَسَيَجْزِي اللَّهُ الشَّاكِرِينَ.",
+        "transliteration": "شاكر",
+        "translation": "Allah will reward the grateful.",
+        "audio": "audio/phrases/day10_p2.mp3"
+      },
+      {
+        "arabic": "إِنَّهُ غَفُورٌ شَكُورٌ.",
+        "transliteration": "شكور",
+        "translation": "Indeed He is Forgiving, Appreciative.",
+        "audio": "audio/phrases/day10_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

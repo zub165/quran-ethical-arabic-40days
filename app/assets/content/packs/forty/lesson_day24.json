@@ -1,0 +1,244 @@
+{
+  "day": 24,
+  "theme": "Family and community",
+  "title": "Love and Mercy Between You",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_هالك",
+    "w_b_باقي",
+    "w_b_خلود",
+    "w_b_خالد",
+    "w_b_ابد",
+    "w_b_اول",
+    "w_b_اخر",
+    "w_b_ظاهر",
+    "w_b_باطن",
+    "w_b_قبل",
+    "w_b_بعد",
+    "w_b_حين",
+    "w_b_وقت",
+    "w_b_اجل",
+    "w_b_ساعة_2",
+    "w_b_ان",
+    "w_b_ان_2",
+    "w_b_كان",
+    "w_b_ليس",
+    "w_b_صار",
+    "w_b_رجع",
+    "w_b_رد",
+    "w_b_جاء",
+    "w_b_اتى",
+    "w_b_ذهب_2"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "30:21",
+      "surah": 30,
+      "ayah": 21,
+      "textUthmani": "وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةًۭ وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍۢ لِّقَوْمٍۢ يَتَفَكَّرُونَ",
+      "textImlaei": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
+      "translation": "And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.",
+      "audio": "audio/ayah/30_21.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَمِنْ",
+          "textImlaei": "وَمِنْ",
+          "transliteration": "wamin",
+          "gloss": "And among"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ءَايَـٰتِهِۦٓ",
+          "textImlaei": "آيَاتِهِ",
+          "transliteration": "āyātihi",
+          "gloss": "His Signs"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "أَنْ",
+          "textImlaei": "أَنْ",
+          "transliteration": "an",
+          "gloss": "(is) that"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "خَلَقَ",
+          "textImlaei": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "gloss": "He created"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "لَكُم",
+          "textImlaei": "لَكُم",
+          "transliteration": "lakum",
+          "gloss": "for you"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "مِّنْ",
+          "textImlaei": "مِّنْ",
+          "transliteration": "min",
+          "gloss": "from"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "أَنفُسِكُمْ",
+          "textImlaei": "أَنفُسِكُمْ",
+          "transliteration": "anfusikum",
+          "gloss": "yourselves"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "أَزْوَٰجًۭا",
+          "textImlaei": "أَزْوَاجًا",
+          "transliteration": "azwājan",
+          "gloss": "mates"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "لِّتَسْكُنُوٓا۟",
+          "textImlaei": "لِّتَسْكُنُوا",
+          "transliteration": "litaskunū",
+          "gloss": "that you may find tranquility"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "إِلَيْهَا",
+          "textImlaei": "إِلَيْهَا",
+          "transliteration": "ilayhā",
+          "gloss": "in them"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "وَجَعَلَ",
+          "textImlaei": "وَجَعَلَ",
+          "transliteration": "wajaʿala",
+          "gloss": "and He placed"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "بَيْنَكُم",
+          "textImlaei": "بَيْنَكُم",
+          "transliteration": "baynakum",
+          "gloss": "between you"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "مَّوَدَّةًۭ",
+          "textImlaei": "مَّوَدَّةً",
+          "transliteration": "mawaddatan",
+          "gloss": "love"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "وَرَحْمَةً ۚ",
+          "textImlaei": "وَرَحْمَةً ۚ",
+          "transliteration": "waraḥmatan",
+          "gloss": "and mercy"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "فِى",
+          "textImlaei": "فِي",
+          "transliteration": "fī",
+          "gloss": "in"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "ذَٰلِكَ",
+          "textImlaei": "ذَٰلِكَ",
+          "transliteration": "dhālika",
+          "gloss": "that"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "لَـَٔايَـٰتٍۢ",
+          "textImlaei": "لَآيَاتٍ",
+          "transliteration": "laāyātin",
+          "gloss": "surely (are) Signs"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "لِّقَوْمٍۢ",
+          "textImlaei": "لِّقَوْمٍ",
+          "transliteration": "liqawmin",
+          "gloss": "for a people"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "يَتَفَكَّرُونَ",
+          "textImlaei": "يَتَفَكَّرُونَ",
+          "transliteration": "yatafakkarūna",
+          "gloss": "who reflect"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_هالك",
+      "w_b_باقي",
+      "w_b_خلود",
+      "w_b_خالد",
+      "w_b_ابد"
+    ],
+    "sentencePrompt": "Write a short sentence using هالك.",
+    "modelSentence": "كُلُّ شَيْءٍ هَالِكٌ إِلَّا وَجْهَهُ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "كُلُّ شَيْءٍ هَالِكٌ إِلَّا وَجْهَهُ.",
+        "transliteration": "هالك",
+        "translation": "Everything is perishing except His Face.",
+        "audio": "audio/phrases/day24_p1.mp3"
+      },
+      {
+        "arabic": "وَيَبْقَىٰ وَجْهُ رَبِّكَ.",
+        "transliteration": "باقي",
+        "translation": "And the Face of your Lord remains.",
+        "audio": "audio/phrases/day24_p2.mp3"
+      },
+      {
+        "arabic": "جَنَّاتِ عَدْنٍ خَالِدِينَ فِيهَا.",
+        "transliteration": "خلود",
+        "translation": "Gardens of Eden, abiding therein.",
+        "audio": "audio/phrases/day24_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

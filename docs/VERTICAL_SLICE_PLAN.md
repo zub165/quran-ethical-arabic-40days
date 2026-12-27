@@ -7,7 +7,7 @@ Deliver a working 5-day / 125-word vertical slice that proves the core learning 
 
 ## What "done" looks like (vertical slice)
 A user can:
-1. Open the app (Android/iOS/Web) and see a 40-day path with Day 1 unlocked.
+1. Open the app (Android/iOS/Web) and see the 40-day path with every day open.
 2. Download/load a versioned content manifest (bundled locally for MVP, remote-ready).
 3. Start Day 1 and see 25 new word cards tied to a short ayah (word-by-word).
 4. Tap a word to see root, pattern, gloss, ethics note, and play model audio (or TTS fallback).

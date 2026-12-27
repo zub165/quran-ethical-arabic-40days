@@ -78,6 +78,33 @@ class ContentService {
 
   WordEntry? wordById(String id) => _wordIndex[id];
 
+  Future<void> ensureAllWordsLoaded() async {
+    final manifest = await loadManifest();
+    for (final pack in manifest.packs) {
+      await loadPackWords(pack.id);
+    }
+  }
+
+  Future<List<WordEntry>> loadReviewWords(
+    int day, {
+    List<String> weakIds = const [],
+  }) async {
+    await ensureAllWordsLoaded();
+    final lesson = await loadLesson(day);
+    final today = wordsForLesson(lesson);
+    final seen = today.map((w) => w.id).toSet();
+    final review = <WordEntry>[...today];
+    for (final id in weakIds) {
+      if (seen.contains(id)) continue;
+      final word = _wordIndex[id];
+      if (word != null) {
+        review.add(word);
+        seen.add(id);
+      }
+    }
+    return review;
+  }
+
   List<WordEntry> wordsForLesson(DailyLesson lesson) => lesson.wordIds
       .map((id) => _wordIndex[id])
       .whereType<WordEntry>()

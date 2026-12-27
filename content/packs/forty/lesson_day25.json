@@ -1,0 +1,356 @@
+{
+  "day": 25,
+  "theme": "Family and community",
+  "title": "Hold Together",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_خرج",
+    "w_b_دخل",
+    "w_b_نزل",
+    "w_b_انزل",
+    "w_b_رفع",
+    "w_b_وضع",
+    "w_b_اخذ",
+    "w_b_اعطى",
+    "w_b_وهب_2",
+    "w_b_منع",
+    "w_b_ماعون",
+    "w_b_سال",
+    "w_b_اجاب",
+    "w_b_دعا",
+    "w_b_استجاب",
+    "w_b_نادى",
+    "w_b_صرخ",
+    "w_b_بكى",
+    "w_b_ضحك",
+    "w_b_فرح",
+    "w_b_حزن",
+    "w_b_حزن_2",
+    "w_b_خاف",
+    "w_b_امن_3",
+    "w_b_اطمأن"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "3:103",
+      "surah": 3,
+      "ayah": 103,
+      "textUthmani": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍۢ مِّنَ ٱلنَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَـٰتِهِۦ لَعَلَّكُمْ تَهْتَدُونَ",
+      "textImlaei": "وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ۚ وَاذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَاءً فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِ إِخْوَانًا وَكُنتُمْ عَلَىٰ شَفَا حُفْرَةٍ مِّنَ النَّارِ فَأَنقَذَكُم مِّنْهَا ۗ كَذَٰلِكَ يُبَيِّنُ اللَّهُ لَكُمْ آيَاتِهِ لَعَلَّكُمْ تَهْتَدُونَ",
+      "translation": "And hold firmly to the rope1 of Allāh all together and do not become divided. And remember the favor of Allāh upon you - when you were enemies and He brought your hearts together and you became, by His favor, brothers. And you were on the edge of a pit of the Fire, and He saved you from it. Thus does Allāh make clear to you His verses that you may be guided.",
+      "audio": "audio/ayah/3_103.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَٱعْتَصِمُوا۟",
+          "textImlaei": "وَاعْتَصِمُوا",
+          "transliteration": "wa-iʿ'taṣimū",
+          "gloss": "And hold firmly"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "بِحَبْلِ",
+          "textImlaei": "بِحَبْلِ",
+          "transliteration": "biḥabli",
+          "gloss": "to (the) rope"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ٱللَّهِ",
+          "textImlaei": "اللَّهِ",
+          "transliteration": "l-lahi",
+          "gloss": "(of) Allah"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "جَمِيعًۭا",
+          "textImlaei": "جَمِيعًا",
+          "transliteration": "jamīʿan",
+          "gloss": "all together"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "وَلَا",
+          "textImlaei": "وَلَا",
+          "transliteration": "walā",
+          "gloss": "and (do) not"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "تَفَرَّقُوا۟ ۚ",
+          "textImlaei": "تَفَرَّقُوا ۚ",
+          "transliteration": "tafarraqū",
+          "gloss": "be divided"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَٱذْكُرُوا۟",
+          "textImlaei": "وَاذْكُرُوا",
+          "transliteration": "wa-udh'kurū",
+          "gloss": "And remember"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "نِعْمَتَ",
+          "textImlaei": "نِعْمَتَ",
+          "transliteration": "niʿ'mata",
+          "gloss": "(the) Favor"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "ٱللَّهِ",
+          "textImlaei": "اللَّهِ",
+          "transliteration": "l-lahi",
+          "gloss": "(of) Allah"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "عَلَيْكُمْ",
+          "textImlaei": "عَلَيْكُمْ",
+          "transliteration": "ʿalaykum",
+          "gloss": "on you"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "إِذْ",
+          "textImlaei": "إِذْ",
+          "transliteration": "idh",
+          "gloss": "when"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "كُنتُمْ",
+          "textImlaei": "كُنتُمْ",
+          "transliteration": "kuntum",
+          "gloss": "you were"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "أَعْدَآءًۭ",
+          "textImlaei": "أَعْدَاءً",
+          "transliteration": "aʿdāan",
+          "gloss": "enemies"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "فَأَلَّفَ",
+          "textImlaei": "فَأَلَّفَ",
+          "transliteration": "fa-allafa",
+          "gloss": "then He made friendship"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "بَيْنَ",
+          "textImlaei": "بَيْنَ",
+          "transliteration": "bayna",
+          "gloss": "between"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "قُلُوبِكُمْ",
+          "textImlaei": "قُلُوبِكُمْ",
+          "transliteration": "qulūbikum",
+          "gloss": "your hearts"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "فَأَصْبَحْتُم",
+          "textImlaei": "فَأَصْبَحْتُم",
+          "transliteration": "fa-aṣbaḥtum",
+          "gloss": "then you became"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "بِنِعْمَتِهِۦٓ",
+          "textImlaei": "بِنِعْمَتِهِ",
+          "transliteration": "biniʿ'matihi",
+          "gloss": "by His Favor"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "إِخْوَٰنًۭا",
+          "textImlaei": "إِخْوَانًا",
+          "transliteration": "ikh'wānan",
+          "gloss": "brothers"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "وَكُنتُمْ",
+          "textImlaei": "وَكُنتُمْ",
+          "transliteration": "wakuntum",
+          "gloss": "And you were"
+        },
+        {
+          "position": 21,
+          "wordId": null,
+          "textUthmani": "عَلَىٰ",
+          "textImlaei": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "gloss": "on"
+        },
+        {
+          "position": 22,
+          "wordId": null,
+          "textUthmani": "شَفَا",
+          "textImlaei": "شَفَا",
+          "transliteration": "shafā",
+          "gloss": "(the) brink"
+        },
+        {
+          "position": 23,
+          "wordId": null,
+          "textUthmani": "حُفْرَةٍۢ",
+          "textImlaei": "حُفْرَةٍ",
+          "transliteration": "ḥuf'ratin",
+          "gloss": "(of) pit"
+        },
+        {
+          "position": 24,
+          "wordId": null,
+          "textUthmani": "مِّنَ",
+          "textImlaei": "مِّنَ",
+          "transliteration": "mina",
+          "gloss": "of"
+        },
+        {
+          "position": 25,
+          "wordId": null,
+          "textUthmani": "ٱلنَّارِ",
+          "textImlaei": "النَّارِ",
+          "transliteration": "l-nāri",
+          "gloss": "the Fire"
+        },
+        {
+          "position": 26,
+          "wordId": null,
+          "textUthmani": "فَأَنقَذَكُم",
+          "textImlaei": "فَأَنقَذَكُم",
+          "transliteration": "fa-anqadhakum",
+          "gloss": "then He saved you"
+        },
+        {
+          "position": 27,
+          "wordId": null,
+          "textUthmani": "مِّنْهَا ۗ",
+          "textImlaei": "مِّنْهَا ۗ",
+          "transliteration": "min'hā",
+          "gloss": "from it"
+        },
+        {
+          "position": 28,
+          "wordId": null,
+          "textUthmani": "كَذَٰلِكَ",
+          "textImlaei": "كَذَٰلِكَ",
+          "transliteration": "kadhālika",
+          "gloss": "Thus"
+        },
+        {
+          "position": 29,
+          "wordId": null,
+          "textUthmani": "يُبَيِّنُ",
+          "textImlaei": "يُبَيِّنُ",
+          "transliteration": "yubayyinu",
+          "gloss": "makes clear"
+        },
+        {
+          "position": 30,
+          "wordId": null,
+          "textUthmani": "ٱللَّهُ",
+          "textImlaei": "اللَّهُ",
+          "transliteration": "l-lahu",
+          "gloss": "Allah"
+        },
+        {
+          "position": 31,
+          "wordId": null,
+          "textUthmani": "لَكُمْ",
+          "textImlaei": "لَكُمْ",
+          "transliteration": "lakum",
+          "gloss": "for you"
+        },
+        {
+          "position": 32,
+          "wordId": null,
+          "textUthmani": "ءَايَـٰتِهِۦ",
+          "textImlaei": "آيَاتِهِ",
+          "transliteration": "āyātihi",
+          "gloss": "His Verses"
+        },
+        {
+          "position": 33,
+          "wordId": null,
+          "textUthmani": "لَعَلَّكُمْ",
+          "textImlaei": "لَعَلَّكُمْ",
+          "transliteration": "laʿallakum",
+          "gloss": "so that you may"
+        },
+        {
+          "position": 34,
+          "wordId": null,
+          "textUthmani": "تَهْتَدُونَ",
+          "textImlaei": "تَهْتَدُونَ",
+          "transliteration": "tahtadūna",
+          "gloss": "(be) guided"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_خرج",
+      "w_b_دخل",
+      "w_b_نزل",
+      "w_b_انزل",
+      "w_b_رفع"
+    ],
+    "sentencePrompt": "Write a short sentence using خرج.",
+    "modelSentence": "اخْرُجْ مِنْهَا."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "اخْرُجْ مِنْهَا.",
+        "transliteration": "خرج",
+        "translation": "Get out of it.",
+        "audio": "audio/phrases/day25_p1.mp3"
+      },
+      {
+        "arabic": "ادْخُلُوا الْجَنَّةَ.",
+        "transliteration": "دخل",
+        "translation": "Enter Paradise.",
+        "audio": "audio/phrases/day25_p2.mp3"
+      },
+      {
+        "arabic": "نَزَلَ بِهِ الرُّوحُ الْأَمِينُ.",
+        "transliteration": "نزل",
+        "translation": "The Trustworthy Spirit brought it down.",
+        "audio": "audio/phrases/day25_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

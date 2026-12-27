@@ -1,0 +1,274 @@
+{
+  "day": 30,
+  "theme": "Trust and responsibility",
+  "title": "Fulfill Your Covenants",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_بشرى",
+    "w_b_امنوا",
+    "w_b_عمل_2",
+    "w_b_صالحات",
+    "w_b_تواصى_2",
+    "w_b_صبر_2",
+    "w_b_انسان",
+    "w_b_عصر_2",
+    "w_b_الا",
+    "w_b_الذين_2",
+    "w_b_حق_2",
+    "w_b_صبر_3",
+    "w_b_عمل_3",
+    "w_b_ايمان_2",
+    "w_b_خسر_2",
+    "w_b_تواصي",
+    "w_pad_541_من",
+    "w_pad_542_الى",
+    "w_pad_543_على",
+    "w_pad_544_في",
+    "w_pad_545_عن",
+    "w_pad_546_مع",
+    "w_pad_547_هذا",
+    "w_pad_548_ذلك",
+    "w_pad_549_الذي"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "5:1",
+      "surah": 5,
+      "ayah": 1,
+      "textUthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَـٰمِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+      "textImlaei": "يَا أَيُّهَا الَّذِينَ آمَنُوا أَوْفُوا بِالْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ الْأَنْعَامِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّي الصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ اللَّهَ يَحْكُمُ مَا يُرِيدُ",
+      "translation": "O you who have believed, fulfill [all] contracts.1 Lawful for you are the animals of grazing livestock except for that which is recited to you [in this Qur’ān] - hunting not being permitted while you are in the state of iḥrām.2 Indeed, Allāh ordains what He intends.",
+      "audio": "audio/ayah/5_1.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "يَـٰٓأَيُّهَا",
+          "textImlaei": "يَا أَيُّهَا",
+          "transliteration": "yāayyuhā",
+          "gloss": "O"
+        },
+        {
+          "position": 2,
+          "wordId": "w_b_الذين_2",
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "you (who)",
+          "root": "—",
+          "lemma": "الذين_103"
+        },
+        {
+          "position": 3,
+          "wordId": "w_b_امنوا",
+          "textUthmani": "ءَامَنُوٓا۟",
+          "textImlaei": "آمَنُوا",
+          "transliteration": "āmanū",
+          "gloss": "believe",
+          "root": "أ م ن",
+          "lemma": "امنوا_r"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "أَوْفُوا۟",
+          "textImlaei": "أَوْفُوا",
+          "transliteration": "awfū",
+          "gloss": "Fulfil"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "بِٱلْعُقُودِ ۚ",
+          "textImlaei": "بِالْعُقُودِ ۚ",
+          "transliteration": "bil-ʿuqūdi",
+          "gloss": "the contracts"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "أُحِلَّتْ",
+          "textImlaei": "أُحِلَّتْ",
+          "transliteration": "uḥillat",
+          "gloss": "Are made lawful"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "لَكُم",
+          "textImlaei": "لَكُم",
+          "transliteration": "lakum",
+          "gloss": "for you"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "بَهِيمَةُ",
+          "textImlaei": "بَهِيمَةُ",
+          "transliteration": "bahīmatu",
+          "gloss": "the quadruped"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "ٱلْأَنْعَـٰمِ",
+          "textImlaei": "الْأَنْعَامِ",
+          "transliteration": "l-anʿāmi",
+          "gloss": "(of) the grazing livestock"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "إِلَّا",
+          "textImlaei": "إِلَّا",
+          "transliteration": "illā",
+          "gloss": "except"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "مَا",
+          "textImlaei": "مَا",
+          "transliteration": "mā",
+          "gloss": "what"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "يُتْلَىٰ",
+          "textImlaei": "يُتْلَىٰ",
+          "transliteration": "yut'lā",
+          "gloss": "is recited"
+        },
+        {
+          "position": 13,
+          "wordId": "w_pad_543_على",
+          "textUthmani": "عَلَيْكُمْ",
+          "textImlaei": "عَلَيْكُمْ",
+          "transliteration": "ʿalaykum",
+          "gloss": "on you",
+          "root": "—",
+          "lemma": "على"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "غَيْرَ",
+          "textImlaei": "غَيْرَ",
+          "transliteration": "ghayra",
+          "gloss": "not"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "مُحِلِّى",
+          "textImlaei": "مُحِلِّي",
+          "transliteration": "muḥillī",
+          "gloss": "being permitted"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "ٱلصَّيْدِ",
+          "textImlaei": "الصَّيْدِ",
+          "transliteration": "l-ṣaydi",
+          "gloss": "(to) hunt"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "وَأَنتُمْ",
+          "textImlaei": "وَأَنتُمْ",
+          "transliteration": "wa-antum",
+          "gloss": "while you"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "حُرُمٌ ۗ",
+          "textImlaei": "حُرُمٌ ۗ",
+          "transliteration": "ḥurumun",
+          "gloss": "(are in) Ihram"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 21,
+          "wordId": null,
+          "textUthmani": "يَحْكُمُ",
+          "textImlaei": "يَحْكُمُ",
+          "transliteration": "yaḥkumu",
+          "gloss": "decrees"
+        },
+        {
+          "position": 22,
+          "wordId": null,
+          "textUthmani": "مَا",
+          "textImlaei": "مَا",
+          "transliteration": "mā",
+          "gloss": "what"
+        },
+        {
+          "position": 23,
+          "wordId": null,
+          "textUthmani": "يُرِيدُ",
+          "textImlaei": "يُرِيدُ",
+          "transliteration": "yurīdu",
+          "gloss": "He wills"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_بشرى",
+      "w_b_امنوا",
+      "w_b_عمل_2",
+      "w_b_صالحات",
+      "w_b_تواصى_2"
+    ],
+    "sentencePrompt": "Write a short sentence using بشرى.",
+    "modelSentence": "لَهُمُ الْبُشْرَىٰ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "لَهُمُ الْبُشْرَىٰ.",
+        "transliteration": "بشرى",
+        "translation": "For them are glad tidings.",
+        "audio": "audio/phrases/day30_p1.mp3"
+      },
+      {
+        "arabic": "إِلَّا الَّذِينَ آمَنُوا.",
+        "transliteration": "امنوا_r",
+        "translation": "Except those who believe.",
+        "audio": "audio/phrases/day30_p2.mp3"
+      },
+      {
+        "arabic": "وَعَمِلُوا الصَّالِحَاتِ.",
+        "transliteration": "عملوا",
+        "translation": "And they did righteous deeds.",
+        "audio": "audio/phrases/day30_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

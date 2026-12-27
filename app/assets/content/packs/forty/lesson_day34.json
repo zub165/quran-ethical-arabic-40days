@@ -1,0 +1,118 @@
+{
+  "day": 34,
+  "theme": "Compassion and generosity",
+  "title": "Do Not Drive Away the Orphan",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_625_عن",
+    "w_pad_626_مع",
+    "w_pad_627_هذا",
+    "w_pad_628_ذلك",
+    "w_pad_629_الذي",
+    "w_pad_630_هو",
+    "w_pad_631_هم",
+    "w_pad_632_نحن",
+    "w_pad_633_انا",
+    "w_pad_634_انت",
+    "w_pad_635_كل",
+    "w_pad_636_بعض",
+    "w_pad_637_غير",
+    "w_pad_638_مثل",
+    "w_pad_639_شيء",
+    "w_pad_640_امر",
+    "w_pad_641_من",
+    "w_pad_642_الى",
+    "w_pad_643_على",
+    "w_pad_644_في",
+    "w_pad_645_عن",
+    "w_pad_646_مع",
+    "w_pad_647_هذا",
+    "w_pad_648_ذلك",
+    "w_pad_649_الذي"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "107:2",
+      "surah": 107,
+      "ayah": 2,
+      "textUthmani": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+      "textImlaei": "فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ",
+      "translation": "For that is the one who drives away the orphan",
+      "audio": "audio/ayah/107_2.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": "w_pad_628_ذلك",
+          "textUthmani": "فَذَٰلِكَ",
+          "textImlaei": "فَذَٰلِكَ",
+          "transliteration": "fadhālika",
+          "gloss": "Then that",
+          "root": "—",
+          "lemma": "ذلك"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِى",
+          "textImlaei": "الَّذِي",
+          "transliteration": "alladhī",
+          "gloss": "(is) the one who"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "يَدُعُّ",
+          "textImlaei": "يَدُعُّ",
+          "transliteration": "yaduʿʿu",
+          "gloss": "repulses"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "ٱلْيَتِيمَ",
+          "textImlaei": "الْيَتِيمَ",
+          "transliteration": "l-yatīma",
+          "gloss": "the orphan"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_625_عن",
+      "w_pad_626_مع",
+      "w_pad_627_هذا",
+      "w_pad_628_ذلك",
+      "w_pad_629_الذي"
+    ],
+    "sentencePrompt": "Write a short sentence using عن.",
+    "modelSentence": "عَنِ الْمُنْكَرِ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "عَنِ الْمُنْكَرِ.",
+        "transliteration": "عن",
+        "translation": "From wrong.",
+        "audio": "audio/phrases/day34_p1.mp3"
+      },
+      {
+        "arabic": "مَعَ الصَّابِرِينَ.",
+        "transliteration": "مع_r",
+        "translation": "With the patient.",
+        "audio": "audio/phrases/day34_p2.mp3"
+      },
+      {
+        "arabic": "هٰذَا الْكِتَابُ.",
+        "transliteration": "هذا",
+        "translation": "This Book.",
+        "audio": "audio/phrases/day34_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

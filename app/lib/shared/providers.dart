@@ -1,11 +1,20 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'services/content_service.dart';
+import 'services/progress_service.dart';
 import 'services/quran_audio_service.dart';
 
 final contentServiceProvider = Provider<ContentService>(
   (ref) => ContentService(),
 );
+final progressServiceProvider = ChangeNotifierProvider<ProgressService>((ref) {
+  final service = ProgressService();
+  service.load();
+  return service;
+});
+final progressProvider = Provider<LearnerProgress>((ref) {
+  return ref.watch(progressServiceProvider).state;
+});
 final manifestProvider = FutureProvider(
   (ref) => ref.watch(contentServiceProvider).loadManifest(),
 );

@@ -1,0 +1,156 @@
+{
+  "day": 40,
+  "theme": "Stewardship and accountability",
+  "title": "Believe, Do Good, Advise Truth",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_775_كل",
+    "w_pad_776_بعض",
+    "w_pad_777_غير",
+    "w_pad_778_مثل",
+    "w_pad_779_شيء",
+    "w_pad_780_امر",
+    "w_pad_781_من",
+    "w_pad_782_الى",
+    "w_pad_783_على",
+    "w_pad_784_في",
+    "w_pad_785_عن",
+    "w_pad_786_مع",
+    "w_pad_787_هذا",
+    "w_pad_788_ذلك",
+    "w_pad_789_الذي",
+    "w_pad_790_هو",
+    "w_pad_791_هم",
+    "w_pad_792_نحن",
+    "w_pad_793_انا",
+    "w_pad_794_انت",
+    "w_pad_795_كل",
+    "w_pad_796_بعض",
+    "w_pad_797_غير",
+    "w_pad_798_مثل",
+    "w_pad_799_شيء"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "103:3",
+      "surah": 103,
+      "ayah": 3,
+      "textUthmani": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+      "textImlaei": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+      "translation": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+      "audio": "audio/ayah/103_3.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "إِلَّا",
+          "textImlaei": "إِلَّا",
+          "transliteration": "illā",
+          "gloss": "Except"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "those who"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ءَامَنُوا۟",
+          "textImlaei": "آمَنُوا",
+          "transliteration": "āmanū",
+          "gloss": "believe"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "وَعَمِلُوا۟",
+          "textImlaei": "وَعَمِلُوا",
+          "transliteration": "waʿamilū",
+          "gloss": "and do"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "ٱلصَّـٰلِحَـٰتِ",
+          "textImlaei": "الصَّالِحَاتِ",
+          "transliteration": "l-ṣāliḥāti",
+          "gloss": "righteous deeds"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "وَتَوَاصَوْا۟",
+          "textImlaei": "وَتَوَاصَوْا",
+          "transliteration": "watawāṣaw",
+          "gloss": "and enjoin (each other)"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "بِٱلْحَقِّ",
+          "textImlaei": "بِالْحَقِّ",
+          "transliteration": "bil-ḥaqi",
+          "gloss": "to the truth"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "وَتَوَاصَوْا۟",
+          "textImlaei": "وَتَوَاصَوْا",
+          "transliteration": "watawāṣaw",
+          "gloss": "and enjoin (each other)"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "بِٱلصَّبْرِ",
+          "textImlaei": "بِالصَّبْرِ",
+          "transliteration": "bil-ṣabri",
+          "gloss": "to [the] patience"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_775_كل",
+      "w_pad_776_بعض",
+      "w_pad_777_غير",
+      "w_pad_778_مثل",
+      "w_pad_779_شيء"
+    ],
+    "sentencePrompt": "Write a short sentence using كل.",
+    "modelSentence": "كُلُّ نَفْسٍ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "كُلُّ نَفْسٍ.",
+        "transliteration": "كل",
+        "translation": "Every soul.",
+        "audio": "audio/phrases/day40_p1.mp3"
+      },
+      {
+        "arabic": "بَعْضُكُمْ لِبَعْضٍ.",
+        "transliteration": "بعض",
+        "translation": "Some of you to others.",
+        "audio": "audio/phrases/day40_p2.mp3"
+      },
+      {
+        "arabic": "غَيْرِ الْمَغْضُوبِ.",
+        "transliteration": "غير",
+        "translation": "Other than those who earned anger.",
+        "audio": "audio/phrases/day40_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

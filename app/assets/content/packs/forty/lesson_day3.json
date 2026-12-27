@@ -1,0 +1,216 @@
+{
+  "day": 3,
+  "theme": "Speech ethics and truth",
+  "title": "Speak a Just Word",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_sadid",
+    "w_yatim",
+    "w_daif",
+    "w_khafa",
+    "w_taraka",
+    "w_dhurriyya",
+    "w_layyin",
+    "w_qist",
+    "w_mizan",
+    "w_wazn",
+    "w_kayl",
+    "w_tatfif",
+    "w_bay3",
+    "w_riba",
+    "w_tijara",
+    "w_rizq",
+    "w_mal",
+    "w_wasiyya",
+    "w_wali",
+    "w_wakil",
+    "w_masuliyya",
+    "w_hisab",
+    "w_ajr",
+    "w_haqq_due",
+    "w_adl_review"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "4:9",
+      "surah": 4,
+      "ayah": 9,
+      "textUthmani": "وَلْيَخْشَ ٱلَّذِينَ لَوْ تَرَكُوا۟ مِنْ خَلْفِهِمْ ذُرِّيَّةًۭ ضِعَـٰفًا خَافُوا۟ عَلَيْهِمْ فَلْيَتَّقُوا۟ ٱللَّهَ وَلْيَقُولُوا۟ قَوْلًۭا سَدِيدًا",
+      "textImlaei": "وَلْيَخْشَ الَّذِينَ لَوْ تَرَكُوا مِنْ خَلْفِهِمْ ذُرِّيَّةً ضِعَافًا خَافُوا عَلَيْهِمْ فَلْيَتَّقُوا اللَّهَ وَلْيَقُولُوا قَوْلًا سَدِيدًا",
+      "translation": "And let those [executors and guardians] fear [injustice] as if they [themselves] had left weak offspring behind and feared for them. So let them fear Allāh and speak words of appropriate justice.",
+      "audio": "audio/ayah/4_9.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": "w_wali",
+          "textUthmani": "وَلْيَخْشَ",
+          "textImlaei": "وَلْيَخْشَ",
+          "transliteration": "walyakhsha",
+          "gloss": "And let fear ",
+          "root": "و ل ي",
+          "lemma": "وَلِيّ"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "those who"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "لَوْ",
+          "textImlaei": "لَوْ",
+          "transliteration": "law",
+          "gloss": "if"
+        },
+        {
+          "position": 4,
+          "wordId": "w_taraka",
+          "textUthmani": "تَرَكُوا۟",
+          "textImlaei": "تَرَكُوا",
+          "transliteration": "tarakū",
+          "gloss": "they left",
+          "root": "ت ر ك",
+          "lemma": "تَرَكَ"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "مِنْ",
+          "textImlaei": "مِنْ",
+          "transliteration": "min",
+          "gloss": "from"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "خَلْفِهِمْ",
+          "textImlaei": "خَلْفِهِمْ",
+          "transliteration": "khalfihim",
+          "gloss": "behind"
+        },
+        {
+          "position": 7,
+          "wordId": "w_dhurriyya",
+          "textUthmani": "ذُرِّيَّةًۭ",
+          "textImlaei": "ذُرِّيَّةً",
+          "transliteration": "dhurriyyatan",
+          "gloss": "offspring",
+          "root": "ذ ر ر",
+          "lemma": "ذُرِّيَّة"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "ضِعَـٰفًا",
+          "textImlaei": "ضِعَافًا",
+          "transliteration": "ḍiʿāfan",
+          "gloss": "weak"
+        },
+        {
+          "position": 9,
+          "wordId": "w_khafa",
+          "textUthmani": "خَافُوا۟",
+          "textImlaei": "خَافُوا",
+          "transliteration": "khāfū",
+          "gloss": "(and) they would have feared",
+          "root": "خ و ف",
+          "lemma": "خَافَ"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "عَلَيْهِمْ",
+          "textImlaei": "عَلَيْهِمْ",
+          "transliteration": "ʿalayhim",
+          "gloss": "about them"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "فَلْيَتَّقُوا۟",
+          "textImlaei": "فَلْيَتَّقُوا",
+          "transliteration": "falyattaqū",
+          "gloss": "So let them fear"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 13,
+          "wordId": "w_wali",
+          "textUthmani": "وَلْيَقُولُوا۟",
+          "textImlaei": "وَلْيَقُولُوا",
+          "transliteration": "walyaqūlū",
+          "gloss": "and let them speak",
+          "root": "و ل ي",
+          "lemma": "وَلِيّ"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "قَوْلًۭا",
+          "textImlaei": "قَوْلًا",
+          "transliteration": "qawlan",
+          "gloss": "words"
+        },
+        {
+          "position": 15,
+          "wordId": "w_sadid",
+          "textUthmani": "سَدِيدًا",
+          "textImlaei": "سَدِيدًا",
+          "transliteration": "sadīdan",
+          "gloss": "appropriate",
+          "root": "س د د",
+          "lemma": "سَدِيد"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_sadid",
+      "w_yatim",
+      "w_qist",
+      "w_mizan",
+      "w_mal"
+    ],
+    "sentencePrompt": "Write a sentence using سَدِيد or عَدْل.",
+    "modelSentence": "أَقُولُ قَوْلًا سَدِيدًا."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "قُولُوا قَوْلًا سَدِيدًا.",
+        "transliteration": "qulu qawlan sadidan",
+        "translation": "Speak a right, straight word.",
+        "audio": "audio/phrases/day3_p1.mp3"
+      },
+      {
+        "arabic": "أَحْفَظُ حَقَّ الْيَتِيمِ.",
+        "transliteration": "ahfazu haqq al-yatim",
+        "translation": "I protect the orphan's right.",
+        "audio": "audio/phrases/day3_p2.mp3"
+      },
+      {
+        "arabic": "الْمِيزَانُ بِالْقِسْطِ.",
+        "transliteration": "al-mizan bil-qist",
+        "translation": "The scale is with fairness.",
+        "audio": "audio/phrases/day3_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

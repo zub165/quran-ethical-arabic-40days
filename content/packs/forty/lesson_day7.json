@@ -1,0 +1,128 @@
+{
+  "day": 7,
+  "theme": "Mercy and justice",
+  "title": "A Mercy to the Worlds",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_rahma",
+    "w_rahman",
+    "w_alamin",
+    "w_illla",
+    "w_ma_not",
+    "w_ka",
+    "w_3alam",
+    "w_rauf",
+    "w_wadud",
+    "w_ghaffar",
+    "w_ghafur",
+    "w_ghafara",
+    "w_maghfira",
+    "w_tawba",
+    "w_taba",
+    "w_afuww",
+    "w_3afa",
+    "w_3afw",
+    "w_safaha",
+    "w_hilm",
+    "w_halim",
+    "w_raafah",
+    "w_lutf",
+    "w_latif",
+    "w_hanan"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "21:107",
+      "surah": 21,
+      "ayah": 107,
+      "textUthmani": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا رَحْمَةًۭ لِّلْعَـٰلَمِينَ",
+      "textImlaei": "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ",
+      "translation": "And We have not sent you, [O Muḥammad], except as a mercy to the worlds.",
+      "audio": "audio/ayah/21_107.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَمَآ",
+          "textImlaei": "وَمَا",
+          "transliteration": "wamā",
+          "gloss": "And not"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "أَرْسَلْنَـٰكَ",
+          "textImlaei": "أَرْسَلْنَاكَ",
+          "transliteration": "arsalnāka",
+          "gloss": "We have sent you"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "إِلَّا",
+          "textImlaei": "إِلَّا",
+          "transliteration": "illā",
+          "gloss": "but"
+        },
+        {
+          "position": 4,
+          "wordId": "w_rahma",
+          "textUthmani": "رَحْمَةًۭ",
+          "textImlaei": "رَحْمَةً",
+          "transliteration": "raḥmatan",
+          "gloss": "(as) a mercy",
+          "root": "ر ح م",
+          "lemma": "رَحْمَة"
+        },
+        {
+          "position": 5,
+          "wordId": "w_alamin",
+          "textUthmani": "لِّلْعَـٰلَمِينَ",
+          "textImlaei": "لِّلْعَالَمِينَ",
+          "transliteration": "lil'ʿālamīna",
+          "gloss": "for the worlds",
+          "root": "ع ل م",
+          "lemma": "عَالَمِين"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_rahma",
+      "w_rahman",
+      "w_ghafara",
+      "w_tawba",
+      "w_3afa"
+    ],
+    "sentencePrompt": "Write a sentence using رَحْمَة.",
+    "modelSentence": "اللَّهُمَّ ارْحَمْنِي."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "اللَّهُ رَحْمٰنٌ رَحِيمٌ.",
+        "transliteration": "Allahu rahmanun rahim",
+        "translation": "Allah is Most Merciful, Especially Merciful.",
+        "audio": "audio/phrases/day7_p1.mp3"
+      },
+      {
+        "arabic": "رَبِّ اغْفِرْ لِي.",
+        "transliteration": "rabbi ighfir li",
+        "translation": "My Lord, forgive me.",
+        "audio": "audio/phrases/day7_p2.mp3"
+      },
+      {
+        "arabic": "أَعْفُو وَأَصْفَحُ.",
+        "transliteration": "a'fu wa asfahu",
+        "translation": "I pardon and overlook.",
+        "audio": "audio/phrases/day7_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

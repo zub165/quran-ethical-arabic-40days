@@ -1,0 +1,284 @@
+{
+  "day": 21,
+  "theme": "Family and community",
+  "title": "Honor Your Parents",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_يسر",
+    "w_b_ضيق",
+    "w_b_فرج",
+    "w_b_مخرج",
+    "w_b_فرج_2",
+    "w_b_بلاء",
+    "w_b_فتنة",
+    "w_b_ابتلى",
+    "w_b_صبر",
+    "w_b_اصطبر",
+    "w_b_جزع",
+    "w_b_يأس",
+    "w_b_قنط",
+    "w_b_امل",
+    "w_b_رجاء",
+    "w_b_رجا",
+    "w_b_خوف",
+    "w_b_خشية",
+    "w_b_خشي",
+    "w_b_رهبة",
+    "w_b_امن_2",
+    "w_b_سلام",
+    "w_b_حرب",
+    "w_b_قتال",
+    "w_b_قتل"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "17:23",
+      "surah": 17,
+      "ayah": 23,
+      "textUthmani": "۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوٓا۟ إِلَّآ إِيَّاهُ وَبِٱلْوَٰلِدَيْنِ إِحْسَـٰنًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ ٱلْكِبَرَ أَحَدُهُمَآ أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفٍّۢ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًۭا كَرِيمًۭا",
+      "textImlaei": "۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+      "translation": "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], \"uff,\"1 and do not repel them but speak to them a noble word.",
+      "audio": "audio/ayah/17_23.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "۞ وَقَضَىٰ",
+          "textImlaei": "۞ وَقَضَىٰ",
+          "transliteration": "waqaḍā",
+          "gloss": "And has decreed"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "رَبُّكَ",
+          "textImlaei": "رَبُّكَ",
+          "transliteration": "rabbuka",
+          "gloss": "your Lord"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "أَلَّا",
+          "textImlaei": "أَلَّا",
+          "transliteration": "allā",
+          "gloss": "that (do) not"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "تَعْبُدُوٓا۟",
+          "textImlaei": "تَعْبُدُوا",
+          "transliteration": "taʿbudū",
+          "gloss": "worship"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "إِلَّآ",
+          "textImlaei": "إِلَّا",
+          "transliteration": "illā",
+          "gloss": "except"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "إِيَّاهُ",
+          "textImlaei": "إِيَّاهُ",
+          "transliteration": "iyyāhu",
+          "gloss": "Him Alone"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَبِٱلْوَٰلِدَيْنِ",
+          "textImlaei": "وَبِالْوَالِدَيْنِ",
+          "transliteration": "wabil-wālidayni",
+          "gloss": "and to the parents"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "إِحْسَـٰنًا ۚ",
+          "textImlaei": "إِحْسَانًا ۚ",
+          "transliteration": "iḥ'sānan",
+          "gloss": "(be) good"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "إِمَّا",
+          "textImlaei": "إِمَّا",
+          "transliteration": "immā",
+          "gloss": "Whether"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "يَبْلُغَنَّ",
+          "textImlaei": "يَبْلُغَنَّ",
+          "transliteration": "yablughanna",
+          "gloss": "reach"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "عِندَكَ",
+          "textImlaei": "عِندَكَ",
+          "transliteration": "ʿindaka",
+          "gloss": "with you"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "ٱلْكِبَرَ",
+          "textImlaei": "الْكِبَرَ",
+          "transliteration": "l-kibara",
+          "gloss": "the old age"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "أَحَدُهُمَآ",
+          "textImlaei": "أَحَدُهُمَا",
+          "transliteration": "aḥaduhumā",
+          "gloss": "one of them"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "أَوْ",
+          "textImlaei": "أَوْ",
+          "transliteration": "aw",
+          "gloss": "or"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "كِلَاهُمَا",
+          "textImlaei": "كِلَاهُمَا",
+          "transliteration": "kilāhumā",
+          "gloss": "both of them"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "فَلَا",
+          "textImlaei": "فَلَا",
+          "transliteration": "falā",
+          "gloss": "then (do) not"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "تَقُل",
+          "textImlaei": "تَقُل",
+          "transliteration": "taqul",
+          "gloss": "say"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "لَّهُمَآ",
+          "textImlaei": "لَّهُمَا",
+          "transliteration": "lahumā",
+          "gloss": "to both of them"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "أُفٍّۢ",
+          "textImlaei": "أُفٍّ",
+          "transliteration": "uffin",
+          "gloss": "a word of disrespect"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "وَلَا",
+          "textImlaei": "وَلَا",
+          "transliteration": "walā",
+          "gloss": "and (do) not"
+        },
+        {
+          "position": 21,
+          "wordId": null,
+          "textUthmani": "تَنْهَرْهُمَا",
+          "textImlaei": "تَنْهَرْهُمَا",
+          "transliteration": "tanharhumā",
+          "gloss": "repel them"
+        },
+        {
+          "position": 22,
+          "wordId": null,
+          "textUthmani": "وَقُل",
+          "textImlaei": "وَقُل",
+          "transliteration": "waqul",
+          "gloss": "but speak"
+        },
+        {
+          "position": 23,
+          "wordId": null,
+          "textUthmani": "لَّهُمَا",
+          "textImlaei": "لَّهُمَا",
+          "transliteration": "lahumā",
+          "gloss": "to them"
+        },
+        {
+          "position": 24,
+          "wordId": null,
+          "textUthmani": "قَوْلًۭا",
+          "textImlaei": "قَوْلًا",
+          "transliteration": "qawlan",
+          "gloss": "a word"
+        },
+        {
+          "position": 25,
+          "wordId": null,
+          "textUthmani": "كَرِيمًۭا",
+          "textImlaei": "كَرِيمًا",
+          "transliteration": "karīman",
+          "gloss": "noble"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_يسر",
+      "w_b_ضيق",
+      "w_b_فرج",
+      "w_b_مخرج",
+      "w_b_فرج_2"
+    ],
+    "sentencePrompt": "Write a short sentence using يسر.",
+    "modelSentence": "يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ.",
+        "transliteration": "يسر",
+        "translation": "Allah wants ease for you.",
+        "audio": "audio/phrases/day21_p1.mp3"
+      },
+      {
+        "arabic": "وَضَاقَتْ عَلَيْكُمُ الْأَرْضُ.",
+        "transliteration": "ضيق",
+        "translation": "And the earth became tight for you.",
+        "audio": "audio/phrases/day21_p2.mp3"
+      },
+      {
+        "arabic": "وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مَخْرَجًا.",
+        "transliteration": "فرج",
+        "translation": "Whoever fears Allah, He will make a way out.",
+        "audio": "audio/phrases/day21_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

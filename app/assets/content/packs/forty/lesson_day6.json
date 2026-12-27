@@ -1,0 +1,230 @@
+{
+  "day": 6,
+  "theme": "Mercy and justice",
+  "title": "Allah Commands Justice",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_amara",
+    "w_ihsan",
+    "w_ita",
+    "w_qurba",
+    "w_nahya",
+    "w_fahsha",
+    "w_munkar",
+    "w_baghy",
+    "w_wa3aza",
+    "w_tadhakkara",
+    "w_ahsana",
+    "w_muhsin",
+    "w_hasan",
+    "w_sayyi",
+    "w_3amal",
+    "w_3amila",
+    "w_salih",
+    "w_fasad",
+    "w_islah",
+    "w_asaha",
+    "w_hukm",
+    "w_hakama",
+    "w_hakim",
+    "w_3aziz",
+    "w_qawi"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "16:90",
+      "surah": 16,
+      "ayah": 90,
+      "textUthmani": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+      "textImlaei": "۞ إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ وَإِيتَاءِ ذِي الْقُرْبَىٰ وَيَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ وَالْبَغْيِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+      "translation": "Indeed, Allāh orders justice and good conduct and giving [help] to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded.",
+      "audio": "audio/ayah/16_90.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "۞ إِنَّ",
+          "textImlaei": "۞ إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 3,
+          "wordId": "w_amara",
+          "textUthmani": "يَأْمُرُ",
+          "textImlaei": "يَأْمُرُ",
+          "transliteration": "yamuru",
+          "gloss": "commands",
+          "root": "أ م ر",
+          "lemma": "أَمَرَ"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "بِٱلْعَدْلِ",
+          "textImlaei": "بِالْعَدْلِ",
+          "transliteration": "bil-ʿadli",
+          "gloss": "justice"
+        },
+        {
+          "position": 5,
+          "wordId": "w_ihsan",
+          "textUthmani": "وَٱلْإِحْسَـٰنِ",
+          "textImlaei": "وَالْإِحْسَانِ",
+          "transliteration": "wal-iḥ'sāni",
+          "gloss": "and the good",
+          "root": "ح س ن",
+          "lemma": "إِحْسَان"
+        },
+        {
+          "position": 6,
+          "wordId": "w_ita",
+          "textUthmani": "وَإِيتَآئِ",
+          "textImlaei": "وَإِيتَاءِ",
+          "transliteration": "waītāi",
+          "gloss": "and giving",
+          "root": "أ ت ي",
+          "lemma": "إِيتَاء"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "ذِى",
+          "textImlaei": "ذِي",
+          "transliteration": "dhī",
+          "gloss": "(to) relatives"
+        },
+        {
+          "position": 8,
+          "wordId": "w_qurba",
+          "textUthmani": "ٱلْقُرْبَىٰ",
+          "textImlaei": "الْقُرْبَىٰ",
+          "transliteration": "l-qur'bā",
+          "gloss": "(to) relatives",
+          "root": "ق ر ب",
+          "lemma": "قُرْبَىٰ"
+        },
+        {
+          "position": 9,
+          "wordId": "w_nahya",
+          "textUthmani": "وَيَنْهَىٰ",
+          "textImlaei": "وَيَنْهَىٰ",
+          "transliteration": "wayanhā",
+          "gloss": "and forbids",
+          "root": "ن ه ي",
+          "lemma": "نَهَى"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "عَنِ",
+          "textImlaei": "عَنِ",
+          "transliteration": "ʿani",
+          "gloss": "[from]"
+        },
+        {
+          "position": 11,
+          "wordId": "w_fahsha",
+          "textUthmani": "ٱلْفَحْشَآءِ",
+          "textImlaei": "الْفَحْشَاءِ",
+          "transliteration": "l-faḥshāi",
+          "gloss": "the immorality",
+          "root": "ف ح ش",
+          "lemma": "فَحْشَاء"
+        },
+        {
+          "position": 12,
+          "wordId": "w_munkar",
+          "textUthmani": "وَٱلْمُنكَرِ",
+          "textImlaei": "وَالْمُنكَرِ",
+          "transliteration": "wal-munkari",
+          "gloss": "and the bad",
+          "root": "ن ك ر",
+          "lemma": "مُنْكَر"
+        },
+        {
+          "position": 13,
+          "wordId": "w_baghy",
+          "textUthmani": "وَٱلْبَغْىِ ۚ",
+          "textImlaei": "وَالْبَغْيِ ۚ",
+          "transliteration": "wal-baghyi",
+          "gloss": "and the oppression",
+          "root": "ب غ ي",
+          "lemma": "بَغْي"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "يَعِظُكُمْ",
+          "textImlaei": "يَعِظُكُمْ",
+          "transliteration": "yaʿiẓukum",
+          "gloss": "He admonishes you"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "لَعَلَّكُمْ",
+          "textImlaei": "لَعَلَّكُمْ",
+          "transliteration": "laʿallakum",
+          "gloss": "so that you may"
+        },
+        {
+          "position": 16,
+          "wordId": "w_tadhakkara",
+          "textUthmani": "تَذَكَّرُونَ",
+          "textImlaei": "تَذَكَّرُونَ",
+          "transliteration": "tadhakkarūna",
+          "gloss": "take heed",
+          "root": "ذ ك ر",
+          "lemma": "تَذَكَّرَ"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_ihsan",
+      "w_salih",
+      "w_hukm",
+      "w_amara",
+      "w_hasan"
+    ],
+    "sentencePrompt": "Write a sentence using عَدْل or إِحْسَان.",
+    "modelSentence": "أَعْمَلُ بِالْعَدْلِ وَالْإِحْسَانِ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ.",
+        "transliteration": "inna Allaha ya'muru bil-adl",
+        "translation": "Indeed Allah commands justice.",
+        "audio": "audio/phrases/day6_p1.mp3"
+      },
+      {
+        "arabic": "أُحْسِنُ إِلَى النَّاسِ.",
+        "transliteration": "uhsinu ila an-nas",
+        "translation": "I am good to people.",
+        "audio": "audio/phrases/day6_p2.mp3"
+      },
+      {
+        "arabic": "أَحْكُمُ بِالْحَقِّ.",
+        "transliteration": "ahkumu bil-haqq",
+        "translation": "I judge with truth.",
+        "audio": "audio/phrases/day6_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

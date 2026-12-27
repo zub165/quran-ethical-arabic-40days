@@ -1,0 +1,196 @@
+{
+  "day": 17,
+  "theme": "Humility and forgiveness",
+  "title": "Pardon and Reconcile",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_اسير",
+    "w_b_ضيف",
+    "w_b_جار",
+    "w_b_صاحب",
+    "w_b_صديق",
+    "w_b_عدو",
+    "w_b_اخ",
+    "w_b_اخت",
+    "w_b_اب",
+    "w_b_ام",
+    "w_b_والد",
+    "w_b_والدة",
+    "w_b_ابن",
+    "w_b_ابنة",
+    "w_b_ولد",
+    "w_b_اهل",
+    "w_b_ال",
+    "w_b_زوج",
+    "w_b_زوجة",
+    "w_b_نكاح",
+    "w_b_طلاق",
+    "w_b_عدة",
+    "w_b_مهر",
+    "w_b_رحم",
+    "w_b_ميراث"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "42:40",
+      "surah": 42,
+      "ayah": 40,
+      "textUthmani": "وَجَزَٰٓؤُا۟ سَيِّئَةٍۢ سَيِّئَةٌۭ مِّثْلُهَا ۖ فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُۥ عَلَى ٱللَّهِ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلظَّـٰلِمِينَ",
+      "textImlaei": "وَجَزَاءُ سَيِّئَةٍ سَيِّئَةٌ مِّثْلُهَا ۖ فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُ عَلَى اللَّهِ ۚ إِنَّهُ لَا يُحِبُّ الظَّالِمِينَ",
+      "translation": "And the retribution for an evil act is an evil one like it, but whoever pardons and makes reconciliation - his reward is [due] from Allāh. Indeed, He does not like wrongdoers.",
+      "audio": "audio/ayah/42_40.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَجَزَٰٓؤُا۟",
+          "textImlaei": "وَجَزَاءُ",
+          "transliteration": "wajazāu",
+          "gloss": "(The) recompense"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "سَيِّئَةٍۢ",
+          "textImlaei": "سَيِّئَةٍ",
+          "transliteration": "sayyi-atin",
+          "gloss": "(of) an evil"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "سَيِّئَةٌۭ",
+          "textImlaei": "سَيِّئَةٌ",
+          "transliteration": "sayyi-atun",
+          "gloss": "(is) an evil"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "مِّثْلُهَا ۖ",
+          "textImlaei": "مِّثْلُهَا ۖ",
+          "transliteration": "mith'luhā",
+          "gloss": "like it"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "فَمَنْ",
+          "textImlaei": "فَمَنْ",
+          "transliteration": "faman",
+          "gloss": "But whoever"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "عَفَا",
+          "textImlaei": "عَفَا",
+          "transliteration": "ʿafā",
+          "gloss": "pardons"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَأَصْلَحَ",
+          "textImlaei": "وَأَصْلَحَ",
+          "transliteration": "wa-aṣlaḥa",
+          "gloss": "and makes reconciliation"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "فَأَجْرُهُۥ",
+          "textImlaei": "فَأَجْرُهُ",
+          "transliteration": "fa-ajruhu",
+          "gloss": "then his reward"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "عَلَى",
+          "textImlaei": "عَلَى",
+          "transliteration": "ʿalā",
+          "gloss": "(is) on"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "ٱللَّهِ ۚ",
+          "textImlaei": "اللَّهِ ۚ",
+          "transliteration": "l-lahi",
+          "gloss": "Allah"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "إِنَّهُۥ",
+          "textImlaei": "إِنَّهُ",
+          "transliteration": "innahu",
+          "gloss": "Indeed, He"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "لَا",
+          "textImlaei": "لَا",
+          "transliteration": "lā",
+          "gloss": "(does) not"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "يُحِبُّ",
+          "textImlaei": "يُحِبُّ",
+          "transliteration": "yuḥibbu",
+          "gloss": "like"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "ٱلظَّـٰلِمِينَ",
+          "textImlaei": "الظَّالِمِينَ",
+          "transliteration": "l-ẓālimīna",
+          "gloss": "the wrongdoers"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_اسير",
+      "w_b_ضيف",
+      "w_b_جار",
+      "w_b_صاحب",
+      "w_b_صديق"
+    ],
+    "sentencePrompt": "Write a short sentence using اسير.",
+    "modelSentence": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا.",
+        "transliteration": "اسير",
+        "translation": "They give food, despite loving it, to the needy, the orphan, and the captive.",
+        "audio": "audio/phrases/day17_p1.mp3"
+      },
+      {
+        "arabic": "هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ.",
+        "transliteration": "ضيف",
+        "translation": "Has the story of Ibrahim's guests reached you?",
+        "audio": "audio/phrases/day17_p2.mp3"
+      },
+      {
+        "arabic": "وَالْجَارِ ذِي الْقُرْبَىٰ.",
+        "transliteration": "جار",
+        "translation": "And the near neighbor.",
+        "audio": "audio/phrases/day17_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

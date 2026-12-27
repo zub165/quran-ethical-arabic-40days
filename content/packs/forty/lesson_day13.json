@@ -1,0 +1,116 @@
+{
+  "day": 13,
+  "theme": "Patience and gratitude",
+  "title": "With Hardship Comes Ease",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_طعام",
+    "w_b_شراب",
+    "w_b_لبن",
+    "w_b_عسل",
+    "w_b_خبز",
+    "w_b_لحم_2",
+    "w_b_سمك",
+    "w_b_صيد",
+    "w_b_انعام",
+    "w_b_ابل",
+    "w_b_بقر",
+    "w_b_غنم",
+    "w_b_خيل",
+    "w_b_طير",
+    "w_b_نحل",
+    "w_b_نمل",
+    "w_b_كلب",
+    "w_b_حمار",
+    "w_b_ذئب",
+    "w_b_فيل",
+    "w_b_بيت",
+    "w_b_دار",
+    "w_b_مسجد",
+    "w_b_محراب",
+    "w_b_باب"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "94:5",
+      "surah": 94,
+      "ayah": 5,
+      "textUthmani": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "textImlaei": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "translation": "For indeed, with hardship [will be] ease [i.e., relief].",
+      "audio": "audio/ayah/94_5.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "فَإِنَّ",
+          "textImlaei": "فَإِنَّ",
+          "transliteration": "fa-inna",
+          "gloss": "So indeed"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "مَعَ",
+          "textImlaei": "مَعَ",
+          "transliteration": "maʿa",
+          "gloss": "with"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ٱلْعُسْرِ",
+          "textImlaei": "الْعُسْرِ",
+          "transliteration": "l-ʿus'ri",
+          "gloss": "the hardship"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "يُسْرًا",
+          "textImlaei": "يُسْرًا",
+          "transliteration": "yus'ran",
+          "gloss": "(is) ease"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_طعام",
+      "w_b_شراب",
+      "w_b_لبن",
+      "w_b_عسل",
+      "w_b_خبز"
+    ],
+    "sentencePrompt": "Write a short sentence using طعام.",
+    "modelSentence": "وَيُطْعِمُونَ الطَّعَامَ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "وَيُطْعِمُونَ الطَّعَامَ.",
+        "transliteration": "طعام",
+        "translation": "And they give food.",
+        "audio": "audio/phrases/day13_p1.mp3"
+      },
+      {
+        "arabic": "شَرَابًا طَهُورًا.",
+        "transliteration": "شراب",
+        "translation": "A purifying drink.",
+        "audio": "audio/phrases/day13_p2.mp3"
+      },
+      {
+        "arabic": "لَبَنًا خَالِصًا.",
+        "transliteration": "لبن",
+        "translation": "Pure milk.",
+        "audio": "audio/phrases/day13_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

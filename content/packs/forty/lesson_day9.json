@@ -1,0 +1,296 @@
+{
+  "day": 9,
+  "theme": "Mercy and justice",
+  "title": "Stand Firm for Justice",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_قام",
+    "w_b_صلاة",
+    "w_b_صابر",
+    "w_b_استعان",
+    "w_b_مع",
+    "w_b_الذين",
+    "w_b_آمن",
+    "w_b_ايمان",
+    "w_b_مؤمن",
+    "w_b_اسلام",
+    "w_b_مسلم",
+    "w_b_دين",
+    "w_b_عبادة",
+    "w_b_عبد",
+    "w_b_عبد_2",
+    "w_b_رب",
+    "w_b_اله",
+    "w_b_واحد",
+    "w_b_احد",
+    "w_b_صمد",
+    "w_b_حي",
+    "w_b_قيوم",
+    "w_b_ملك",
+    "w_b_مالك",
+    "w_b_ملكوت"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "5:8",
+      "surah": 5,
+      "ayah": 8,
+      "textUthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+      "textImlaei": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ لِلَّهِ شُهَدَاءَ بِالْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+      "translation": "O you who have believed, be persistently standing firm for Allāh, witnesses in justice, and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness. And fear Allāh; indeed, Allāh is [fully] Aware of what you do.",
+      "audio": "audio/ayah/5_8.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "يَـٰٓأَيُّهَا",
+          "textImlaei": "يَا أَيُّهَا",
+          "transliteration": "yāayyuhā",
+          "gloss": "O you"
+        },
+        {
+          "position": 2,
+          "wordId": "w_b_الذين",
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "who",
+          "root": "—",
+          "lemma": "الذين_r"
+        },
+        {
+          "position": 3,
+          "wordId": "w_b_آمن",
+          "textUthmani": "ءَامَنُوا۟",
+          "textImlaei": "آمَنُوا",
+          "transliteration": "āmanū",
+          "gloss": "believe",
+          "root": "أ م ن",
+          "lemma": "آمن"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "كُونُوا۟",
+          "textImlaei": "كُونُوا",
+          "transliteration": "kūnū",
+          "gloss": "Be"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "قَوَّٰمِينَ",
+          "textImlaei": "قَوَّامِينَ",
+          "transliteration": "qawwāmīna",
+          "gloss": "steadfast"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "لِلَّهِ",
+          "textImlaei": "لِلَّهِ",
+          "transliteration": "lillahi",
+          "gloss": "for Allah"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "شُهَدَآءَ",
+          "textImlaei": "شُهَدَاءَ",
+          "transliteration": "shuhadāa",
+          "gloss": "(as) witnesses"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "بِٱلْقِسْطِ ۖ",
+          "textImlaei": "بِالْقِسْطِ ۖ",
+          "transliteration": "bil-qis'ṭi",
+          "gloss": "in justice"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "وَلَا",
+          "textImlaei": "وَلَا",
+          "transliteration": "walā",
+          "gloss": "and let not"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "يَجْرِمَنَّكُمْ",
+          "textImlaei": "يَجْرِمَنَّكُمْ",
+          "transliteration": "yajrimannakum",
+          "gloss": "prevent you"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "شَنَـَٔانُ",
+          "textImlaei": "شَنَآنُ",
+          "transliteration": "shanaānu",
+          "gloss": "hatred"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "قَوْمٍ",
+          "textImlaei": "قَوْمٍ",
+          "transliteration": "qawmin",
+          "gloss": "(of) a people"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "عَلَىٰٓ",
+          "textImlaei": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "gloss": "[upon]"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "أَلَّا",
+          "textImlaei": "أَلَّا",
+          "transliteration": "allā",
+          "gloss": "that not"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "تَعْدِلُوا۟ ۚ",
+          "textImlaei": "تَعْدِلُوا ۚ",
+          "transliteration": "taʿdilū",
+          "gloss": "you do justice"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "ٱعْدِلُوا۟",
+          "textImlaei": "اعْدِلُوا",
+          "transliteration": "iʿ'dilū",
+          "gloss": "Be just"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "هُوَ",
+          "textImlaei": "هُوَ",
+          "transliteration": "huwa",
+          "gloss": "it"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "أَقْرَبُ",
+          "textImlaei": "أَقْرَبُ",
+          "transliteration": "aqrabu",
+          "gloss": "(is) nearer"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "لِلتَّقْوَىٰ ۖ",
+          "textImlaei": "لِلتَّقْوَىٰ ۖ",
+          "transliteration": "lilttaqwā",
+          "gloss": "to [the] piety"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "وَٱتَّقُوا۟",
+          "textImlaei": "وَاتَّقُوا",
+          "transliteration": "wa-ittaqū",
+          "gloss": "And fear"
+        },
+        {
+          "position": 21,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ ۚ",
+          "textImlaei": "اللَّهَ ۚ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 22,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "indeed"
+        },
+        {
+          "position": 23,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 24,
+          "wordId": null,
+          "textUthmani": "خَبِيرٌۢ",
+          "textImlaei": "خَبِيرٌ",
+          "transliteration": "khabīrun",
+          "gloss": "(is) All-Aware"
+        },
+        {
+          "position": 25,
+          "wordId": null,
+          "textUthmani": "بِمَا",
+          "textImlaei": "بِمَا",
+          "transliteration": "bimā",
+          "gloss": "of what"
+        },
+        {
+          "position": 26,
+          "wordId": null,
+          "textUthmani": "تَعْمَلُونَ",
+          "textImlaei": "تَعْمَلُونَ",
+          "transliteration": "taʿmalūna",
+          "gloss": "you do"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_قام",
+      "w_b_صلاة",
+      "w_b_صابر",
+      "w_b_استعان",
+      "w_b_مع"
+    ],
+    "sentencePrompt": "Write a short sentence using قام.",
+    "modelSentence": "قَامَ لِلصَّلَاةِ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "قَامَ لِلصَّلَاةِ.",
+        "transliteration": "قام",
+        "translation": "He stood for prayer.",
+        "audio": "audio/phrases/day9_p1.mp3"
+      },
+      {
+        "arabic": "أَقِيمُوا الصَّلَاةَ.",
+        "transliteration": "صلاة",
+        "translation": "Establish prayer.",
+        "audio": "audio/phrases/day9_p2.mp3"
+      },
+      {
+        "arabic": "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ.",
+        "transliteration": "صابر",
+        "translation": "Indeed Allah is with the patient.",
+        "audio": "audio/phrases/day9_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

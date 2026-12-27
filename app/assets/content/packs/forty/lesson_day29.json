@@ -1,0 +1,220 @@
+{
+  "day": 29,
+  "theme": "Trust and responsibility",
+  "title": "Do Not Consume Wealth Unjustly",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_اصر",
+    "w_b_حمل",
+    "w_b_طاقة",
+    "w_b_عفا",
+    "w_b_غفر",
+    "w_b_رحم_2",
+    "w_b_مولى",
+    "w_b_نصر",
+    "w_b_اتقى",
+    "w_b_نظر_2",
+    "w_b_قدم_2",
+    "w_b_غد",
+    "w_b_نسي_2",
+    "w_b_انسى",
+    "w_b_فاسق",
+    "w_b_اصحاب",
+    "w_b_فائز",
+    "w_b_بصيرة",
+    "w_b_معاذير",
+    "w_b_عذر",
+    "w_b_نذر_3",
+    "w_b_انذر",
+    "w_b_بشير",
+    "w_b_نذير",
+    "w_b_بشر"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "2:188",
+      "surah": 2,
+      "ayah": 188,
+      "textUthmani": "وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَـٰطِلِ وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُوا۟ فَرِيقًۭا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
+      "textImlaei": "وَلَا تَأْكُلُوا أَمْوَالَكُم بَيْنَكُم بِالْبَاطِلِ وَتُدْلُوا بِهَا إِلَى الْحُكَّامِ لِتَأْكُلُوا فَرِيقًا مِّنْ أَمْوَالِ النَّاسِ بِالْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
+      "translation": "And do not consume one another's wealth unjustly or send it [in bribery] to the rulers in order that [they might aid] you [to] consume a portion of the wealth of the people in sin, while you know [it is unlawful].",
+      "audio": "audio/ayah/2_188.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَلَا",
+          "textImlaei": "وَلَا",
+          "transliteration": "walā",
+          "gloss": "And (do) not"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "تَأْكُلُوٓا۟",
+          "textImlaei": "تَأْكُلُوا",
+          "transliteration": "takulū",
+          "gloss": "eat"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "أَمْوَٰلَكُم",
+          "textImlaei": "أَمْوَالَكُم",
+          "transliteration": "amwālakum",
+          "gloss": "your properties"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "بَيْنَكُم",
+          "textImlaei": "بَيْنَكُم",
+          "transliteration": "baynakum",
+          "gloss": "among yourselves"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "بِٱلْبَـٰطِلِ",
+          "textImlaei": "بِالْبَاطِلِ",
+          "transliteration": "bil-bāṭili",
+          "gloss": "wrongfully"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "وَتُدْلُوا۟",
+          "textImlaei": "وَتُدْلُوا",
+          "transliteration": "watud'lū",
+          "gloss": "and present"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "بِهَآ",
+          "textImlaei": "بِهَا",
+          "transliteration": "bihā",
+          "gloss": "[with] it"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "إِلَى",
+          "textImlaei": "إِلَى",
+          "transliteration": "ilā",
+          "gloss": "to"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "ٱلْحُكَّامِ",
+          "textImlaei": "الْحُكَّامِ",
+          "transliteration": "l-ḥukāmi",
+          "gloss": "the authorities"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "لِتَأْكُلُوا۟",
+          "textImlaei": "لِتَأْكُلُوا",
+          "transliteration": "litakulū",
+          "gloss": "so that you may eat"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "فَرِيقًۭا",
+          "textImlaei": "فَرِيقًا",
+          "transliteration": "farīqan",
+          "gloss": "a portion"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "مِّنْ",
+          "textImlaei": "مِّنْ",
+          "transliteration": "min",
+          "gloss": "from"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "أَمْوَٰلِ",
+          "textImlaei": "أَمْوَالِ",
+          "transliteration": "amwāli",
+          "gloss": "(the) wealth"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "ٱلنَّاسِ",
+          "textImlaei": "النَّاسِ",
+          "transliteration": "l-nāsi",
+          "gloss": "(of) the people"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "بِٱلْإِثْمِ",
+          "textImlaei": "بِالْإِثْمِ",
+          "transliteration": "bil-ith'mi",
+          "gloss": "sinfully"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "وَأَنتُمْ",
+          "textImlaei": "وَأَنتُمْ",
+          "transliteration": "wa-antum",
+          "gloss": "while you"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "تَعْلَمُونَ",
+          "textImlaei": "تَعْلَمُونَ",
+          "transliteration": "taʿlamūna",
+          "gloss": "know"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_اصر",
+      "w_b_حمل",
+      "w_b_طاقة",
+      "w_b_عفا",
+      "w_b_غفر"
+    ],
+    "sentencePrompt": "Write a short sentence using اصر.",
+    "modelSentence": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا.",
+        "transliteration": "اصر",
+        "translation": "Our Lord, do not lay upon us a burden.",
+        "audio": "audio/phrases/day29_p1.mp3"
+      },
+      {
+        "arabic": "لَا تَحْمِلْ عَلَيْنَا إِصْرًا.",
+        "transliteration": "حمل",
+        "translation": "Do not lay a burden upon us.",
+        "audio": "audio/phrases/day29_p2.mp3"
+      },
+      {
+        "arabic": "رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ.",
+        "transliteration": "طاقة",
+        "translation": "Our Lord, do not burden us with what we cannot bear.",
+        "audio": "audio/phrases/day29_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

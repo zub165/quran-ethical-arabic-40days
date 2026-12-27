@@ -1,0 +1,164 @@
+{
+  "day": 11,
+  "theme": "Patience and gratitude",
+  "title": "Seek Help Through Patience",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_عظم",
+    "w_b_لحم",
+    "w_b_جلد",
+    "w_b_شعر",
+    "w_b_صوت",
+    "w_b_نفس",
+    "w_b_روح",
+    "w_b_حياة",
+    "w_b_موت",
+    "w_b_مات",
+    "w_b_حي_2",
+    "w_b_بعث",
+    "w_b_قيامة",
+    "w_b_ساعة",
+    "w_b_يوم",
+    "w_b_ليل",
+    "w_b_نهار",
+    "w_b_صبح",
+    "w_b_مساء",
+    "w_b_شمس",
+    "w_b_قمر",
+    "w_b_نجم",
+    "w_b_سماء",
+    "w_b_ارض",
+    "w_b_جبل"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "2:153",
+      "surah": 2,
+      "ayah": 153,
+      "textUthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+      "textImlaei": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+      "translation": "O you who have believed, seek help through patience and prayer. Indeed, Allāh is with the patient.",
+      "audio": "audio/ayah/2_153.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "يَـٰٓأَيُّهَا",
+          "textImlaei": "يَا أَيُّهَا",
+          "transliteration": "yāayyuhā",
+          "gloss": "O you"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "who"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ءَامَنُوا۟",
+          "textImlaei": "آمَنُوا",
+          "transliteration": "āmanū",
+          "gloss": "believe[d]"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "ٱسْتَعِينُوا۟",
+          "textImlaei": "اسْتَعِينُوا",
+          "transliteration": "is'taʿīnū",
+          "gloss": "Seek help"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "بِٱلصَّبْرِ",
+          "textImlaei": "بِالصَّبْرِ",
+          "transliteration": "bil-ṣabri",
+          "gloss": "through patience"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "وَٱلصَّلَوٰةِ ۚ",
+          "textImlaei": "وَالصَّلَاةِ ۚ",
+          "transliteration": "wal-ṣalati",
+          "gloss": "and the prayer"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "مَعَ",
+          "textImlaei": "مَعَ",
+          "transliteration": "maʿa",
+          "gloss": "(is) with"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "ٱلصَّـٰبِرِينَ",
+          "textImlaei": "الصَّابِرِينَ",
+          "transliteration": "l-ṣābirīna",
+          "gloss": "the patient ones"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_عظم",
+      "w_b_لحم",
+      "w_b_جلد",
+      "w_b_شعر",
+      "w_b_صوت"
+    ],
+    "sentencePrompt": "Write a short sentence using عظم.",
+    "modelSentence": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي.",
+        "transliteration": "عظم",
+        "translation": "He said: My Lord, my bones have weakened.",
+        "audio": "audio/phrases/day11_p1.mp3"
+      },
+      {
+        "arabic": "وَلَحْمِ طَيْرٍ.",
+        "transliteration": "لحم",
+        "translation": "And the flesh of birds.",
+        "audio": "audio/phrases/day11_p2.mp3"
+      },
+      {
+        "arabic": "كُلَّمَا نَضِجَتْ جُلُودُهُمْ.",
+        "transliteration": "جلد",
+        "translation": "Whenever their skins are roasted.",
+        "audio": "audio/phrases/day11_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

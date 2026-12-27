@@ -1,0 +1,172 @@
+{
+  "day": 27,
+  "theme": "Trust and responsibility",
+  "title": "Do Not Betray Trusts",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_هزأ",
+    "w_b_لقب",
+    "w_b_ظن_2",
+    "w_b_تجسس",
+    "w_b_عيب",
+    "w_b_عورة",
+    "w_b_سر",
+    "w_b_جهر",
+    "w_b_اسر",
+    "w_b_اعلن",
+    "w_b_خفي",
+    "w_b_ظهر",
+    "w_b_بطن",
+    "w_b_علن",
+    "w_b_سر_2",
+    "w_b_ليل_2",
+    "w_b_نهار_2",
+    "w_b_اجر",
+    "w_b_خوف_2",
+    "w_b_حزن_3",
+    "w_b_مسكين_2",
+    "w_b_اسير_2",
+    "w_b_وجه_2",
+    "w_b_شكر_2",
+    "w_b_جزاء_2"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "8:27",
+      "surah": 8,
+      "ayah": 27,
+      "textUthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَخُونُوا۟ ٱللَّهَ وَٱلرَّسُولَ وَتَخُونُوٓا۟ أَمَـٰنَـٰتِكُمْ وَأَنتُمْ تَعْلَمُونَ",
+      "textImlaei": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَخُونُوا اللَّهَ وَالرَّسُولَ وَتَخُونُوا أَمَانَاتِكُمْ وَأَنتُمْ تَعْلَمُونَ",
+      "translation": "O you who have believed, do not betray Allāh and the Messenger or betray your trusts while you know [the consequence].",
+      "audio": "audio/ayah/8_27.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "يَـٰٓأَيُّهَا",
+          "textImlaei": "يَا أَيُّهَا",
+          "transliteration": "yāayyuhā",
+          "gloss": "O you"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "who"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ءَامَنُوا۟",
+          "textImlaei": "آمَنُوا",
+          "transliteration": "āmanū",
+          "gloss": "believe"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "لَا",
+          "textImlaei": "لَا",
+          "transliteration": "lā",
+          "gloss": "(Do) not"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "تَخُونُوا۟",
+          "textImlaei": "تَخُونُوا",
+          "transliteration": "takhūnū",
+          "gloss": "betray"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "وَٱلرَّسُولَ",
+          "textImlaei": "وَالرَّسُولَ",
+          "transliteration": "wal-rasūla",
+          "gloss": "and the Messenger"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "وَتَخُونُوٓا۟",
+          "textImlaei": "وَتَخُونُوا",
+          "transliteration": "watakhūnū",
+          "gloss": "or betray"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "أَمَـٰنَـٰتِكُمْ",
+          "textImlaei": "أَمَانَاتِكُمْ",
+          "transliteration": "amānātikum",
+          "gloss": "your trusts"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "وَأَنتُمْ",
+          "textImlaei": "وَأَنتُمْ",
+          "transliteration": "wa-antum",
+          "gloss": "while you"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "تَعْلَمُونَ",
+          "textImlaei": "تَعْلَمُونَ",
+          "transliteration": "taʿlamūna",
+          "gloss": "know"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_هزأ",
+      "w_b_لقب",
+      "w_b_ظن_2",
+      "w_b_تجسس",
+      "w_b_عيب"
+    ],
+    "sentencePrompt": "Write a short sentence using هزأ.",
+    "modelSentence": "أَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنْتُمْ تَسْتَهْزِئُونَ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "أَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنْتُمْ تَسْتَهْزِئُونَ.",
+        "transliteration": "هزأ",
+        "translation": "Was it Allah, His verses, and His Messenger that you mocked?",
+        "audio": "audio/phrases/day27_p1.mp3"
+      },
+      {
+        "arabic": "وَلَا تَنَابَزُوا بِالْأَلْقَابِ.",
+        "transliteration": "لقب",
+        "translation": "Do not insult one another with nicknames.",
+        "audio": "audio/phrases/day27_p2.mp3"
+      },
+      {
+        "arabic": "اجْتَنِبُوا كَثِيرًا مِنَ الظَّنِّ.",
+        "transliteration": "ظن_سوء",
+        "translation": "Avoid much suspicion.",
+        "audio": "audio/phrases/day27_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

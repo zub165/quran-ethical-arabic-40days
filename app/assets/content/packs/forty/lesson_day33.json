@@ -1,0 +1,116 @@
+{
+  "day": 33,
+  "theme": "Compassion and generosity",
+  "title": "Do Not Oppress the Orphan",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_600_امر",
+    "w_pad_601_من",
+    "w_pad_602_الى",
+    "w_pad_603_على",
+    "w_pad_604_في",
+    "w_pad_605_عن",
+    "w_pad_606_مع",
+    "w_pad_607_هذا",
+    "w_pad_608_ذلك",
+    "w_pad_609_الذي",
+    "w_pad_610_هو",
+    "w_pad_611_هم",
+    "w_pad_612_نحن",
+    "w_pad_613_انا",
+    "w_pad_614_انت",
+    "w_pad_615_كل",
+    "w_pad_616_بعض",
+    "w_pad_617_غير",
+    "w_pad_618_مثل",
+    "w_pad_619_شيء",
+    "w_pad_620_امر",
+    "w_pad_621_من",
+    "w_pad_622_الى",
+    "w_pad_623_على",
+    "w_pad_624_في"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "93:9",
+      "surah": 93,
+      "ayah": 9,
+      "textUthmani": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+      "textImlaei": "فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ",
+      "translation": "So as for the orphan, do not oppress [him].",
+      "audio": "audio/ayah/93_9.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "فَأَمَّا",
+          "textImlaei": "فَأَمَّا",
+          "transliteration": "fa-ammā",
+          "gloss": "So as for"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلْيَتِيمَ",
+          "textImlaei": "الْيَتِيمَ",
+          "transliteration": "l-yatīma",
+          "gloss": "the orphan"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "فَلَا",
+          "textImlaei": "فَلَا",
+          "transliteration": "falā",
+          "gloss": "then (do) not"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "تَقْهَرْ",
+          "textImlaei": "تَقْهَرْ",
+          "transliteration": "taqhar",
+          "gloss": "oppress"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_600_امر",
+      "w_pad_601_من",
+      "w_pad_602_الى",
+      "w_pad_603_على",
+      "w_pad_604_في"
+    ],
+    "sentencePrompt": "Write a short sentence using امر_كل.",
+    "modelSentence": "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ.",
+        "transliteration": "امر_كل",
+        "translation": "To Him the whole matter returns.",
+        "audio": "audio/phrases/day33_p1.mp3"
+      },
+      {
+        "arabic": "مِنَ اللَّهِ.",
+        "transliteration": "من",
+        "translation": "From Allah.",
+        "audio": "audio/phrases/day33_p2.mp3"
+      },
+      {
+        "arabic": "إِلَى اللَّهِ.",
+        "transliteration": "الى",
+        "translation": "To Allah.",
+        "audio": "audio/phrases/day33_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

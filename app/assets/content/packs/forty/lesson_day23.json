@@ -1,0 +1,220 @@
+{
+  "day": 23,
+  "theme": "Family and community",
+  "title": "Care for Parents",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_نظر",
+    "w_b_ابصر",
+    "w_b_سمع_2",
+    "w_b_اطاع",
+    "w_b_عصى",
+    "w_b_معصية",
+    "w_b_طاعة",
+    "w_b_امر_2",
+    "w_b_معروف",
+    "w_b_منكر",
+    "w_b_نهى",
+    "w_b_نصح",
+    "w_b_نصيحة",
+    "w_b_تواصى",
+    "w_b_حق",
+    "w_b_عصر",
+    "w_b_خسر",
+    "w_b_خسران",
+    "w_b_ربح",
+    "w_b_فلح",
+    "w_b_فلاح",
+    "w_b_فوز",
+    "w_b_نجاة",
+    "w_b_نجا",
+    "w_b_هلك"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "31:14",
+      "surah": 31,
+      "ayah": 14,
+      "textUthmani": "وَوَصَّيْنَا ٱلْإِنسَـٰنَ بِوَٰلِدَيْهِ حَمَلَتْهُ أُمُّهُۥ وَهْنًا عَلَىٰ وَهْنٍۢ وَفِصَـٰلُهُۥ فِى عَامَيْنِ أَنِ ٱشْكُرْ لِى وَلِوَٰلِدَيْكَ إِلَىَّ ٱلْمَصِيرُ",
+      "textImlaei": "وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ حَمَلَتْهُ أُمُّهُ وَهْنًا عَلَىٰ وَهْنٍ وَفِصَالُهُ فِي عَامَيْنِ أَنِ اشْكُرْ لِي وَلِوَالِدَيْكَ إِلَيَّ الْمَصِيرُ",
+      "translation": "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination.",
+      "audio": "audio/ayah/31_14.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَوَصَّيْنَا",
+          "textImlaei": "وَوَصَّيْنَا",
+          "transliteration": "wawaṣṣaynā",
+          "gloss": "And We have enjoined"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلْإِنسَـٰنَ",
+          "textImlaei": "الْإِنسَانَ",
+          "transliteration": "l-insāna",
+          "gloss": "(upon) man"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "بِوَٰلِدَيْهِ",
+          "textImlaei": "بِوَالِدَيْهِ",
+          "transliteration": "biwālidayhi",
+          "gloss": "for his parents "
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "حَمَلَتْهُ",
+          "textImlaei": "حَمَلَتْهُ",
+          "transliteration": "ḥamalathu",
+          "gloss": "carried him"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "أُمُّهُۥ",
+          "textImlaei": "أُمُّهُ",
+          "transliteration": "ummuhu",
+          "gloss": "his mother"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "وَهْنًا",
+          "textImlaei": "وَهْنًا",
+          "transliteration": "wahnan",
+          "gloss": "(in) weakness"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "عَلَىٰ",
+          "textImlaei": "عَلَىٰ",
+          "transliteration": "ʿalā",
+          "gloss": "upon"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "وَهْنٍۢ",
+          "textImlaei": "وَهْنٍ",
+          "transliteration": "wahnin",
+          "gloss": "weakness"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "وَفِصَـٰلُهُۥ",
+          "textImlaei": "وَفِصَالُهُ",
+          "transliteration": "wafiṣāluhu",
+          "gloss": "and his weaning"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "فِى",
+          "textImlaei": "فِي",
+          "transliteration": "fī",
+          "gloss": "(is) in"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "عَامَيْنِ",
+          "textImlaei": "عَامَيْنِ",
+          "transliteration": "ʿāmayni",
+          "gloss": "two years"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "أَنِ",
+          "textImlaei": "أَنِ",
+          "transliteration": "ani",
+          "gloss": "that"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "ٱشْكُرْ",
+          "textImlaei": "اشْكُرْ",
+          "transliteration": "ush'kur",
+          "gloss": "Be grateful"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "لِى",
+          "textImlaei": "لِي",
+          "transliteration": "lī",
+          "gloss": "to Me"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "وَلِوَٰلِدَيْكَ",
+          "textImlaei": "وَلِوَالِدَيْكَ",
+          "transliteration": "waliwālidayka",
+          "gloss": "and to your parents"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "إِلَىَّ",
+          "textImlaei": "إِلَيَّ",
+          "transliteration": "ilayya",
+          "gloss": "towards Me"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "ٱلْمَصِيرُ",
+          "textImlaei": "الْمَصِيرُ",
+          "transliteration": "l-maṣīru",
+          "gloss": "(is) the destination"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_نظر",
+      "w_b_ابصر",
+      "w_b_سمع_2",
+      "w_b_اطاع",
+      "w_b_عصى"
+    ],
+    "sentencePrompt": "Write a short sentence using نظر.",
+    "modelSentence": "فَلْيَنْظُرِ الْإِنْسَانُ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "فَلْيَنْظُرِ الْإِنْسَانُ.",
+        "transliteration": "نظر",
+        "translation": "Let man look.",
+        "audio": "audio/phrases/day23_p1.mp3"
+      },
+      {
+        "arabic": "أَفَلَا تُبْصِرُونَ.",
+        "transliteration": "بصر_v",
+        "translation": "Will you not see?",
+        "audio": "audio/phrases/day23_p2.mp3"
+      },
+      {
+        "arabic": "سَمِعْنَا وَأَطَعْنَا.",
+        "transliteration": "سمع_v",
+        "translation": "We hear and we obey.",
+        "audio": "audio/phrases/day23_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

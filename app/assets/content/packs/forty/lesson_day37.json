@@ -1,0 +1,286 @@
+{
+  "day": 37,
+  "theme": "Stewardship and accountability",
+  "title": "Spend According to Means",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_700_امر",
+    "w_pad_701_من",
+    "w_pad_702_الى",
+    "w_pad_703_على",
+    "w_pad_704_في",
+    "w_pad_705_عن",
+    "w_pad_706_مع",
+    "w_pad_707_هذا",
+    "w_pad_708_ذلك",
+    "w_pad_709_الذي",
+    "w_pad_710_هو",
+    "w_pad_711_هم",
+    "w_pad_712_نحن",
+    "w_pad_713_انا",
+    "w_pad_714_انت",
+    "w_pad_715_كل",
+    "w_pad_716_بعض",
+    "w_pad_717_غير",
+    "w_pad_718_مثل",
+    "w_pad_719_شيء",
+    "w_pad_720_امر",
+    "w_pad_721_من",
+    "w_pad_722_الى",
+    "w_pad_723_على",
+    "w_pad_724_في"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "65:7",
+      "surah": 65,
+      "ayah": 7,
+      "textUthmani": "لِيُنفِقْ ذُو سَعَةٍۢ مِّن سَعَتِهِۦ ۖ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُۥ فَلْيُنفِقْ مِمَّآ ءَاتَىٰهُ ٱللَّهُ ۚ لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا مَآ ءَاتَىٰهَا ۚ سَيَجْعَلُ ٱللَّهُ بَعْدَ عُسْرٍۢ يُسْرًۭا",
+      "textImlaei": "لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِ ۖ وَمَن قُدِرَ عَلَيْهِ رِزْقُهُ فَلْيُنفِقْ مِمَّا آتَاهُ اللَّهُ ۚ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا مَا آتَاهَا ۚ سَيَجْعَلُ اللَّهُ بَعْدَ عُسْرٍ يُسْرًا",
+      "translation": "Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allāh has given him. Allāh does not charge a soul except [according to] what He has given it. Allāh will bring about, after hardship, ease [i.e., relief].",
+      "audio": "audio/ayah/65_7.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "لِيُنفِقْ",
+          "textImlaei": "لِيُنفِقْ",
+          "transliteration": "liyunfiq",
+          "gloss": "Let spend"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ذُو",
+          "textImlaei": "ذُو",
+          "transliteration": "dhū",
+          "gloss": "owner"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "سَعَةٍۢ",
+          "textImlaei": "سَعَةٍ",
+          "transliteration": "saʿatin",
+          "gloss": "(of) ample means"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "مِّن",
+          "textImlaei": "مِّن",
+          "transliteration": "min",
+          "gloss": "from"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "سَعَتِهِۦ ۖ",
+          "textImlaei": "سَعَتِهِ ۖ",
+          "transliteration": "saʿatihi",
+          "gloss": "his ample means"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "وَمَن",
+          "textImlaei": "وَمَن",
+          "transliteration": "waman",
+          "gloss": "and (he) who"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "قُدِرَ",
+          "textImlaei": "قُدِرَ",
+          "transliteration": "qudira",
+          "gloss": "is restricted"
+        },
+        {
+          "position": 8,
+          "wordId": "w_pad_703_على",
+          "textUthmani": "عَلَيْهِ",
+          "textImlaei": "عَلَيْهِ",
+          "transliteration": "ʿalayhi",
+          "gloss": "on him",
+          "root": "—",
+          "lemma": "على"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "رِزْقُهُۥ",
+          "textImlaei": "رِزْقُهُ",
+          "transliteration": "riz'quhu",
+          "gloss": "his provision"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "فَلْيُنفِقْ",
+          "textImlaei": "فَلْيُنفِقْ",
+          "transliteration": "falyunfiq",
+          "gloss": "let him spend"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "مِمَّآ",
+          "textImlaei": "مِمَّا",
+          "transliteration": "mimmā",
+          "gloss": "from what"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "ءَاتَىٰهُ",
+          "textImlaei": "آتَاهُ",
+          "transliteration": "ātāhu",
+          "gloss": "he has been given"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "ٱللَّهُ ۚ",
+          "textImlaei": "اللَّهُ ۚ",
+          "transliteration": "l-lahu",
+          "gloss": "(by) Allah"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "لَا",
+          "textImlaei": "لَا",
+          "transliteration": "lā",
+          "gloss": "Does not"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "يُكَلِّفُ",
+          "textImlaei": "يُكَلِّفُ",
+          "transliteration": "yukallifu",
+          "gloss": "burden"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "ٱللَّهُ",
+          "textImlaei": "اللَّهُ",
+          "transliteration": "l-lahu",
+          "gloss": "Allah"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "نَفْسًا",
+          "textImlaei": "نَفْسًا",
+          "transliteration": "nafsan",
+          "gloss": "any soul"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "إِلَّا",
+          "textImlaei": "إِلَّا",
+          "transliteration": "illā",
+          "gloss": "except"
+        },
+        {
+          "position": 19,
+          "wordId": null,
+          "textUthmani": "مَآ",
+          "textImlaei": "مَا",
+          "transliteration": "mā",
+          "gloss": "(with) what"
+        },
+        {
+          "position": 20,
+          "wordId": null,
+          "textUthmani": "ءَاتَىٰهَا ۚ",
+          "textImlaei": "آتَاهَا ۚ",
+          "transliteration": "ātāhā",
+          "gloss": "He has given it"
+        },
+        {
+          "position": 21,
+          "wordId": null,
+          "textUthmani": "سَيَجْعَلُ",
+          "textImlaei": "سَيَجْعَلُ",
+          "transliteration": "sayajʿalu",
+          "gloss": "Will bring about"
+        },
+        {
+          "position": 22,
+          "wordId": null,
+          "textUthmani": "ٱللَّهُ",
+          "textImlaei": "اللَّهُ",
+          "transliteration": "l-lahu",
+          "gloss": "Allah"
+        },
+        {
+          "position": 23,
+          "wordId": null,
+          "textUthmani": "بَعْدَ",
+          "textImlaei": "بَعْدَ",
+          "transliteration": "baʿda",
+          "gloss": "after"
+        },
+        {
+          "position": 24,
+          "wordId": null,
+          "textUthmani": "عُسْرٍۢ",
+          "textImlaei": "عُسْرٍ",
+          "transliteration": "ʿus'rin",
+          "gloss": "hardship"
+        },
+        {
+          "position": 25,
+          "wordId": null,
+          "textUthmani": "يُسْرًۭا",
+          "textImlaei": "يُسْرًا",
+          "transliteration": "yus'ran",
+          "gloss": "ease"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_700_امر",
+      "w_pad_701_من",
+      "w_pad_702_الى",
+      "w_pad_703_على",
+      "w_pad_704_في"
+    ],
+    "sentencePrompt": "Write a short sentence using امر_كل.",
+    "modelSentence": "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ.",
+        "transliteration": "امر_كل",
+        "translation": "To Him the whole matter returns.",
+        "audio": "audio/phrases/day37_p1.mp3"
+      },
+      {
+        "arabic": "مِنَ اللَّهِ.",
+        "transliteration": "من",
+        "translation": "From Allah.",
+        "audio": "audio/phrases/day37_p2.mp3"
+      },
+      {
+        "arabic": "إِلَى اللَّهِ.",
+        "transliteration": "الى",
+        "translation": "To Allah.",
+        "audio": "audio/phrases/day37_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../shared/providers.dart';
+import '../../shared/services/progress_service.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
@@ -10,9 +11,12 @@ class HomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final manifestAsync = ref.watch(manifestProvider);
+    final progress = ref.watch(progressProvider);
+    final progressLoaded = ref.watch(progressServiceProvider).loaded;
+
     return Scaffold(
       body: manifestAsync.when(
-        loading: () => const Center(child: CircularProgressIndicator()),
+        loading: () => const _HomeSkeleton(),
         error: (e, _) => Center(
           child: Padding(
             padding: const EdgeInsets.all(24),
@@ -21,12 +25,24 @@ class HomeScreen extends ConsumerWidget {
         ),
         data: (manifest) {
           final plans = manifest.dailyPlans;
+          final today = progress.currentDay;
+          final todayPlan = plans.firstWhere(
+            (p) => p.day == today,
+            orElse: () => plans.first,
+          );
           return CustomScrollView(
             slivers: [
               SliverAppBar(
-                expandedHeight: 260,
+                expandedHeight: 280,
                 pinned: true,
                 backgroundColor: Theme.of(context).colorScheme.surface,
+                actions: [
+                  IconButton(
+                    tooltip: 'Settings',
+                    onPressed: () => context.go('/settings'),
+                    icon: const Icon(Icons.settings_outlined),
+                  ),
+                ],
                 flexibleSpace: FlexibleSpaceBar(
                   background: Container(
                     decoration: const BoxDecoration(
@@ -70,7 +86,7 @@ class HomeScreen extends ConsumerWidget {
                             ),
                             const SizedBox(height: 10),
                             const Text(
-                              'Learn Quranic Arabic\nthrough ethics.',
+                              'Learn Quranic Arabic\nin 40 days.',
                               style: TextStyle(
                                 color: Colors.white,
                                 fontSize: 28,
@@ -87,7 +103,10 @@ class HomeScreen extends ConsumerWidget {
                               ),
                             ),
                             const SizedBox(height: 10),
-                            _ProgressPill(loaded: plans.length, total: 40),
+                            _ProgressPill(
+                              loaded: progress.completedDays,
+                              total: 40,
+                            ),
                           ],
                         ),
                       ),
@@ -96,13 +115,26 @@ class HomeScreen extends ConsumerWidget {
                 ),
                 title: const Text('Quranic Arabic'),
               ),
+              if (!progressLoaded)
+                const SliverToBoxAdapter(
+                  child: LinearProgressIndicator(minHeight: 3),
+                ),
               SliverToBoxAdapter(
                 child: Padding(
                   padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      _InfoBanner(),
+                      const _InfoBanner(),
+                      const SizedBox(height: 14),
+                      _TodayCard(
+                        day: today,
+                        theme: todayPlan.theme,
+                        progress: progress.forDay(today),
+                        onStart: () => context.go('/lesson/$today'),
+                      ),
+                      const SizedBox(height: 14),
+                      const _HowToLearn(),
                       const SizedBox(height: 18),
                       Row(
                         children: [
@@ -113,13 +145,18 @@ class HomeScreen extends ConsumerWidget {
                           ),
                           const Spacer(),
                           Text(
-                            '${plans.length}/40 ready',
+                            '${progress.completedDays}/40 done',
                             style: Theme.of(context).textTheme.labelLarge
                                 ?.copyWith(
                                   color: Theme.of(context).colorScheme.primary,
                                 ),
                           ),
                         ],
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        'Streak ${progress.streak} day${progress.streak == 1 ? '' : 's'} • ${progress.wordsStrong} words remembered well',
+                        style: TextStyle(color: Colors.grey.shade700),
                       ),
                       const SizedBox(height: 8),
                     ],
@@ -130,24 +167,22 @@ class HomeScreen extends ConsumerWidget {
                 padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
                 sliver: SliverList.list(
                   children: [
-                    ...plans.map(
-                      (plan) => _DayCard(
+                    ...plans.map((plan) {
+                      final unlocked = progress.isUnlocked(plan.day);
+                      final dayProgress = progress.forDay(plan.day);
+                      return _DayCard(
                         day: plan.day,
                         theme: plan.theme,
-                        subtitle:
-                            '${plan.newWordCount} new words • ${plan.output}',
-                        unlocked: true,
-                        onTap: () => context.go('/lesson/${plan.day}'),
-                      ),
-                    ),
-                    for (int d = plans.length + 1; d <= 40; d++)
-                      _DayCard(
-                        day: d,
-                        theme: _themeForDay(d),
-                        subtitle: 'Unlocks in sequence',
-                        unlocked: false,
-                        onTap: null,
-                      ),
+                        subtitle: dayProgress.complete
+                            ? 'Complete • ${plan.newWordCount} words'
+                            : '${plan.newWordCount} new words • ${dayProgress.stepsDone}/4 steps',
+                        unlocked: unlocked,
+                        complete: dayProgress.complete,
+                        onTap: unlocked
+                            ? () => context.go('/lesson/${plan.day}')
+                            : null,
+                      );
+                    }),
                   ],
                 ),
               ),
@@ -157,20 +192,26 @@ class HomeScreen extends ConsumerWidget {
       ),
     );
   }
+}
 
-  static String _themeForDay(int day) {
-    const themes = [
-      'Speech ethics & truth',
-      'Mercy & justice',
-      'Patience & gratitude',
-      'Humility & forgiveness',
-      'Family & community',
-      'Trust & responsibility',
-      'Compassion & generosity',
-      'Stewardship & accountability',
-    ];
-    final idx = ((day - 1) ~/ 5).clamp(0, themes.length - 1);
-    return themes[idx];
+class _HomeSkeleton extends StatelessWidget {
+  const _HomeSkeleton();
+
+  @override
+  Widget build(BuildContext context) {
+    return const Column(
+      children: [
+        LinearProgressIndicator(minHeight: 3),
+        Expanded(
+          child: Center(
+            child: Padding(
+              padding: EdgeInsets.all(24),
+              child: Text('Loading your 40-day path…'),
+            ),
+          ),
+        ),
+      ],
+    );
   }
 }
 
@@ -193,7 +234,7 @@ class _ProgressPill extends StatelessWidget {
             child: ClipRRect(
               borderRadius: BorderRadius.circular(999),
               child: LinearProgressIndicator(
-                value: loaded / total,
+                value: total == 0 ? 0 : loaded / total,
                 minHeight: 8,
                 backgroundColor: Colors.white24,
                 valueColor: const AlwaysStoppedAnimation<Color>(
@@ -217,6 +258,7 @@ class _ProgressPill extends StatelessWidget {
 }
 
 class _InfoBanner extends StatelessWidget {
+  const _InfoBanner();
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -233,11 +275,136 @@ class _InfoBanner extends StatelessWidget {
           const SizedBox(width: 10),
           Expanded(
             child: Text(
-              'Foundations, not fluency: recognize 1,000 Quranic lemmas, read with harakat, write core words, and speak guided ethical phrases.',
+              'Foundations, not fluency: recognize 1,000 Quranic lemmas, read with harakat, write core words, and speak guided ethical phrases. All 40 days are open. Complete lesson, review, writing, and speaking to mark a day done.',
               style: TextStyle(color: Colors.teal.shade900, height: 1.35),
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+class _TodayCard extends StatelessWidget {
+  final int day;
+  final String theme;
+  final DayProgress progress;
+  final VoidCallback onStart;
+  const _TodayCard({
+    required this.day,
+    required this.theme,
+    required this.progress,
+    required this.onStart,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      color: const Color(0xFF0F766E),
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              progress.complete ? 'Track complete' : 'Today • Day $day',
+              style: const TextStyle(
+                color: Colors.white70,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              theme,
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 20,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
+            const SizedBox(height: 10),
+            LinearProgressIndicator(
+              value: progress.stepsDone / 4,
+              minHeight: 8,
+              backgroundColor: Colors.white24,
+              valueColor: const AlwaysStoppedAnimation(Color(0xFFA7F3D0)),
+            ),
+            const SizedBox(height: 12),
+            FilledButton(
+              style: FilledButton.styleFrom(
+                backgroundColor: Colors.white,
+                foregroundColor: const Color(0xFF0F766E),
+              ),
+              onPressed: onStart,
+              child: Text(progress.complete ? 'Review Day $day' : 'Start Day $day'),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _HowToLearn extends StatelessWidget {
+  const _HowToLearn();
+
+  @override
+  Widget build(BuildContext context) {
+    const steps = [
+      ('1', 'Listen', 'Play the ayah with a Qari, then read it word by word.'),
+      ('2', 'Review', 'Flip 25 cards. Rate Again / Hard / Good / Easy.'),
+      ('3', 'Write', 'Copy 5 core words and write one short sentence.'),
+      ('4', 'Speak', 'Hear 3 phrases, repeat aloud, then mark the day complete.'),
+    ];
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text(
+              'How to learn each day',
+              style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
+            ),
+            const SizedBox(height: 10),
+            ...steps.map(
+              (s) => Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    CircleAvatar(
+                      radius: 12,
+                      backgroundColor: const Color(0xFFCCFBF1),
+                      child: Text(
+                        s.$1,
+                        style: const TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w800,
+                          color: Color(0xFF0F766E),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Text.rich(
+                        TextSpan(
+                          children: [
+                            TextSpan(
+                              text: '${s.$2}: ',
+                              style: const TextStyle(fontWeight: FontWeight.w700),
+                            ),
+                            TextSpan(text: s.$3),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -248,12 +415,14 @@ class _DayCard extends StatelessWidget {
   final String theme;
   final String subtitle;
   final bool unlocked;
+  final bool complete;
   final VoidCallback? onTap;
   const _DayCard({
     required this.day,
     required this.theme,
     required this.subtitle,
     required this.unlocked,
+    required this.complete,
     required this.onTap,
   });
 
@@ -280,7 +449,9 @@ class _DayCard extends StatelessWidget {
                     borderRadius: BorderRadius.circular(14),
                   ),
                   child: Center(
-                    child: unlocked
+                    child: complete
+                        ? Icon(Icons.check_rounded, color: color)
+                        : unlocked
                         ? Text(
                             '$day',
                             style: TextStyle(

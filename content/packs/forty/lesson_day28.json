@@ -1,0 +1,124 @@
+{
+  "day": 28,
+  "theme": "Trust and responsibility",
+  "title": "Keep Trusts and Promises",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_قهر",
+    "w_b_نهر_2",
+    "w_b_حدث",
+    "w_b_دع",
+    "w_b_حض",
+    "w_b_ساهون",
+    "w_b_راءون",
+    "w_b_كسب_3",
+    "w_b_طيبات",
+    "w_b_اخرج",
+    "w_b_تيمم_2",
+    "w_b_اغمض",
+    "w_b_غني_2",
+    "w_b_وسع",
+    "w_b_واسع",
+    "w_b_سعة",
+    "w_b_قدر",
+    "w_b_قدر_2",
+    "w_b_قدير",
+    "w_b_قدرة",
+    "w_b_استطاعة",
+    "w_b_كلف",
+    "w_b_وسع_2",
+    "w_b_نسي",
+    "w_b_اخطأ"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "23:8",
+      "surah": 23,
+      "ayah": 8,
+      "textUthmani": "وَٱلَّذِينَ هُمْ لِأَمَـٰنَـٰتِهِمْ وَعَهْدِهِمْ رَٰعُونَ",
+      "textImlaei": "وَالَّذِينَ هُمْ لِأَمَانَاتِهِمْ وَعَهْدِهِمْ رَاعُونَ",
+      "translation": "And they who are to their trusts and their promises attentive",
+      "audio": "audio/ayah/23_8.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَٱلَّذِينَ",
+          "textImlaei": "وَالَّذِينَ",
+          "transliteration": "wa-alladhīna",
+          "gloss": "And those who"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "هُمْ",
+          "textImlaei": "هُمْ",
+          "transliteration": "hum",
+          "gloss": "[they]"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "لِأَمَـٰنَـٰتِهِمْ",
+          "textImlaei": "لِأَمَانَاتِهِمْ",
+          "transliteration": "li-amānātihim",
+          "gloss": "of their trusts"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "وَعَهْدِهِمْ",
+          "textImlaei": "وَعَهْدِهِمْ",
+          "transliteration": "waʿahdihim",
+          "gloss": "and their promise(s)"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "رَٰعُونَ",
+          "textImlaei": "رَاعُونَ",
+          "transliteration": "rāʿūna",
+          "gloss": "(are) observers"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_قهر",
+      "w_b_نهر_2",
+      "w_b_حدث",
+      "w_b_دع",
+      "w_b_حض"
+    ],
+    "sentencePrompt": "Write a short sentence using قهر.",
+    "modelSentence": "فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ.",
+        "transliteration": "قهر",
+        "translation": "As for the orphan, do not oppress him.",
+        "audio": "audio/phrases/day28_p1.mp3"
+      },
+      {
+        "arabic": "وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ.",
+        "transliteration": "نهر",
+        "translation": "As for the petitioner, do not repel him.",
+        "audio": "audio/phrases/day28_p2.mp3"
+      },
+      {
+        "arabic": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ.",
+        "transliteration": "حدث",
+        "translation": "As for the favor of your Lord, proclaim it.",
+        "audio": "audio/phrases/day28_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

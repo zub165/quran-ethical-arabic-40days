@@ -1,0 +1,228 @@
+{
+  "day": 15,
+  "theme": "Patience and gratitude",
+  "title": "Gratitude Returns to You",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_b_ظلم_2",
+    "w_b_ظالم",
+    "w_b_عدل",
+    "w_b_اقسط",
+    "w_b_شهد",
+    "w_b_شهيد",
+    "w_b_قاضي",
+    "w_b_قضى",
+    "w_b_امر",
+    "w_b_نهي",
+    "w_b_حلال",
+    "w_b_حرام",
+    "w_b_طيب",
+    "w_b_خبيث",
+    "w_b_طهر",
+    "w_b_طهور",
+    "w_b_نجس",
+    "w_b_وضوء",
+    "w_b_غسل",
+    "w_b_مسح",
+    "w_b_تيمم",
+    "w_b_سجد",
+    "w_b_ركع",
+    "w_b_قام_2",
+    "w_b_صام"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "31:12",
+      "surah": 31,
+      "ayah": 12,
+      "textUthmani": "وَلَقَدْ ءَاتَيْنَا لُقْمَـٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ ۚ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌۭ",
+      "textImlaei": "وَلَقَدْ آتَيْنَا لُقْمَانَ الْحِكْمَةَ أَنِ اشْكُرْ لِلَّهِ ۚ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِ ۖ وَمَن كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ حَمِيدٌ",
+      "translation": "And We had certainly given Luqmān wisdom [and said], \"Be grateful to Allāh.\" And whoever is grateful is grateful for [the benefit of] himself. And whoever denies [His favor] - then indeed, Allāh is Free of need and Praiseworthy.",
+      "audio": "audio/ayah/31_12.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "وَلَقَدْ",
+          "textImlaei": "وَلَقَدْ",
+          "transliteration": "walaqad",
+          "gloss": "And verily"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ءَاتَيْنَا",
+          "textImlaei": "آتَيْنَا",
+          "transliteration": "ātaynā",
+          "gloss": "We gave"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "لُقْمَـٰنَ",
+          "textImlaei": "لُقْمَانَ",
+          "transliteration": "luq'māna",
+          "gloss": "Luqman"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "ٱلْحِكْمَةَ",
+          "textImlaei": "الْحِكْمَةَ",
+          "transliteration": "l-ḥik'mata",
+          "gloss": "the wisdom"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "أَنِ",
+          "textImlaei": "أَنِ",
+          "transliteration": "ani",
+          "gloss": "that"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "ٱشْكُرْ",
+          "textImlaei": "اشْكُرْ",
+          "transliteration": "ush'kur",
+          "gloss": "Be grateful"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "لِلَّهِ ۚ",
+          "textImlaei": "لِلَّهِ ۚ",
+          "transliteration": "lillahi",
+          "gloss": "to Allah"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "وَمَن",
+          "textImlaei": "وَمَن",
+          "transliteration": "waman",
+          "gloss": "And whoever"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "يَشْكُرْ",
+          "textImlaei": "يَشْكُرْ",
+          "transliteration": "yashkur",
+          "gloss": "(is) grateful"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "فَإِنَّمَا",
+          "textImlaei": "فَإِنَّمَا",
+          "transliteration": "fa-innamā",
+          "gloss": "then only"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "يَشْكُرُ",
+          "textImlaei": "يَشْكُرُ",
+          "transliteration": "yashkuru",
+          "gloss": "he is grateful"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "لِنَفْسِهِۦ ۖ",
+          "textImlaei": "لِنَفْسِهِ ۖ",
+          "transliteration": "linafsihi",
+          "gloss": "for himself"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "وَمَن",
+          "textImlaei": "وَمَن",
+          "transliteration": "waman",
+          "gloss": "And whoever"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "كَفَرَ",
+          "textImlaei": "كَفَرَ",
+          "transliteration": "kafara",
+          "gloss": "(is) ungrateful"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "فَإِنَّ",
+          "textImlaei": "فَإِنَّ",
+          "transliteration": "fa-inna",
+          "gloss": "then indeed"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "غَنِىٌّ",
+          "textImlaei": "غَنِيٌّ",
+          "transliteration": "ghaniyyun",
+          "gloss": "(is) Free of need"
+        },
+        {
+          "position": 18,
+          "wordId": null,
+          "textUthmani": "حَمِيدٌۭ",
+          "textImlaei": "حَمِيدٌ",
+          "transliteration": "ḥamīdun",
+          "gloss": "Praiseworthy"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_b_ظلم_2",
+      "w_b_ظالم",
+      "w_b_عدل",
+      "w_b_اقسط",
+      "w_b_شهد"
+    ],
+    "sentencePrompt": "Write a short sentence using ظلم_n.",
+    "modelSentence": "إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ.",
+        "transliteration": "ظلم_n",
+        "translation": "Indeed shirk is a great wrong.",
+        "audio": "audio/phrases/day15_p1.mp3"
+      },
+      {
+        "arabic": "وَاللَّهُ لَا يَهْدِي الْقَوْمَ الظَّالِمِينَ.",
+        "transliteration": "ظالم",
+        "translation": "Allah does not guide the wrongdoing people.",
+        "audio": "audio/phrases/day15_p2.mp3"
+      },
+      {
+        "arabic": "اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ.",
+        "transliteration": "عدل_v",
+        "translation": "Be just: it is nearer to taqwa.",
+        "audio": "audio/phrases/day15_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

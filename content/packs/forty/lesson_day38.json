@@ -1,0 +1,220 @@
+{
+  "day": 38,
+  "theme": "Stewardship and accountability",
+  "title": "Look to What You Send Ahead",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_725_عن",
+    "w_pad_726_مع",
+    "w_pad_727_هذا",
+    "w_pad_728_ذلك",
+    "w_pad_729_الذي",
+    "w_pad_730_هو",
+    "w_pad_731_هم",
+    "w_pad_732_نحن",
+    "w_pad_733_انا",
+    "w_pad_734_انت",
+    "w_pad_735_كل",
+    "w_pad_736_بعض",
+    "w_pad_737_غير",
+    "w_pad_738_مثل",
+    "w_pad_739_شيء",
+    "w_pad_740_امر",
+    "w_pad_741_من",
+    "w_pad_742_الى",
+    "w_pad_743_على",
+    "w_pad_744_في",
+    "w_pad_745_عن",
+    "w_pad_746_مع",
+    "w_pad_747_هذا",
+    "w_pad_748_ذلك",
+    "w_pad_749_الذي"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "59:18",
+      "surah": 59,
+      "ayah": 18,
+      "textUthmani": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَلْتَنظُرْ نَفْسٌۭ مَّا قَدَّمَتْ لِغَدٍۢ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+      "textImlaei": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ ۖ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+      "translation": "O you who have believed, fear Allāh. And let every soul look to what it has put forth for tomorrow - and fear Allāh. Indeed, Allāh is Aware of what you do.",
+      "audio": "audio/ayah/59_18.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "يَـٰٓأَيُّهَا",
+          "textImlaei": "يَا أَيُّهَا",
+          "transliteration": "yāayyuhā",
+          "gloss": "O"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "ٱلَّذِينَ",
+          "textImlaei": "الَّذِينَ",
+          "transliteration": "alladhīna",
+          "gloss": "you (who)"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "ءَامَنُوا۟",
+          "textImlaei": "آمَنُوا",
+          "transliteration": "āmanū",
+          "gloss": "believe"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "ٱتَّقُوا۟",
+          "textImlaei": "اتَّقُوا",
+          "transliteration": "ittaqū",
+          "gloss": "Fear"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "وَلْتَنظُرْ",
+          "textImlaei": "وَلْتَنظُرْ",
+          "transliteration": "waltanẓur",
+          "gloss": "and let look"
+        },
+        {
+          "position": 7,
+          "wordId": null,
+          "textUthmani": "نَفْسٌۭ",
+          "textImlaei": "نَفْسٌ",
+          "transliteration": "nafsun",
+          "gloss": "every soul"
+        },
+        {
+          "position": 8,
+          "wordId": null,
+          "textUthmani": "مَّا",
+          "textImlaei": "مَّا",
+          "transliteration": "mā",
+          "gloss": "what"
+        },
+        {
+          "position": 9,
+          "wordId": null,
+          "textUthmani": "قَدَّمَتْ",
+          "textImlaei": "قَدَّمَتْ",
+          "transliteration": "qaddamat",
+          "gloss": "it has sent forth"
+        },
+        {
+          "position": 10,
+          "wordId": null,
+          "textUthmani": "لِغَدٍۢ ۖ",
+          "textImlaei": "لِغَدٍ ۖ",
+          "transliteration": "lighadin",
+          "gloss": "for tomorrow"
+        },
+        {
+          "position": 11,
+          "wordId": null,
+          "textUthmani": "وَٱتَّقُوا۟",
+          "textImlaei": "وَاتَّقُوا",
+          "transliteration": "wa-ittaqū",
+          "gloss": "and fear"
+        },
+        {
+          "position": 12,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ ۚ",
+          "textImlaei": "اللَّهَ ۚ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 13,
+          "wordId": null,
+          "textUthmani": "إِنَّ",
+          "textImlaei": "إِنَّ",
+          "transliteration": "inna",
+          "gloss": "Indeed"
+        },
+        {
+          "position": 14,
+          "wordId": null,
+          "textUthmani": "ٱللَّهَ",
+          "textImlaei": "اللَّهَ",
+          "transliteration": "l-laha",
+          "gloss": "Allah"
+        },
+        {
+          "position": 15,
+          "wordId": null,
+          "textUthmani": "خَبِيرٌۢ",
+          "textImlaei": "خَبِيرٌ",
+          "transliteration": "khabīrun",
+          "gloss": "(is) All-Aware"
+        },
+        {
+          "position": 16,
+          "wordId": null,
+          "textUthmani": "بِمَا",
+          "textImlaei": "بِمَا",
+          "transliteration": "bimā",
+          "gloss": "of what"
+        },
+        {
+          "position": 17,
+          "wordId": null,
+          "textUthmani": "تَعْمَلُونَ",
+          "textImlaei": "تَعْمَلُونَ",
+          "transliteration": "taʿmalūna",
+          "gloss": "you do"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_725_عن",
+      "w_pad_726_مع",
+      "w_pad_727_هذا",
+      "w_pad_728_ذلك",
+      "w_pad_729_الذي"
+    ],
+    "sentencePrompt": "Write a short sentence using عن.",
+    "modelSentence": "عَنِ الْمُنْكَرِ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "عَنِ الْمُنْكَرِ.",
+        "transliteration": "عن",
+        "translation": "From wrong.",
+        "audio": "audio/phrases/day38_p1.mp3"
+      },
+      {
+        "arabic": "مَعَ الصَّابِرِينَ.",
+        "transliteration": "مع_r",
+        "translation": "With the patient.",
+        "audio": "audio/phrases/day38_p2.mp3"
+      },
+      {
+        "arabic": "هٰذَا الْكِتَابُ.",
+        "transliteration": "هذا",
+        "translation": "This Book.",
+        "audio": "audio/phrases/day38_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}

@@ -1,0 +1,132 @@
+{
+  "day": 36,
+  "theme": "Stewardship and accountability",
+  "title": "An Atom's Weight of Good",
+  "skillIds": [
+    "vocab.recognition",
+    "writing.core",
+    "speaking.guided"
+  ],
+  "wordIds": [
+    "w_pad_675_كل",
+    "w_pad_676_بعض",
+    "w_pad_677_غير",
+    "w_pad_678_مثل",
+    "w_pad_679_شيء",
+    "w_pad_680_امر",
+    "w_pad_681_من",
+    "w_pad_682_الى",
+    "w_pad_683_على",
+    "w_pad_684_في",
+    "w_pad_685_عن",
+    "w_pad_686_مع",
+    "w_pad_687_هذا",
+    "w_pad_688_ذلك",
+    "w_pad_689_الذي",
+    "w_pad_690_هو",
+    "w_pad_691_هم",
+    "w_pad_692_نحن",
+    "w_pad_693_انا",
+    "w_pad_694_انت",
+    "w_pad_695_كل",
+    "w_pad_696_بعض",
+    "w_pad_697_غير",
+    "w_pad_698_مثل",
+    "w_pad_699_شيء"
+  ],
+  "ayahs": [
+    {
+      "verseKey": "99:7",
+      "surah": 99,
+      "ayah": 7,
+      "textUthmani": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+      "textImlaei": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+      "translation": "So whoever does an atom's weight1 of good will see it,",
+      "audio": "audio/ayah/99_7.mp3",
+      "words": [
+        {
+          "position": 1,
+          "wordId": null,
+          "textUthmani": "فَمَن",
+          "textImlaei": "فَمَن",
+          "transliteration": "faman",
+          "gloss": "So whoever"
+        },
+        {
+          "position": 2,
+          "wordId": null,
+          "textUthmani": "يَعْمَلْ",
+          "textImlaei": "يَعْمَلْ",
+          "transliteration": "yaʿmal",
+          "gloss": "does"
+        },
+        {
+          "position": 3,
+          "wordId": null,
+          "textUthmani": "مِثْقَالَ",
+          "textImlaei": "مِثْقَالَ",
+          "transliteration": "mith'qāla",
+          "gloss": "(equal to the) weight"
+        },
+        {
+          "position": 4,
+          "wordId": null,
+          "textUthmani": "ذَرَّةٍ",
+          "textImlaei": "ذَرَّةٍ",
+          "transliteration": "dharratin",
+          "gloss": "(of) an atom"
+        },
+        {
+          "position": 5,
+          "wordId": null,
+          "textUthmani": "خَيْرًۭا",
+          "textImlaei": "خَيْرًا",
+          "transliteration": "khayran",
+          "gloss": "good"
+        },
+        {
+          "position": 6,
+          "wordId": null,
+          "textUthmani": "يَرَهُۥ",
+          "textImlaei": "يَرَهُ",
+          "transliteration": "yarahu",
+          "gloss": "will see it"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "traceWordIds": [
+      "w_pad_675_كل",
+      "w_pad_676_بعض",
+      "w_pad_677_غير",
+      "w_pad_678_مثل",
+      "w_pad_679_شيء"
+    ],
+    "sentencePrompt": "Write a short sentence using كل.",
+    "modelSentence": "كُلُّ نَفْسٍ."
+  },
+  "speaking": {
+    "phrases": [
+      {
+        "arabic": "كُلُّ نَفْسٍ.",
+        "transliteration": "كل",
+        "translation": "Every soul.",
+        "audio": "audio/phrases/day36_p1.mp3"
+      },
+      {
+        "arabic": "بَعْضُكُمْ لِبَعْضٍ.",
+        "transliteration": "بعض",
+        "translation": "Some of you to others.",
+        "audio": "audio/phrases/day36_p2.mp3"
+      },
+      {
+        "arabic": "غَيْرِ الْمَغْضُوبِ.",
+        "transliteration": "غير",
+        "translation": "Other than those who earned anger.",
+        "audio": "audio/phrases/day36_p3.mp3"
+      }
+    ]
+  },
+  "reviewed": false
+}
