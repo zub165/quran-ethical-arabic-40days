@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_550_هو",
-    "w_pad_551_هم",
-    "w_pad_552_نحن",
-    "w_pad_553_انا",
-    "w_pad_554_انت",
-    "w_pad_555_كل",
-    "w_pad_556_بعض",
-    "w_pad_557_غير",
-    "w_pad_558_مثل",
-    "w_pad_559_شيء",
-    "w_pad_560_امر",
-    "w_pad_561_من",
-    "w_pad_562_الى",
-    "w_pad_563_على",
-    "w_pad_564_في",
-    "w_pad_565_عن",
-    "w_pad_566_مع",
-    "w_pad_567_هذا",
-    "w_pad_568_ذلك",
-    "w_pad_569_الذي",
-    "w_pad_570_هو",
-    "w_pad_571_هم",
-    "w_pad_572_نحن",
-    "w_pad_573_انا",
-    "w_pad_574_انت"
+    "w_u_انا",
+    "w_u_معكم",
+    "w_u_مستهزيون",
+    "w_u_يستهزي",
+    "w_u_بهم",
+    "w_u_ويمدهم",
+    "w_u_طغيانهم",
+    "w_u_يعمهون",
+    "w_u_اشتروا",
+    "w_u_ضلاله",
+    "w_u_بالهدي",
+    "w_u_فما",
+    "w_u_ربحت",
+    "w_u_تجارتهم",
+    "w_u_مهتدين",
+    "w_u_مثلهم",
+    "w_u_كمثل",
+    "w_u_ذي",
+    "w_u_استوقد",
+    "w_u_نارا",
+    "w_u_فلما",
+    "w_u_اضاءت",
+    "w_u_ما",
+    "w_u_حوله",
+    "w_u_بنورهم"
   ],
   "ayahs": [
     {
@@ -126,11 +126,13 @@
         },
         {
           "position": 11,
-          "wordId": null,
+          "wordId": "w_u_بهم",
           "textUthmani": "رَبِّهِمْ",
           "textImlaei": "رَبِّهِمْ",
           "transliteration": "rabbihim",
-          "gloss": "their Lord"
+          "gloss": "their Lord",
+          "root": "—",
+          "lemma": "بِهِمْ"
         },
         {
           "position": 12,
@@ -150,13 +152,11 @@
         },
         {
           "position": 14,
-          "wordId": "w_pad_563_على",
+          "wordId": null,
           "textUthmani": "عَلَيْهِمْ",
           "textImlaei": "عَلَيْهِمْ",
           "transliteration": "ʿalayhim",
-          "gloss": "on them",
-          "root": "—",
-          "lemma": "على"
+          "gloss": "on them"
         },
         {
           "position": 15,
@@ -187,33 +187,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_550_هو",
-      "w_pad_551_هم",
-      "w_pad_552_نحن",
-      "w_pad_553_انا",
-      "w_pad_554_انت"
+      "w_u_انا",
+      "w_u_معكم",
+      "w_u_مستهزيون",
+      "w_u_يستهزي",
+      "w_u_بهم"
     ],
-    "sentencePrompt": "Write a short sentence using هو.",
-    "modelSentence": "هُوَ اللَّهُ."
+    "sentencePrompt": "Write a short sentence using إِنَّا.",
+    "modelSentence": "إِنَّا"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "هُوَ اللَّهُ.",
-        "transliteration": "هو",
-        "translation": "He is Allah.",
+        "arabic": "إِنَّا",
+        "transliteration": "إِنَّا",
+        "translation": "Indeed, we",
         "audio": "audio/phrases/day31_p1.mp3"
       },
       {
-        "arabic": "هُمْ يُوقِنُونَ.",
-        "transliteration": "هم",
-        "translation": "They are certain.",
+        "arabic": "مَعَكُمْ",
+        "transliteration": "مَعَكُمْ",
+        "translation": "(are) with you",
         "audio": "audio/phrases/day31_p2.mp3"
       },
       {
-        "arabic": "نَحْنُ نَقُصُّ.",
-        "transliteration": "نحن",
-        "translation": "We relate.",
+        "arabic": "مُسْتَهْزِءُونَ",
+        "transliteration": "مُسْتَهْزِءُونَ",
+        "translation": "(are) mockers",
         "audio": "audio/phrases/day31_p3.mp3"
       }
     ]

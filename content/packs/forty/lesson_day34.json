@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_625_عن",
-    "w_pad_626_مع",
-    "w_pad_627_هذا",
-    "w_pad_628_ذلك",
-    "w_pad_629_الذي",
-    "w_pad_630_هو",
-    "w_pad_631_هم",
-    "w_pad_632_نحن",
-    "w_pad_633_انا",
-    "w_pad_634_انت",
-    "w_pad_635_كل",
-    "w_pad_636_بعض",
-    "w_pad_637_غير",
-    "w_pad_638_مثل",
-    "w_pad_639_شيء",
-    "w_pad_640_امر",
-    "w_pad_641_من",
-    "w_pad_642_الى",
-    "w_pad_643_على",
-    "w_pad_644_في",
-    "w_pad_645_عن",
-    "w_pad_646_مع",
-    "w_pad_647_هذا",
-    "w_pad_648_ذلك",
-    "w_pad_649_الذي"
+    "w_u_ثمرات",
+    "w_u_رزقا",
+    "w_u_فلا",
+    "w_u_تجعلوا",
+    "w_u_اندادا",
+    "w_u_وانتم",
+    "w_u_تعلمون",
+    "w_u_وان",
+    "w_u_كنتم",
+    "w_u_مما",
+    "w_u_نزلنا",
+    "w_u_عبدنا",
+    "w_u_فاتوا",
+    "w_u_بسوره",
+    "w_u_مثله",
+    "w_u_وادعوا",
+    "w_u_شهداءكم",
+    "w_u_دون",
+    "w_u_صادقين",
+    "w_u_فان",
+    "w_u_تفعلوا",
+    "w_u_ولن",
+    "w_u_فاتقوا",
+    "w_u_تي",
+    "w_u_وقودها"
   ],
   "ayahs": [
     {
@@ -46,13 +46,11 @@
       "words": [
         {
           "position": 1,
-          "wordId": "w_pad_628_ذلك",
+          "wordId": null,
           "textUthmani": "فَذَٰلِكَ",
           "textImlaei": "فَذَٰلِكَ",
           "transliteration": "fadhālika",
-          "gloss": "Then that",
-          "root": "—",
-          "lemma": "ذلك"
+          "gloss": "Then that"
         },
         {
           "position": 2,
@@ -83,33 +81,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_625_عن",
-      "w_pad_626_مع",
-      "w_pad_627_هذا",
-      "w_pad_628_ذلك",
-      "w_pad_629_الذي"
+      "w_u_ثمرات",
+      "w_u_رزقا",
+      "w_u_فلا",
+      "w_u_تجعلوا",
+      "w_u_اندادا"
     ],
-    "sentencePrompt": "Write a short sentence using عن.",
-    "modelSentence": "عَنِ الْمُنْكَرِ."
+    "sentencePrompt": "Write a short sentence using ٱلثَّمَرَٰتِ.",
+    "modelSentence": "ٱلثَّمَرَٰتِ"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "عَنِ الْمُنْكَرِ.",
-        "transliteration": "عن",
-        "translation": "From wrong.",
+        "arabic": "ٱلثَّمَرَٰتِ",
+        "transliteration": "ٱلثَّمَرَٰتِ",
+        "translation": "the fruits",
         "audio": "audio/phrases/day34_p1.mp3"
       },
       {
-        "arabic": "مَعَ الصَّابِرِينَ.",
-        "transliteration": "مع_r",
-        "translation": "With the patient.",
+        "arabic": "رِزْقًۭا",
+        "transliteration": "رِزْقًۭا",
+        "translation": "(as) provision",
         "audio": "audio/phrases/day34_p2.mp3"
       },
       {
-        "arabic": "هٰذَا الْكِتَابُ.",
-        "transliteration": "هذا",
-        "translation": "This Book.",
+        "arabic": "فَلَا",
+        "transliteration": "فَلَا",
+        "translation": "So (do) not",
         "audio": "audio/phrases/day34_p3.mp3"
       }
     ]

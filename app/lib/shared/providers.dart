@@ -2,6 +2,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../core/theme/app_theme.dart';
+import '../l10n/app_localizations.dart';
 import 'services/content_service.dart';
 import 'services/progress_service.dart';
 import 'services/quran_audio_service.dart';
@@ -40,11 +42,17 @@ final selectedReciterIdProvider = Provider<int>((ref) {
 
 class AppSettings extends ChangeNotifier {
   static const reciterKey = 'quran_arabic_40_reciter_id';
+  static const themeKey = 'app_color_theme';
+  static const languageKey = 'app_language';
 
   int _reciterId = 7;
+  String _themeId = 'light';
+  String _languageCode = 'en';
   bool _loaded = false;
 
   int get reciterId => _reciterId;
+  String get themeId => _themeId;
+  String get languageCode => _languageCode;
   bool get loaded => _loaded;
 
   Future<void> load() async {
@@ -54,8 +62,21 @@ class AppSettings extends ChangeNotifier {
       if (saved != null && Reciter.curatedFor(saved) != null) {
         _reciterId = saved;
       }
+      final theme = prefs.getString(themeKey);
+      if (theme != null && AppTheme.palettes.any((p) => p.id == theme)) {
+        _themeId = theme;
+      }
+      final language = prefs.getString(languageKey);
+      if (language != null &&
+          AppLocalizations.supportedLocales.any(
+            (locale) => locale.languageCode == language,
+          )) {
+        _languageCode = language;
+      }
     } catch (_) {
       _reciterId = 7;
+      _themeId = 'light';
+      _languageCode = 'en';
     } finally {
       _loaded = true;
       notifyListeners();
@@ -68,5 +89,36 @@ class AppSettings extends ChangeNotifier {
     notifyListeners();
     final prefs = await SharedPreferences.getInstance();
     await prefs.setInt(reciterKey, id);
+  }
+
+  Future<void> setThemeId(String id) async {
+    if (!AppTheme.palettes.any((p) => p.id == id)) return;
+    _themeId = id;
+    notifyListeners();
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(themeKey, id);
+  }
+
+  Future<void> setLanguageCode(String code) async {
+    if (!AppLocalizations.supportedLocales.any(
+      (locale) => locale.languageCode == code,
+    )) {
+      return;
+    }
+    _languageCode = code;
+    notifyListeners();
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(languageKey, code);
+  }
+
+  Future<void> reset() async {
+    _reciterId = 7;
+    _themeId = 'light';
+    _languageCode = 'en';
+    notifyListeners();
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.remove(reciterKey);
+    await prefs.remove(themeKey);
+    await prefs.remove(languageKey);
   }
 }

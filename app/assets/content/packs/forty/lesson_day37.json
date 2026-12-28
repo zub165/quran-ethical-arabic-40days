@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_700_امر",
-    "w_pad_701_من",
-    "w_pad_702_الى",
-    "w_pad_703_على",
-    "w_pad_704_في",
-    "w_pad_705_عن",
-    "w_pad_706_مع",
-    "w_pad_707_هذا",
-    "w_pad_708_ذلك",
-    "w_pad_709_الذي",
-    "w_pad_710_هو",
-    "w_pad_711_هم",
-    "w_pad_712_نحن",
-    "w_pad_713_انا",
-    "w_pad_714_انت",
-    "w_pad_715_كل",
-    "w_pad_716_بعض",
-    "w_pad_717_غير",
-    "w_pad_718_مثل",
-    "w_pad_719_شيء",
-    "w_pad_720_امر",
-    "w_pad_721_من",
-    "w_pad_722_الى",
-    "w_pad_723_على",
-    "w_pad_724_في"
+    "w_u_يميتكم",
+    "w_u_يحييكم",
+    "w_u_يه",
+    "w_u_ترجعون",
+    "w_u_هو",
+    "w_u_خلق",
+    "w_u_جميعا",
+    "w_u_استوي",
+    "w_u_فسواهن",
+    "w_u_سبع",
+    "w_u_سماوات",
+    "w_u_وهو",
+    "w_u_بكل",
+    "w_u_واذ",
+    "w_u_ربك",
+    "w_u_للملايكه",
+    "w_u_اني",
+    "w_u_جاعل",
+    "w_u_خليفه",
+    "w_u_اتجعل",
+    "w_u_يفسد",
+    "w_u_ويسفك",
+    "w_u_دماء",
+    "w_u_ونحن",
+    "w_u_نسبح"
   ],
   "ayahs": [
     {
@@ -102,13 +102,11 @@
         },
         {
           "position": 8,
-          "wordId": "w_pad_703_على",
+          "wordId": null,
           "textUthmani": "عَلَيْهِ",
           "textImlaei": "عَلَيْهِ",
           "transliteration": "ʿalayhi",
-          "gloss": "on him",
-          "root": "—",
-          "lemma": "على"
+          "gloss": "on him"
         },
         {
           "position": 9,
@@ -251,33 +249,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_700_امر",
-      "w_pad_701_من",
-      "w_pad_702_الى",
-      "w_pad_703_على",
-      "w_pad_704_في"
+      "w_u_يميتكم",
+      "w_u_يحييكم",
+      "w_u_يه",
+      "w_u_ترجعون",
+      "w_u_هو"
     ],
-    "sentencePrompt": "Write a short sentence using امر_كل.",
-    "modelSentence": "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ."
+    "sentencePrompt": "Write a short sentence using يُمِيتُكُمْ.",
+    "modelSentence": "يُمِيتُكُمْ"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ.",
-        "transliteration": "امر_كل",
-        "translation": "To Him the whole matter returns.",
+        "arabic": "يُمِيتُكُمْ",
+        "transliteration": "يُمِيتُكُمْ",
+        "translation": "He will cause you to die",
         "audio": "audio/phrases/day37_p1.mp3"
       },
       {
-        "arabic": "مِنَ اللَّهِ.",
-        "transliteration": "من",
-        "translation": "From Allah.",
+        "arabic": "يُحْيِيكُمْ",
+        "transliteration": "يُحْيِيكُمْ",
+        "translation": "He will give you life",
         "audio": "audio/phrases/day37_p2.mp3"
       },
       {
-        "arabic": "إِلَى اللَّهِ.",
-        "transliteration": "الى",
-        "translation": "To Allah.",
+        "arabic": "إِلَيْهِ",
+        "transliteration": "إِلَيْهِ",
+        "translation": "to Him",
         "audio": "audio/phrases/day37_p3.mp3"
       }
     ]

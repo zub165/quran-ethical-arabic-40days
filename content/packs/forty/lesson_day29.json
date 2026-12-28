@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_اصر",
-    "w_b_حمل",
-    "w_b_طاقة",
-    "w_b_عفا",
-    "w_b_غفر",
-    "w_b_رحم_2",
-    "w_b_مولى",
-    "w_b_نصر",
-    "w_b_اتقى",
-    "w_b_نظر_2",
-    "w_b_قدم_2",
-    "w_b_غد",
-    "w_b_نسي_2",
-    "w_b_انسى",
-    "w_b_فاسق",
-    "w_b_اصحاب",
-    "w_b_فائز",
-    "w_b_بصيرة",
-    "w_b_معاذير",
-    "w_b_عذر",
-    "w_b_نذر_3",
-    "w_b_انذر",
-    "w_b_بشير",
-    "w_b_نذير",
-    "w_b_بشر"
+    "w_u_واوليك",
+    "w_u_مفلحون",
+    "w_u_كفروا",
+    "w_u_سواء",
+    "w_u_اانذرتهم",
+    "w_u_لم",
+    "w_u_تنذرهم",
+    "w_u_ختم",
+    "w_u_قلوبهم",
+    "w_u_وعلي",
+    "w_u_سمعهم",
+    "w_u_ابصارهم",
+    "w_u_غشاوه",
+    "w_u_ولهم",
+    "w_u_عذاب",
+    "w_u_عظيم",
+    "w_u_ومن",
+    "w_u_امنا",
+    "w_u_بالله",
+    "w_u_وباليوم",
+    "w_u_بمومنين",
+    "w_u_يخادعون",
+    "w_u_يخدعون",
+    "w_u_انفسهم",
+    "w_u_يشعرون"
   ],
   "ayahs": [
     {
@@ -185,33 +185,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_اصر",
-      "w_b_حمل",
-      "w_b_طاقة",
-      "w_b_عفا",
-      "w_b_غفر"
+      "w_u_واوليك",
+      "w_u_مفلحون",
+      "w_u_كفروا",
+      "w_u_سواء",
+      "w_u_اانذرتهم"
     ],
-    "sentencePrompt": "Write a short sentence using اصر.",
-    "modelSentence": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا."
+    "sentencePrompt": "Write a short sentence using وَأُو۟لَـٰٓئِكَ.",
+    "modelSentence": "وَأُو۟لَـٰٓئِكَ"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا.",
-        "transliteration": "اصر",
-        "translation": "Our Lord, do not lay upon us a burden.",
+        "arabic": "وَأُو۟لَـٰٓئِكَ",
+        "transliteration": "وَأُو۟لَـٰٓئِكَ",
+        "translation": "and those",
         "audio": "audio/phrases/day29_p1.mp3"
       },
       {
-        "arabic": "لَا تَحْمِلْ عَلَيْنَا إِصْرًا.",
-        "transliteration": "حمل",
-        "translation": "Do not lay a burden upon us.",
+        "arabic": "ٱلْمُفْلِحُونَ",
+        "transliteration": "ٱلْمُفْلِحُونَ",
+        "translation": "(are) the successful ones",
         "audio": "audio/phrases/day29_p2.mp3"
       },
       {
-        "arabic": "رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ.",
-        "transliteration": "طاقة",
-        "translation": "Our Lord, do not burden us with what we cannot bear.",
+        "arabic": "كَفَرُوا۟",
+        "transliteration": "كَفَرُوا۟",
+        "translation": "disbelieve[d]",
         "audio": "audio/phrases/day29_p3.mp3"
       }
     ]

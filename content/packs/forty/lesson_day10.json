@@ -8,8 +8,6 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_شكر",
-    "w_b_شاكر",
     "w_b_شكور",
     "w_b_كفر",
     "w_b_كافر",
@@ -23,7 +21,6 @@
     "w_b_قلب",
     "w_b_صدر",
     "w_b_فؤاد",
-    "w_b_سمع",
     "w_b_بصر",
     "w_b_يد",
     "w_b_وجه",
@@ -32,7 +29,10 @@
     "w_b_قدم",
     "w_b_رأس",
     "w_b_جسم",
-    "w_b_دم"
+    "w_b_دم",
+    "w_b_عظم",
+    "w_b_لحم",
+    "w_b_جلد"
   ],
   "ayahs": [
     {
@@ -273,33 +273,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_شكر",
-      "w_b_شاكر",
       "w_b_شكور",
       "w_b_كفر",
-      "w_b_كافر"
+      "w_b_كافر",
+      "w_b_كفور",
+      "w_b_نعم"
     ],
-    "sentencePrompt": "Write a short sentence using شكر.",
-    "modelSentence": "اشْكُرُوا لِي."
+    "sentencePrompt": "Write a short sentence using شكور.",
+    "modelSentence": "إِنَّهُ غَفُورٌ شَكُورٌ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "اشْكُرُوا لِي.",
-        "transliteration": "شكر",
-        "translation": "Be grateful to Me.",
-        "audio": "audio/phrases/day10_p1.mp3"
-      },
-      {
-        "arabic": "وَسَيَجْزِي اللَّهُ الشَّاكِرِينَ.",
-        "transliteration": "شاكر",
-        "translation": "Allah will reward the grateful.",
-        "audio": "audio/phrases/day10_p2.mp3"
-      },
-      {
         "arabic": "إِنَّهُ غَفُورٌ شَكُورٌ.",
         "transliteration": "شكور",
         "translation": "Indeed He is Forgiving, Appreciative.",
+        "audio": "audio/phrases/day10_p1.mp3"
+      },
+      {
+        "arabic": "كَفَرُوا.",
+        "transliteration": "كفر",
+        "translation": "They disbelieved.",
+        "audio": "audio/phrases/day10_p2.mp3"
+      },
+      {
+        "arabic": "إِنَّ الْكَافِرِينَ.",
+        "transliteration": "كافر",
+        "translation": "Indeed the deniers.",
         "audio": "audio/phrases/day10_p3.mp3"
       }
     ]

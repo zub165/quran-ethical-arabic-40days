@@ -8,12 +8,6 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_سور",
-    "w_b_سقف",
-    "w_b_فراش",
-    "w_b_لباس",
-    "w_b_ثوب",
-    "w_b_حرير",
     "w_b_خاتم",
     "w_b_تاج",
     "w_b_سوق",
@@ -21,18 +15,24 @@
     "w_b_صراط",
     "w_b_سبيل",
     "w_b_مستقيم",
-    "w_b_هدى",
     "w_b_ضلال",
     "w_b_ضل",
     "w_b_رشد",
     "w_b_غي",
-    "w_b_هدى_2",
     "w_b_اسلم",
-    "w_b_امن",
-    "w_b_كفر_2",
     "w_b_شرك",
-    "w_b_شرك_2",
-    "w_b_ظلم"
+    "w_b_ظلم",
+    "w_b_ظالم",
+    "w_b_اقسط",
+    "w_b_شهيد",
+    "w_b_قاضي",
+    "w_b_قضى",
+    "w_b_امر",
+    "w_b_نهي",
+    "w_b_حلال",
+    "w_b_حرام",
+    "w_b_طيب",
+    "w_b_خبيث"
   ],
   "ayahs": [
     {
@@ -86,46 +86,44 @@
         },
         {
           "position": 6,
-          "wordId": "w_b_كفر_2",
+          "wordId": null,
           "textUthmani": "تَكْفُرُونِ",
           "textImlaei": "تَكْفُرُونِ",
           "transliteration": "takfurūni",
-          "gloss": "(be) ungrateful to Me",
-          "root": "ك ف ر",
-          "lemma": "كفر_r"
+          "gloss": "(be) ungrateful to Me"
         }
       ]
     }
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_سور",
-      "w_b_سقف",
-      "w_b_فراش",
-      "w_b_لباس",
-      "w_b_ثوب"
+      "w_b_خاتم",
+      "w_b_تاج",
+      "w_b_سوق",
+      "w_b_طريق",
+      "w_b_صراط"
     ],
-    "sentencePrompt": "Write a short sentence using سور.",
-    "modelSentence": "فَضُرِبَ بَيْنَهُمْ بِسُورٍ."
+    "sentencePrompt": "Write a short sentence using خاتم.",
+    "modelSentence": "خَاتَمَ النَّبِيِّينَ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "فَضُرِبَ بَيْنَهُمْ بِسُورٍ.",
-        "transliteration": "سور",
-        "translation": "A wall will be placed between them.",
+        "arabic": "خَاتَمَ النَّبِيِّينَ.",
+        "transliteration": "خاتم",
+        "translation": "The seal of the prophets.",
         "audio": "audio/phrases/day14_p1.mp3"
       },
       {
-        "arabic": "وَالسَّقْفِ الْمَرْفُوعِ.",
-        "transliteration": "سقف",
-        "translation": "By the raised canopy.",
+        "arabic": "تاج",
+        "transliteration": "تاج",
+        "translation": "crown",
         "audio": "audio/phrases/day14_p2.mp3"
       },
       {
-        "arabic": "الَّذِي جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا.",
-        "transliteration": "فراش",
-        "translation": "He who made the earth a resting place.",
+        "arabic": "يَمْشِي فِي الْأَسْوَاقِ.",
+        "transliteration": "سوق",
+        "translation": "He walks in the markets.",
         "audio": "audio/phrases/day14_p3.mp3"
       }
     ]

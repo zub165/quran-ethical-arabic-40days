@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_نفس_2",
-    "w_b_قصاص",
-    "w_b_دية",
-    "w_b_عفو",
-    "w_b_صفح",
-    "w_b_جميل",
-    "w_b_صبر جميل",
-    "w_b_هجر",
-    "w_b_هجرة",
-    "w_b_جهاد",
-    "w_b_جاهد",
-    "w_b_سعى",
-    "w_b_عمل",
-    "w_b_كسب",
-    "w_b_كسب_2",
-    "w_b_جزاء",
-    "w_b_حساب",
-    "w_b_ميزان",
-    "w_b_ثقل",
-    "w_b_خف",
-    "w_b_ذرة",
-    "w_b_مثقال",
-    "w_b_خير",
-    "w_b_شر",
-    "w_b_رأى"
+    "w_b_نصح",
+    "w_b_نصيحة",
+    "w_b_تواصى",
+    "w_b_عصر",
+    "w_b_خسر",
+    "w_b_خسران",
+    "w_b_ربح",
+    "w_b_فلح",
+    "w_b_فلاح",
+    "w_b_فوز",
+    "w_b_نجاة",
+    "w_b_نجا",
+    "w_b_هلك",
+    "w_b_هالك",
+    "w_b_باقي",
+    "w_b_خلود",
+    "w_b_خالد",
+    "w_b_ابد",
+    "w_b_اول",
+    "w_b_اخر",
+    "w_b_ظاهر",
+    "w_b_باطن",
+    "w_b_قبل",
+    "w_b_بعد",
+    "w_b_حين"
   ],
   "ayahs": [
     {
@@ -129,33 +129,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_نفس_2",
-      "w_b_قصاص",
-      "w_b_دية",
-      "w_b_عفو",
-      "w_b_صفح"
+      "w_b_نصح",
+      "w_b_نصيحة",
+      "w_b_تواصى",
+      "w_b_عصر",
+      "w_b_خسر"
     ],
-    "sentencePrompt": "Write a short sentence using نفس_kill.",
-    "modelSentence": "مَنْ قَتَلَ نَفْسًا."
+    "sentencePrompt": "Write a short sentence using نصح.",
+    "modelSentence": "وَأَنْصَحُ لَكُمْ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "مَنْ قَتَلَ نَفْسًا.",
-        "transliteration": "نفس_kill",
-        "translation": "Whoever kills a soul.",
+        "arabic": "وَأَنْصَحُ لَكُمْ.",
+        "transliteration": "نصح",
+        "translation": "And I advise you.",
         "audio": "audio/phrases/day22_p1.mp3"
       },
       {
-        "arabic": "وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ.",
-        "transliteration": "قصاص",
-        "translation": "And there is life for you in legal retribution.",
+        "arabic": "نَصَحُوا لِلَّهِ وَرَسُولِهِ.",
+        "transliteration": "نصيحة",
+        "translation": "They were sincere to Allah and His Messenger.",
         "audio": "audio/phrases/day22_p2.mp3"
       },
       {
-        "arabic": "فَدِيَةٌ مُسَلَّمَةٌ إِلَىٰ أَهْلِهِ.",
-        "transliteration": "دية",
-        "translation": "Then compensation delivered to his family.",
+        "arabic": "وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ.",
+        "transliteration": "تواصى",
+        "translation": "And they enjoined one another to truth and patience.",
         "audio": "audio/phrases/day22_p3.mp3"
       }
     ]

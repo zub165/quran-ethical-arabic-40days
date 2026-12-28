@@ -8,20 +8,6 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_ظلم_2",
-    "w_b_ظالم",
-    "w_b_عدل",
-    "w_b_اقسط",
-    "w_b_شهد",
-    "w_b_شهيد",
-    "w_b_قاضي",
-    "w_b_قضى",
-    "w_b_امر",
-    "w_b_نهي",
-    "w_b_حلال",
-    "w_b_حرام",
-    "w_b_طيب",
-    "w_b_خبيث",
     "w_b_طهر",
     "w_b_طهور",
     "w_b_نجس",
@@ -31,8 +17,22 @@
     "w_b_تيمم",
     "w_b_سجد",
     "w_b_ركع",
-    "w_b_قام_2",
-    "w_b_صام"
+    "w_b_صام",
+    "w_b_صوم",
+    "w_b_زكاة",
+    "w_b_حج",
+    "w_b_عمرة",
+    "w_b_طواف",
+    "w_b_سعي",
+    "w_b_صدقة",
+    "w_b_انفق",
+    "w_b_انفاق",
+    "w_b_بخل",
+    "w_b_بخيل",
+    "w_b_كرم",
+    "w_b_عطاء",
+    "w_b_وهب",
+    "w_b_رزق"
   ],
   "ayahs": [
     {
@@ -193,33 +193,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_ظلم_2",
-      "w_b_ظالم",
-      "w_b_عدل",
-      "w_b_اقسط",
-      "w_b_شهد"
+      "w_b_طهر",
+      "w_b_طهور",
+      "w_b_نجس",
+      "w_b_وضوء",
+      "w_b_غسل"
     ],
-    "sentencePrompt": "Write a short sentence using ظلم_n.",
-    "modelSentence": "إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ."
+    "sentencePrompt": "Write a short sentence using طهر.",
+    "modelSentence": "إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ.",
-        "transliteration": "ظلم_n",
-        "translation": "Indeed shirk is a great wrong.",
+        "arabic": "إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ.",
+        "transliteration": "طهر",
+        "translation": "Allah loves those who repent and those who purify themselves.",
         "audio": "audio/phrases/day15_p1.mp3"
       },
       {
-        "arabic": "وَاللَّهُ لَا يَهْدِي الْقَوْمَ الظَّالِمِينَ.",
-        "transliteration": "ظالم",
-        "translation": "Allah does not guide the wrongdoing people.",
+        "arabic": "مَاءً طَهُورًا.",
+        "transliteration": "طهور",
+        "translation": "Purifying water.",
         "audio": "audio/phrases/day15_p2.mp3"
       },
       {
-        "arabic": "اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ.",
-        "transliteration": "عدل_v",
-        "translation": "Be just: it is nearer to taqwa.",
+        "arabic": "إِنَّمَا الْمُشْرِكُونَ نَجَسٌ.",
+        "transliteration": "نجس",
+        "translation": "The associators are impure (in the legal/ritual sense of the verse).",
         "audio": "audio/phrases/day15_p3.mp3"
       }
     ]

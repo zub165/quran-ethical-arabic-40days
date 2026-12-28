@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_650_هو",
-    "w_pad_651_هم",
-    "w_pad_652_نحن",
-    "w_pad_653_انا",
-    "w_pad_654_انت",
-    "w_pad_655_كل",
-    "w_pad_656_بعض",
-    "w_pad_657_غير",
-    "w_pad_658_مثل",
-    "w_pad_659_شيء",
-    "w_pad_660_امر",
-    "w_pad_661_من",
-    "w_pad_662_الى",
-    "w_pad_663_على",
-    "w_pad_664_في",
-    "w_pad_665_عن",
-    "w_pad_666_مع",
-    "w_pad_667_هذا",
-    "w_pad_668_ذلك",
-    "w_pad_669_الذي",
-    "w_pad_670_هو",
-    "w_pad_671_هم",
-    "w_pad_672_نحن",
-    "w_pad_673_انا",
-    "w_pad_674_انت"
+    "w_u_والحجاره",
+    "w_u_اعدت",
+    "w_u_للكافرين",
+    "w_u_وبشر",
+    "w_u_وعملوا",
+    "w_u_جنات",
+    "w_u_تجري",
+    "w_u_تحتها",
+    "w_u_انهار",
+    "w_u_رزقوا",
+    "w_u_منها",
+    "w_u_ثمره",
+    "w_u_هذا",
+    "w_u_رزقنا",
+    "w_u_واتوا",
+    "w_u_متشابها",
+    "w_u_فيها",
+    "w_u_ازواج",
+    "w_u_مطهره",
+    "w_u_وهم",
+    "w_u_خالدون",
+    "w_u_يستحيي",
+    "w_u_يضرب",
+    "w_u_مثلا",
+    "w_u_بعوضه"
   ],
   "ayahs": [
     {
@@ -281,33 +281,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_650_هو",
-      "w_pad_651_هم",
-      "w_pad_652_نحن",
-      "w_pad_653_انا",
-      "w_pad_654_انت"
+      "w_u_والحجاره",
+      "w_u_اعدت",
+      "w_u_للكافرين",
+      "w_u_وبشر",
+      "w_u_وعملوا"
     ],
-    "sentencePrompt": "Write a short sentence using هو.",
-    "modelSentence": "هُوَ اللَّهُ."
+    "sentencePrompt": "Write a short sentence using وَٱلْحِجَارَةُ ۖ.",
+    "modelSentence": "وَٱلْحِجَارَةُ ۖ"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "هُوَ اللَّهُ.",
-        "transliteration": "هو",
-        "translation": "He is Allah.",
+        "arabic": "وَٱلْحِجَارَةُ ۖ",
+        "transliteration": "وَٱلْحِجَارَةُ ۖ",
+        "translation": "and [the] stones",
         "audio": "audio/phrases/day35_p1.mp3"
       },
       {
-        "arabic": "هُمْ يُوقِنُونَ.",
-        "transliteration": "هم",
-        "translation": "They are certain.",
+        "arabic": "أُعِدَّتْ",
+        "transliteration": "أُعِدَّتْ",
+        "translation": "prepared",
         "audio": "audio/phrases/day35_p2.mp3"
       },
       {
-        "arabic": "نَحْنُ نَقُصُّ.",
-        "transliteration": "نحن",
-        "translation": "We relate.",
+        "arabic": "لِلْكَـٰفِرِينَ",
+        "transliteration": "لِلْكَـٰفِرِينَ",
+        "translation": "for the disbelievers",
         "audio": "audio/phrases/day35_p3.mp3"
       }
     ]

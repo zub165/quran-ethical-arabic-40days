@@ -8,14 +8,9 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_بحر",
-    "w_b_نهر",
-    "w_b_ماء",
-    "w_b_مطر",
     "w_b_ريح",
     "w_b_سحاب",
     "w_b_ظل",
-    "w_b_نور",
     "w_b_نار",
     "w_b_تراب",
     "w_b_طين",
@@ -32,7 +27,12 @@
     "w_b_تين",
     "w_b_رمان",
     "w_b_بقل",
-    "w_b_حب"
+    "w_b_حب",
+    "w_b_طعام",
+    "w_b_شراب",
+    "w_b_لبن",
+    "w_b_عسل",
+    "w_b_خبز"
   ],
   "ayahs": [
     {
@@ -137,33 +137,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_بحر",
-      "w_b_نهر",
-      "w_b_ماء",
-      "w_b_مطر",
-      "w_b_ريح"
+      "w_b_ريح",
+      "w_b_سحاب",
+      "w_b_ظل",
+      "w_b_نار",
+      "w_b_تراب"
     ],
-    "sentencePrompt": "Write a short sentence using بحر.",
-    "modelSentence": "وَالْبَحْرِ الْمَسْجُورِ."
+    "sentencePrompt": "Write a short sentence using ريح.",
+    "modelSentence": "وَتَصْرِيفِ الرِّيَاحِ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "وَالْبَحْرِ الْمَسْجُورِ.",
-        "transliteration": "بحر",
-        "translation": "By the sea set on fire.",
+        "arabic": "وَتَصْرِيفِ الرِّيَاحِ.",
+        "transliteration": "ريح",
+        "translation": "And the directing of the winds.",
         "audio": "audio/phrases/day12_p1.mp3"
       },
       {
-        "arabic": "تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ.",
-        "transliteration": "نهر",
-        "translation": "Rivers flow beneath them.",
+        "arabic": "وَالسَّحَابِ الْمُسَخَّرِ.",
+        "transliteration": "سحاب",
+        "translation": "And the clouds controlled.",
         "audio": "audio/phrases/day12_p2.mp3"
       },
       {
-        "arabic": "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ.",
-        "transliteration": "ماء",
-        "translation": "We made from water every living thing.",
+        "arabic": "وَظِلٍّ مَمْدُودٍ.",
+        "transliteration": "ظل",
+        "translation": "And extended shade.",
         "audio": "audio/phrases/day12_p3.mp3"
       }
     ]

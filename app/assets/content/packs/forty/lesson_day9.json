@@ -22,8 +22,6 @@
     "w_b_دين",
     "w_b_عبادة",
     "w_b_عبد",
-    "w_b_عبد_2",
-    "w_b_رب",
     "w_b_اله",
     "w_b_واحد",
     "w_b_احد",
@@ -32,7 +30,9 @@
     "w_b_قيوم",
     "w_b_ملك",
     "w_b_مالك",
-    "w_b_ملكوت"
+    "w_b_ملكوت",
+    "w_b_شكر",
+    "w_b_شاكر"
   ],
   "ayahs": [
     {
@@ -54,13 +54,11 @@
         },
         {
           "position": 2,
-          "wordId": "w_b_الذين",
+          "wordId": null,
           "textUthmani": "ٱلَّذِينَ",
           "textImlaei": "الَّذِينَ",
           "transliteration": "alladhīna",
-          "gloss": "who",
-          "root": "—",
-          "lemma": "الذين_r"
+          "gloss": "who"
         },
         {
           "position": 3,

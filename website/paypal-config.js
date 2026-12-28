@@ -1,0 +1,15 @@
+window.QURAN40_PAYPAL = {
+  appName: 'Quranic Arabic in 40 Days (Web)',
+  priceLabel: '$4.99 USD',
+  currency: 'USD',
+  amount: '4.99',
+  paypalMeUrl: 'https://paypal.me/innovatorgeneration/4.99',
+  hostedButtonId: '',
+  clientId: '',
+  contactEmail: 'zub165@yahoo.com',
+  storageKey: 'quran_arabic_40_web_paid_v1',
+  appPath: '/quran-ethical-arabic-40days/app/',
+  unlockCodes: ['QA40-F2C7-0FCA-WEB'],
+  adminEmail: 'zub165@yahoo.com',
+  adminPasswordSha256: '6ef937c819981c8764d467d258588b94bd7fc9ff64a9ed590ae19609647e9c3a',
+};

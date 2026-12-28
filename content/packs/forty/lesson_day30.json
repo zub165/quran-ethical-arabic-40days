@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_بشرى",
-    "w_b_امنوا",
-    "w_b_عمل_2",
-    "w_b_صالحات",
-    "w_b_تواصى_2",
-    "w_b_صبر_2",
-    "w_b_انسان",
-    "w_b_عصر_2",
-    "w_b_الا",
-    "w_b_الذين_2",
-    "w_b_حق_2",
-    "w_b_صبر_3",
-    "w_b_عمل_3",
-    "w_b_ايمان_2",
-    "w_b_خسر_2",
-    "w_b_تواصي",
-    "w_pad_541_من",
-    "w_pad_542_الى",
-    "w_pad_543_على",
-    "w_pad_544_في",
-    "w_pad_545_عن",
-    "w_pad_546_مع",
-    "w_pad_547_هذا",
-    "w_pad_548_ذلك",
-    "w_pad_549_الذي"
+    "w_u_في",
+    "w_u_مرض",
+    "w_u_فزادهم",
+    "w_u_مرضا",
+    "w_u_يم",
+    "w_u_كانوا",
+    "w_u_يكذبون",
+    "w_u_واذا",
+    "w_u_قيل",
+    "w_u_لهم",
+    "w_u_تفسدوا",
+    "w_u_قالوا",
+    "w_u_انما",
+    "w_u_نحن",
+    "w_u_مصلحون",
+    "w_u_انهم",
+    "w_u_مفسدون",
+    "w_u_ولكن",
+    "w_u_كما",
+    "w_u_انومن",
+    "w_u_سفهاء",
+    "w_u_يعلمون",
+    "w_u_لقوا",
+    "w_u_خلوا",
+    "w_u_شياطينهم"
   ],
   "ayahs": [
     {
@@ -54,23 +54,19 @@
         },
         {
           "position": 2,
-          "wordId": "w_b_الذين_2",
+          "wordId": null,
           "textUthmani": "ٱلَّذِينَ",
           "textImlaei": "الَّذِينَ",
           "transliteration": "alladhīna",
-          "gloss": "you (who)",
-          "root": "—",
-          "lemma": "الذين_103"
+          "gloss": "you (who)"
         },
         {
           "position": 3,
-          "wordId": "w_b_امنوا",
+          "wordId": null,
           "textUthmani": "ءَامَنُوٓا۟",
           "textImlaei": "آمَنُوا",
           "transliteration": "āmanū",
-          "gloss": "believe",
-          "root": "أ م ن",
-          "lemma": "امنوا_r"
+          "gloss": "believe"
         },
         {
           "position": 4,
@@ -146,13 +142,11 @@
         },
         {
           "position": 13,
-          "wordId": "w_pad_543_على",
+          "wordId": null,
           "textUthmani": "عَلَيْكُمْ",
           "textImlaei": "عَلَيْكُمْ",
           "transliteration": "ʿalaykum",
-          "gloss": "on you",
-          "root": "—",
-          "lemma": "على"
+          "gloss": "on you"
         },
         {
           "position": 14,
@@ -239,33 +233,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_بشرى",
-      "w_b_امنوا",
-      "w_b_عمل_2",
-      "w_b_صالحات",
-      "w_b_تواصى_2"
+      "w_u_في",
+      "w_u_مرض",
+      "w_u_فزادهم",
+      "w_u_مرضا",
+      "w_u_يم"
     ],
-    "sentencePrompt": "Write a short sentence using بشرى.",
-    "modelSentence": "لَهُمُ الْبُشْرَىٰ."
+    "sentencePrompt": "Write a short sentence using فِى.",
+    "modelSentence": "فِى"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "لَهُمُ الْبُشْرَىٰ.",
-        "transliteration": "بشرى",
-        "translation": "For them are glad tidings.",
+        "arabic": "فِى",
+        "transliteration": "فِى",
+        "translation": "In",
         "audio": "audio/phrases/day30_p1.mp3"
       },
       {
-        "arabic": "إِلَّا الَّذِينَ آمَنُوا.",
-        "transliteration": "امنوا_r",
-        "translation": "Except those who believe.",
+        "arabic": "مَّرَضٌۭ",
+        "transliteration": "مَّرَضٌۭ",
+        "translation": "(is) a disease",
         "audio": "audio/phrases/day30_p2.mp3"
       },
       {
-        "arabic": "وَعَمِلُوا الصَّالِحَاتِ.",
-        "transliteration": "عملوا",
-        "translation": "And they did righteous deeds.",
+        "arabic": "فَزَادَهُمُ",
+        "transliteration": "فَزَادَهُمُ",
+        "translation": "so has increased them",
         "audio": "audio/phrases/day30_p3.mp3"
       }
     ]

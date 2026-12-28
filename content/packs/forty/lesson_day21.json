@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_يسر",
-    "w_b_ضيق",
-    "w_b_فرج",
-    "w_b_مخرج",
-    "w_b_فرج_2",
-    "w_b_بلاء",
-    "w_b_فتنة",
-    "w_b_ابتلى",
-    "w_b_صبر",
-    "w_b_اصطبر",
-    "w_b_جزع",
-    "w_b_يأس",
-    "w_b_قنط",
-    "w_b_امل",
-    "w_b_رجاء",
-    "w_b_رجا",
-    "w_b_خوف",
-    "w_b_خشية",
-    "w_b_خشي",
-    "w_b_رهبة",
-    "w_b_امن_2",
-    "w_b_سلام",
-    "w_b_حرب",
-    "w_b_قتال",
-    "w_b_قتل"
+    "w_b_صبر جميل",
+    "w_b_هجر",
+    "w_b_هجرة",
+    "w_b_جهاد",
+    "w_b_جاهد",
+    "w_b_عمل",
+    "w_b_كسب",
+    "w_b_جزاء",
+    "w_b_حساب",
+    "w_b_ميزان",
+    "w_b_ثقل",
+    "w_b_خف",
+    "w_b_ذرة",
+    "w_b_مثقال",
+    "w_b_خير",
+    "w_b_شر",
+    "w_b_رأى",
+    "w_b_نظر",
+    "w_b_ابصر",
+    "w_b_اطاع",
+    "w_b_عصى",
+    "w_b_معصية",
+    "w_b_طاعة",
+    "w_b_معروف",
+    "w_b_منكر"
   ],
   "ayahs": [
     {
@@ -249,33 +249,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_يسر",
-      "w_b_ضيق",
-      "w_b_فرج",
-      "w_b_مخرج",
-      "w_b_فرج_2"
+      "w_b_صبر جميل",
+      "w_b_هجر",
+      "w_b_هجرة",
+      "w_b_جهاد",
+      "w_b_جاهد"
     ],
-    "sentencePrompt": "Write a short sentence using يسر.",
-    "modelSentence": "يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ."
+    "sentencePrompt": "Write a short sentence using صبر_جميل.",
+    "modelSentence": "فَصَبْرٌ جَمِيلٌ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ.",
-        "transliteration": "يسر",
-        "translation": "Allah wants ease for you.",
+        "arabic": "فَصَبْرٌ جَمِيلٌ.",
+        "transliteration": "صبر_جميل",
+        "translation": "So beautiful patience.",
         "audio": "audio/phrases/day21_p1.mp3"
       },
       {
-        "arabic": "وَضَاقَتْ عَلَيْكُمُ الْأَرْضُ.",
-        "transliteration": "ضيق",
-        "translation": "And the earth became tight for you.",
+        "arabic": "وَاهْجُرْهُمْ هَجْرًا جَمِيلًا.",
+        "transliteration": "هجر",
+        "translation": "And forsake them with gracious forsaking.",
         "audio": "audio/phrases/day21_p2.mp3"
       },
       {
-        "arabic": "وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مَخْرَجًا.",
-        "transliteration": "فرج",
-        "translation": "Whoever fears Allah, He will make a way out.",
+        "arabic": "وَالَّذِينَ هَاجَرُوا.",
+        "transliteration": "هجرة",
+        "translation": "And those who emigrated.",
         "audio": "audio/phrases/day21_p3.mp3"
       }
     ]

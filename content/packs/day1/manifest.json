@@ -43,7 +43,7 @@
   "dailyPlans": [
     {
       "day": 1,
-      "theme": "Speech ethics and truth",
+      "theme": "Straight and truthful speech",
       "skillIds": ["script.letters", "script.harakat", "vocab.recognition"],
       "wordIds": [
         "w_qala", "w_qawl", "w_haqq", "w_sadaqa", "w_kadhiba",

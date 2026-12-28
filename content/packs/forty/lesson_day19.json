@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_كبر",
-    "w_b_كبر_2",
-    "w_b_متكبر",
-    "w_b_تواضع",
-    "w_b_خفض",
-    "w_b_ذل",
-    "w_b_عزة",
-    "w_b_كرامة",
-    "w_b_حياء",
-    "w_b_عفة",
-    "w_b_غض",
-    "w_b_ستر",
-    "w_b_حفظ",
-    "w_b_حافظ",
-    "w_b_رقيب",
-    "w_b_حفيظ",
-    "w_b_وكيل",
-    "w_b_حسب",
-    "w_b_كفى",
-    "w_b_توكل",
-    "w_b_توكل_2",
-    "w_b_يقين",
-    "w_b_ايقن",
-    "w_b_شك",
-    "w_b_ريب"
+    "w_b_ريب",
+    "w_b_ظن",
+    "w_b_جهل",
+    "w_b_جاهل",
+    "w_b_حلم",
+    "w_b_غضب",
+    "w_b_كظم",
+    "w_b_غيظ",
+    "w_b_حسد",
+    "w_b_غل",
+    "w_b_حقد",
+    "w_b_بغض",
+    "w_b_عداوة",
+    "w_b_احب",
+    "w_b_ود",
+    "w_b_مودة",
+    "w_b_رحمة",
+    "w_b_رأفة",
+    "w_b_رفق",
+    "w_b_لين",
+    "w_b_شدة",
+    "w_b_عسر",
+    "w_b_يسر",
+    "w_b_ضيق",
+    "w_b_فرج"
   ],
   "ayahs": [
     {
@@ -209,33 +209,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_كبر",
-      "w_b_كبر_2",
-      "w_b_متكبر",
-      "w_b_تواضع",
-      "w_b_خفض"
+      "w_b_ريب",
+      "w_b_ظن",
+      "w_b_جهل",
+      "w_b_جاهل",
+      "w_b_حلم"
     ],
-    "sentencePrompt": "Write a short sentence using كبر.",
-    "modelSentence": "اسْتَكْبَرُوا."
+    "sentencePrompt": "Write a short sentence using ريب.",
+    "modelSentence": "ذٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "اسْتَكْبَرُوا.",
-        "transliteration": "كبر",
-        "translation": "They were arrogant.",
+        "arabic": "ذٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ.",
+        "transliteration": "ريب",
+        "translation": "This is the Book; there is no doubt in it.",
         "audio": "audio/phrases/day19_p1.mp3"
       },
       {
-        "arabic": "إِنْ فِي صُدُورِهِمْ إِلَّا كِبْرٌ.",
-        "transliteration": "كبر_n",
-        "translation": "There is nothing in their chests except pride.",
+        "arabic": "إِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا.",
+        "transliteration": "ظن",
+        "translation": "Indeed assumption does not avail against the truth at all.",
         "audio": "audio/phrases/day19_p2.mp3"
       },
       {
-        "arabic": "إِنَّهُ لَا يُحِبُّ الْمُسْتَكْبِرِينَ.",
-        "transliteration": "متكبر",
-        "translation": "Indeed He does not love the arrogant.",
+        "arabic": "إِنِّي أَعِظُكَ أَنْ تَكُونَ مِنَ الْجَاهِلِينَ.",
+        "transliteration": "جهل",
+        "translation": "I advise you lest you be of the ignorant.",
         "audio": "audio/phrases/day19_p3.mp3"
       }
     ]

@@ -33,10 +33,10 @@ void main() {
     expect(find.text('How to learn each day'), findsOneWidget);
     expect(find.text('Your 40-day path'), findsOneWidget);
     await tester.scrollUntilVisible(
-      find.text('Day 1 · Speech ethics and truth'),
+      find.text('Day 1 · Straight and truthful speech'),
       300,
     );
-    expect(find.text('Day 1 · Speech ethics and truth'), findsOneWidget);
+    expect(find.text('Day 1 · Straight and truthful speech'), findsOneWidget);
     await tester.scrollUntilVisible(
       find.textContaining('Day 2 ·'),
       300,
@@ -45,8 +45,8 @@ void main() {
     expect(find.textContaining('Finish Day'), findsNothing);
   });
 
-  testWidgets('Settings holds the Qari picker', (tester) async {
-    tester.view.physicalSize = const Size(800, 2000);
+  testWidgets('Settings holds Qari, themes, languages, and legal links', (tester) async {
+    tester.view.physicalSize = const Size(800, 2800);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
@@ -61,8 +61,17 @@ void main() {
     await tester.tap(find.byTooltip('Settings'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
-    expect(find.text('Settings'), findsOneWidget);
+    expect(find.text('Settings'), findsWidgets);
     expect(find.text('Qari (reciter)'), findsOneWidget);
-    expect(find.text('Delete local data'), findsOneWidget);
+    expect(find.text('Select a theme'), findsOneWidget);
+    expect(find.text('Light'), findsOneWidget);
+    expect(find.text('Calligraphy'), findsOneWidget);
+    expect(find.text('Select a language'), findsOneWidget);
+    expect(find.text('English'), findsOneWidget);
+    expect(find.text('العربية'), findsOneWidget);
+    expect(find.text('Privacy policy'), findsOneWidget);
+    expect(find.text('Support'), findsOneWidget);
+    expect(find.text('Delete local data'), findsWidgets);
+    expect(find.byType(CircularProgressIndicator), findsNothing);
   });
 }

@@ -1,7 +1,7 @@
 name: quran_ethical_arabic
 description: "A 40-day Quranic Arabic ethics learning app."
 publish_to: 'none'
-version: 1.0.2+3
+version: 1.0.3+4
 
 environment:
   sdk: ^3.13.2
@@ -21,6 +21,7 @@ dependencies:
   just_audio_web: ^0.4.16
   shared_preferences: ^2.5.3
   flutter_tts: ^4.2.3
+  url_launcher: ^6.3.2
 
 dev_dependencies:
   flutter_test:

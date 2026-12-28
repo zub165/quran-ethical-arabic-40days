@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_750_هو",
-    "w_pad_751_هم",
-    "w_pad_752_نحن",
-    "w_pad_753_انا",
-    "w_pad_754_انت",
-    "w_pad_755_كل",
-    "w_pad_756_بعض",
-    "w_pad_757_غير",
-    "w_pad_758_مثل",
-    "w_pad_759_شيء",
-    "w_pad_760_امر",
-    "w_pad_761_من",
-    "w_pad_762_الى",
-    "w_pad_763_على",
-    "w_pad_764_في",
-    "w_pad_765_عن",
-    "w_pad_766_مع",
-    "w_pad_767_هذا",
-    "w_pad_768_ذلك",
-    "w_pad_769_الذي",
-    "w_pad_770_هو",
-    "w_pad_771_هم",
-    "w_pad_772_نحن",
-    "w_pad_773_انا",
-    "w_pad_774_انت"
+    "w_u_غيب",
+    "w_u_والارض",
+    "w_u_واعلم",
+    "w_u_تبدون",
+    "w_u_تكتمون",
+    "w_u_قلنا",
+    "w_u_اسجدوا",
+    "w_u_لادم",
+    "w_u_فسجدوا",
+    "w_u_ابليس",
+    "w_u_ابي",
+    "w_u_واستكبر",
+    "w_u_وكان",
+    "w_u_كافرين",
+    "w_u_وقلنا",
+    "w_u_اسكن",
+    "w_u_وزوجك",
+    "w_u_جنه",
+    "w_u_وكلا",
+    "w_u_رغدا",
+    "w_u_حيث",
+    "w_u_شيتما",
+    "w_u_تقربا",
+    "w_u_هذه",
+    "w_u_شجره"
   ],
   "ayahs": [
     {
@@ -62,13 +62,11 @@
         },
         {
           "position": 3,
-          "wordId": "w_pad_763_على",
+          "wordId": null,
           "textUthmani": "عَلَىٰ",
           "textImlaei": "عَلَىٰ",
           "transliteration": "ʿalā",
-          "gloss": "against",
-          "root": "—",
-          "lemma": "على"
+          "gloss": "against"
         },
         {
           "position": 4,
@@ -91,33 +89,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_750_هو",
-      "w_pad_751_هم",
-      "w_pad_752_نحن",
-      "w_pad_753_انا",
-      "w_pad_754_انت"
+      "w_u_غيب",
+      "w_u_والارض",
+      "w_u_واعلم",
+      "w_u_تبدون",
+      "w_u_تكتمون"
     ],
-    "sentencePrompt": "Write a short sentence using هو.",
-    "modelSentence": "هُوَ اللَّهُ."
+    "sentencePrompt": "Write a short sentence using غَيْبَ.",
+    "modelSentence": "غَيْبَ"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "هُوَ اللَّهُ.",
-        "transliteration": "هو",
-        "translation": "He is Allah.",
+        "arabic": "غَيْبَ",
+        "transliteration": "غَيْبَ",
+        "translation": "(the) unseen",
         "audio": "audio/phrases/day39_p1.mp3"
       },
       {
-        "arabic": "هُمْ يُوقِنُونَ.",
-        "transliteration": "هم",
-        "translation": "They are certain.",
+        "arabic": "وَٱلْأَرْضِ",
+        "transliteration": "وَٱلْأَرْضِ",
+        "translation": "and the earth",
         "audio": "audio/phrases/day39_p2.mp3"
       },
       {
-        "arabic": "نَحْنُ نَقُصُّ.",
-        "transliteration": "نحن",
-        "translation": "We relate.",
+        "arabic": "وَأَعْلَمُ",
+        "transliteration": "وَأَعْلَمُ",
+        "translation": "and I know",
         "audio": "audio/phrases/day39_p3.mp3"
       }
     ]

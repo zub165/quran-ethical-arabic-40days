@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_600_امر",
-    "w_pad_601_من",
-    "w_pad_602_الى",
-    "w_pad_603_على",
-    "w_pad_604_في",
-    "w_pad_605_عن",
-    "w_pad_606_مع",
-    "w_pad_607_هذا",
-    "w_pad_608_ذلك",
-    "w_pad_609_الذي",
-    "w_pad_610_هو",
-    "w_pad_611_هم",
-    "w_pad_612_نحن",
-    "w_pad_613_انا",
-    "w_pad_614_انت",
-    "w_pad_615_كل",
-    "w_pad_616_بعض",
-    "w_pad_617_غير",
-    "w_pad_618_مثل",
-    "w_pad_619_شيء",
-    "w_pad_620_امر",
-    "w_pad_621_من",
-    "w_pad_622_الى",
-    "w_pad_623_على",
-    "w_pad_624_في"
+    "w_u_مشوا",
+    "w_u_اظلم",
+    "w_u_قاموا",
+    "w_u_ولو",
+    "w_u_شاء",
+    "w_u_لذهب",
+    "w_u_بسمعهم",
+    "w_u_وابصارهم",
+    "w_u_كل",
+    "w_u_شيء",
+    "w_u_ياايها",
+    "w_u_اعبدوا",
+    "w_u_ربكم",
+    "w_u_خلقكم",
+    "w_u_قبلكم",
+    "w_u_لعلكم",
+    "w_u_تتقون",
+    "w_u_جعل",
+    "w_u_لكم",
+    "w_u_فراشا",
+    "w_u_والسماء",
+    "w_u_بناء",
+    "w_u_وانزل",
+    "w_u_فاخرج",
+    "w_u_به"
   ],
   "ayahs": [
     {
@@ -81,33 +81,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_600_امر",
-      "w_pad_601_من",
-      "w_pad_602_الى",
-      "w_pad_603_على",
-      "w_pad_604_في"
+      "w_u_مشوا",
+      "w_u_اظلم",
+      "w_u_قاموا",
+      "w_u_ولو",
+      "w_u_شاء"
     ],
-    "sentencePrompt": "Write a short sentence using امر_كل.",
-    "modelSentence": "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ."
+    "sentencePrompt": "Write a short sentence using مَّشَوْا۟.",
+    "modelSentence": "مَّشَوْا۟"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ.",
-        "transliteration": "امر_كل",
-        "translation": "To Him the whole matter returns.",
+        "arabic": "مَّشَوْا۟",
+        "transliteration": "مَّشَوْا۟",
+        "translation": "they walk",
         "audio": "audio/phrases/day33_p1.mp3"
       },
       {
-        "arabic": "مِنَ اللَّهِ.",
-        "transliteration": "من",
-        "translation": "From Allah.",
+        "arabic": "أَظْلَمَ",
+        "transliteration": "أَظْلَمَ",
+        "translation": "it darkens",
         "audio": "audio/phrases/day33_p2.mp3"
       },
       {
-        "arabic": "إِلَى اللَّهِ.",
-        "transliteration": "الى",
-        "translation": "To Allah.",
+        "arabic": "قَامُوا۟ ۚ",
+        "transliteration": "قَامُوا۟ ۚ",
+        "translation": "they stand (still)",
         "audio": "audio/phrases/day33_p3.mp3"
       }
     ]

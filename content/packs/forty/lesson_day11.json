@@ -8,9 +8,6 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_عظم",
-    "w_b_لحم",
-    "w_b_جلد",
     "w_b_شعر",
     "w_b_صوت",
     "w_b_نفس",
@@ -18,7 +15,6 @@
     "w_b_حياة",
     "w_b_موت",
     "w_b_مات",
-    "w_b_حي_2",
     "w_b_بعث",
     "w_b_قيامة",
     "w_b_ساعة",
@@ -32,7 +28,11 @@
     "w_b_نجم",
     "w_b_سماء",
     "w_b_ارض",
-    "w_b_جبل"
+    "w_b_جبل",
+    "w_b_بحر",
+    "w_b_نهر",
+    "w_b_ماء",
+    "w_b_مطر"
   ],
   "ayahs": [
     {
@@ -129,33 +129,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_عظم",
-      "w_b_لحم",
-      "w_b_جلد",
       "w_b_شعر",
-      "w_b_صوت"
+      "w_b_صوت",
+      "w_b_نفس",
+      "w_b_روح",
+      "w_b_حياة"
     ],
-    "sentencePrompt": "Write a short sentence using عظم.",
-    "modelSentence": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي."
+    "sentencePrompt": "Write a short sentence using شعر.",
+    "modelSentence": "وَمِنْ أَصْوَافِهَا."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي.",
-        "transliteration": "عظم",
-        "translation": "He said: My Lord, my bones have weakened.",
+        "arabic": "وَمِنْ أَصْوَافِهَا.",
+        "transliteration": "شعر",
+        "translation": "From their wool.",
         "audio": "audio/phrases/day11_p1.mp3"
       },
       {
-        "arabic": "وَلَحْمِ طَيْرٍ.",
-        "transliteration": "لحم",
-        "translation": "And the flesh of birds.",
+        "arabic": "وَاغْضُضْ مِنْ صَوْتِكَ.",
+        "transliteration": "صوت",
+        "translation": "Lower your voice.",
         "audio": "audio/phrases/day11_p2.mp3"
       },
       {
-        "arabic": "كُلَّمَا نَضِجَتْ جُلُودُهُمْ.",
-        "transliteration": "جلد",
-        "translation": "Whenever their skins are roasted.",
+        "arabic": "عَلَيْكُمْ أَنْفُسَكُمْ.",
+        "transliteration": "نفس_r",
+        "translation": "Guard yourselves.",
         "audio": "audio/phrases/day11_p3.mp3"
       }
     ]

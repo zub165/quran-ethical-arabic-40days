@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_ظن",
-    "w_b_علم",
-    "w_b_جهل",
-    "w_b_جاهل",
-    "w_b_حلم",
-    "w_b_غضب",
-    "w_b_غضب_2",
-    "w_b_كظم",
-    "w_b_غيظ",
-    "w_b_حسد",
-    "w_b_حسد_2",
-    "w_b_غل",
-    "w_b_حقد",
-    "w_b_بغض",
-    "w_b_عداوة",
-    "w_b_حب_2",
-    "w_b_احب",
-    "w_b_ود",
-    "w_b_مودة",
-    "w_b_رحمة",
-    "w_b_رأفة",
-    "w_b_رفق",
-    "w_b_لين",
-    "w_b_شدة",
-    "w_b_عسر"
+    "w_b_مخرج",
+    "w_b_بلاء",
+    "w_b_فتنة",
+    "w_b_ابتلى",
+    "w_b_صبر",
+    "w_b_اصطبر",
+    "w_b_جزع",
+    "w_b_يأس",
+    "w_b_قنط",
+    "w_b_امل",
+    "w_b_رجاء",
+    "w_b_رجا",
+    "w_b_خوف",
+    "w_b_خشية",
+    "w_b_خشي",
+    "w_b_رهبة",
+    "w_b_سلام",
+    "w_b_حرب",
+    "w_b_قتال",
+    "w_b_قتل",
+    "w_b_قصاص",
+    "w_b_دية",
+    "w_b_عفو",
+    "w_b_صفح",
+    "w_b_جميل"
   ],
   "ayahs": [
     {
@@ -137,33 +137,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_ظن",
-      "w_b_علم",
-      "w_b_جهل",
-      "w_b_جاهل",
-      "w_b_حلم"
+      "w_b_مخرج",
+      "w_b_بلاء",
+      "w_b_فتنة",
+      "w_b_ابتلى",
+      "w_b_صبر"
     ],
-    "sentencePrompt": "Write a short sentence using ظن.",
-    "modelSentence": "إِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا."
+    "sentencePrompt": "Write a short sentence using مخرج.",
+    "modelSentence": "يَجْعَلْ لَهُ مَخْرَجًا."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "إِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا.",
-        "transliteration": "ظن",
-        "translation": "Indeed assumption does not avail against the truth at all.",
+        "arabic": "يَجْعَلْ لَهُ مَخْرَجًا.",
+        "transliteration": "مخرج",
+        "translation": "He will make for him a way out.",
         "audio": "audio/phrases/day20_p1.mp3"
       },
       {
-        "arabic": "اللَّهُ يَعْلَمُ.",
-        "transliteration": "علم_v",
-        "translation": "Allah knows.",
+        "arabic": "وَفِي ذٰلِكُمْ بَلَاءٌ مِنْ رَبِّكُمْ عَظِيمٌ.",
+        "transliteration": "بلاء",
+        "translation": "And in that was a great trial from your Lord.",
         "audio": "audio/phrases/day20_p2.mp3"
       },
       {
-        "arabic": "إِنِّي أَعِظُكَ أَنْ تَكُونَ مِنَ الْجَاهِلِينَ.",
-        "transliteration": "جهل",
-        "translation": "I advise you lest you be of the ignorant.",
+        "arabic": "وَالْفِتْنَةُ أَشَدُّ مِنَ الْقَتْلِ.",
+        "transliteration": "فتنة",
+        "translation": "Trial/persecution is worse than killing.",
         "audio": "audio/phrases/day20_p3.mp3"
       }
     ]

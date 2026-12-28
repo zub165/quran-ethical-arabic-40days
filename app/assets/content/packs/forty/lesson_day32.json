@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_575_كل",
-    "w_pad_576_بعض",
-    "w_pad_577_غير",
-    "w_pad_578_مثل",
-    "w_pad_579_شيء",
-    "w_pad_580_امر",
-    "w_pad_581_من",
-    "w_pad_582_الى",
-    "w_pad_583_على",
-    "w_pad_584_في",
-    "w_pad_585_عن",
-    "w_pad_586_مع",
-    "w_pad_587_هذا",
-    "w_pad_588_ذلك",
-    "w_pad_589_الذي",
-    "w_pad_590_هو",
-    "w_pad_591_هم",
-    "w_pad_592_نحن",
-    "w_pad_593_انا",
-    "w_pad_594_انت",
-    "w_pad_595_كل",
-    "w_pad_596_بعض",
-    "w_pad_597_غير",
-    "w_pad_598_مثل",
-    "w_pad_599_شيء"
+    "w_u_وتركهم",
+    "w_u_ظلمات",
+    "w_u_يبصرون",
+    "w_u_صم",
+    "w_u_بكم",
+    "w_u_عمي",
+    "w_u_فهم",
+    "w_u_يرجعون",
+    "w_u_او",
+    "w_u_كصيب",
+    "w_u_ورعد",
+    "w_u_وبرق",
+    "w_u_يجعلون",
+    "w_u_اصابعهم",
+    "w_u_اذانهم",
+    "w_u_صواعق",
+    "w_u_حذر",
+    "w_u_والله",
+    "w_u_محيط",
+    "w_u_بالكافرين",
+    "w_u_يكاد",
+    "w_u_برق",
+    "w_u_يخطف",
+    "w_u_كلما",
+    "w_u_اضاء"
   ],
   "ayahs": [
     {
@@ -62,13 +62,11 @@
         },
         {
           "position": 3,
-          "wordId": "w_pad_583_على",
+          "wordId": null,
           "textUthmani": "عَلَىٰ",
           "textImlaei": "عَلَىٰ",
           "transliteration": "ʿalā",
-          "gloss": "in spite of",
-          "root": "—",
-          "lemma": "على"
+          "gloss": "in spite of"
         },
         {
           "position": 4,
@@ -107,33 +105,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_575_كل",
-      "w_pad_576_بعض",
-      "w_pad_577_غير",
-      "w_pad_578_مثل",
-      "w_pad_579_شيء"
+      "w_u_وتركهم",
+      "w_u_ظلمات",
+      "w_u_يبصرون",
+      "w_u_صم",
+      "w_u_بكم"
     ],
-    "sentencePrompt": "Write a short sentence using كل.",
-    "modelSentence": "كُلُّ نَفْسٍ."
+    "sentencePrompt": "Write a short sentence using وَتَرَكَهُمْ.",
+    "modelSentence": "وَتَرَكَهُمْ"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "كُلُّ نَفْسٍ.",
-        "transliteration": "كل",
-        "translation": "Every soul.",
+        "arabic": "وَتَرَكَهُمْ",
+        "transliteration": "وَتَرَكَهُمْ",
+        "translation": "and left them",
         "audio": "audio/phrases/day32_p1.mp3"
       },
       {
-        "arabic": "بَعْضُكُمْ لِبَعْضٍ.",
-        "transliteration": "بعض",
-        "translation": "Some of you to others.",
+        "arabic": "ظُلُمَـٰتٍۢ",
+        "transliteration": "ظُلُمَـٰتٍۢ",
+        "translation": "darkness[es]",
         "audio": "audio/phrases/day32_p2.mp3"
       },
       {
-        "arabic": "غَيْرِ الْمَغْضُوبِ.",
-        "transliteration": "غير",
-        "translation": "Other than those who earned anger.",
+        "arabic": "يُبْصِرُونَ",
+        "transliteration": "يُبْصِرُونَ",
+        "translation": "(do) they see",
         "audio": "audio/phrases/day32_p3.mp3"
       }
     ]

@@ -12,7 +12,7 @@ if str(_ROOT) not in sys.path:
 
 DAYS_META = {
     2: {
-        "theme": "Speech ethics and truth",
+        "theme": "Truth against falsehood",
         "title": "Do Not Mix Truth with Falsehood",
         "ayah": "2:42",
         "output": "Read 25 words; review Day 1; write and speak about truth",
@@ -26,7 +26,7 @@ DAYS_META = {
         ],
     },
     3: {
-        "theme": "Speech ethics and truth",
+        "theme": "Just and careful speech",
         "title": "Speak a Just Word",
         "ayah": "4:9",
         "output": "Practice just speech; write one careful sentence",
@@ -89,7 +89,7 @@ EXTRA_WORDS[4] = [
     ("w_alladhina", "الَّذِينَ", "الذين", "—", "—", "pronoun", "truth", "those who", "Those who.", "الَّذِينَ آمَنُوا.", "Those who believe.", ["2:3"], 2),
     ("w_amanu", "آمَنُوا", "امنوا", "أ م ن", "أَفْعَلُوا", "verb", "truth", "they believed", "They believed.", "يَا أَيُّهَا الَّذِينَ آمَنُوا.", "O you who believe.", ["2:104"], 1, "production"),
 ]
-meta(4, "Speech ethics and truth", "Say What Is Best", "17:53",
+meta(4, "Choosing the best words", "Say What Is Best", "17:53",
      "Listen, read, then speak 3 phrases about better speech",
      ["w_ahsan", "w_qul", "w_rasul", "w_mubin", "w_salam"],
      "Write a sentence using أَحْسَن or قُلْ.",

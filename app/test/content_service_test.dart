@@ -19,6 +19,20 @@ void main() {
       count += lesson.wordIds.length;
     }
     expect(count, 1000);
+    expect(manifest.dailyPlans.first.theme, 'Straight and truthful speech');
+    expect(manifest.dailyPlans[1].theme, 'Truth against falsehood');
+    final lemmas = <String>{};
+    await service.ensureAllWordsLoaded();
+    for (final plan in manifest.dailyPlans) {
+      final lesson = await service.loadLesson(plan.day);
+      for (final id in lesson.wordIds) {
+        expect(id.startsWith('w_pad_'), isFalse);
+        final word = service.wordById(id);
+        expect(word, isNotNull);
+        lemmas.add((word!.lemmaImlaei ?? word.lemma).replaceAll(RegExp(r'[\u064B-\u065F]'), ''));
+      }
+    }
+    expect(lemmas.length, greaterThanOrEqualTo(900));
   });
 
   test('all 40 days are open and progress tracks completion', () {

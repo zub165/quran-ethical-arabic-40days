@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_خرج",
-    "w_b_دخل",
-    "w_b_نزل",
-    "w_b_انزل",
-    "w_b_رفع",
-    "w_b_وضع",
-    "w_b_اخذ",
-    "w_b_اعطى",
-    "w_b_وهب_2",
-    "w_b_منع",
-    "w_b_ماعون",
-    "w_b_سال",
-    "w_b_اجاب",
-    "w_b_دعا",
-    "w_b_استجاب",
-    "w_b_نادى",
-    "w_b_صرخ",
-    "w_b_بكى",
-    "w_b_ضحك",
-    "w_b_فرح",
-    "w_b_حزن",
-    "w_b_حزن_2",
-    "w_b_خاف",
-    "w_b_امن_3",
-    "w_b_اطمأن"
+    "w_b_نميمة",
+    "w_b_همز",
+    "w_b_لمز",
+    "w_b_سخر",
+    "w_b_استهزاء",
+    "w_b_هزأ",
+    "w_b_لقب",
+    "w_b_تجسس",
+    "w_b_عيب",
+    "w_b_عورة",
+    "w_b_سر",
+    "w_b_جهر",
+    "w_b_اسر",
+    "w_b_اعلن",
+    "w_b_خفي",
+    "w_b_ظهر",
+    "w_b_بطن",
+    "w_b_علن",
+    "w_b_اجر",
+    "w_b_قهر",
+    "w_b_حدث",
+    "w_b_دع",
+    "w_b_حض",
+    "w_b_ساهون",
+    "w_b_راءون"
   ],
   "ayahs": [
     {
@@ -321,33 +321,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_خرج",
-      "w_b_دخل",
-      "w_b_نزل",
-      "w_b_انزل",
-      "w_b_رفع"
+      "w_b_نميمة",
+      "w_b_همز",
+      "w_b_لمز",
+      "w_b_سخر",
+      "w_b_استهزاء"
     ],
-    "sentencePrompt": "Write a short sentence using خرج.",
-    "modelSentence": "اخْرُجْ مِنْهَا."
+    "sentencePrompt": "Write a short sentence using نميمة.",
+    "modelSentence": "هَمَّازٍ مَشَّاءٍ بِنَمِيمٍ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "اخْرُجْ مِنْهَا.",
-        "transliteration": "خرج",
-        "translation": "Get out of it.",
+        "arabic": "هَمَّازٍ مَشَّاءٍ بِنَمِيمٍ.",
+        "transliteration": "نميمة",
+        "translation": "A scorner, going about with malicious gossip.",
         "audio": "audio/phrases/day25_p1.mp3"
       },
       {
-        "arabic": "ادْخُلُوا الْجَنَّةَ.",
-        "transliteration": "دخل",
-        "translation": "Enter Paradise.",
+        "arabic": "وَيْلٌ لِكُلِّ هُمَزَةٍ لُمَزَةٍ.",
+        "transliteration": "همز",
+        "translation": "Woe to every scorner and mocker.",
         "audio": "audio/phrases/day25_p2.mp3"
       },
       {
-        "arabic": "نَزَلَ بِهِ الرُّوحُ الْأَمِينُ.",
-        "transliteration": "نزل",
-        "translation": "The Trustworthy Spirit brought it down.",
+        "arabic": "الَّذِينَ يَلْمِزُونَ الْمُطَّوِّعِينَ.",
+        "transliteration": "لمز",
+        "translation": "Those who criticize the contributors.",
         "audio": "audio/phrases/day25_p3.mp3"
       }
     ]

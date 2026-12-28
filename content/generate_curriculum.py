@@ -248,6 +248,63 @@ def sys_path_setup() -> None:
         sys.path.insert(0, str(ROOT))
 
 
+def _apply_replacement(target: dict, lemma: str, imlaei: str, gloss: str, ref: str) -> None:
+    meaning = gloss[0].upper() + gloss[1:] if gloss else imlaei
+    if not meaning.endswith("."):
+        meaning += "."
+    target["lemma"] = lemma
+    target["lemmaImlaei"] = imlaei
+    target["root"] = "—"
+    target["pattern"] = "—"
+    target["pos"] = "word"
+    target["gloss"] = gloss
+    target["simpleMeaning"] = meaning
+    target["note"] = (
+        f"Recognize {lemma} ({gloss}) in Quranic Arabic, then use it carefully in speech and writing."
+    )
+    target["writingModel"] = lemma
+    target["speakPrompt"] = lemma
+    target["exampleSentence"] = lemma
+    target["exampleSentenceGloss"] = gloss
+    target["quranRefs"] = [ref] if ref else ["curriculum"]
+
+
+def replace_duplicate_lemmas(all_words: list[dict]) -> None:
+    """Keep first occurrence of each lemma; replace later copies with unused Quran forms."""
+    from curriculum_days_rest import _ayahs40_candidates, _quran_com_candidates
+
+    seen: set[str] = set()
+    duplicates: list[dict] = []
+    for word_item in all_words:
+        key = bare(word_item.get("lemmaImlaei") or word_item.get("lemma") or "")
+        if key and key not in seen:
+            seen.add(key)
+        else:
+            duplicates.append(word_item)
+    if not duplicates:
+        return
+    candidates = _quran_com_candidates()
+    if len(candidates) < len(duplicates):
+        candidates.extend(_ayahs40_candidates())
+    unused: list[tuple[str, str, str, str]] = []
+    used_new: set[str] = set()
+    for lemma, imlaei, gloss, ref in candidates:
+        key = bare(imlaei or lemma)
+        if not key or len(key) < 2 or key in seen or key in used_new:
+            continue
+        used_new.add(key)
+        unused.append((lemma, imlaei or lemma, gloss or imlaei, ref))
+        if len(unused) >= len(duplicates):
+            break
+    if len(unused) < len(duplicates):
+        raise SystemExit(
+            f"Need {len(duplicates)} replacement lemmas, found {len(unused)}"
+        )
+    for word_item, (lemma, imlaei, gloss, ref) in zip(duplicates, unused):
+        _apply_replacement(word_item, lemma, imlaei, gloss, ref)
+        seen.add(bare(imlaei or lemma))
+
+
 def main() -> None:
     ayahs = load_json(AYAH_PATH)
     day1_words = load_json(DAY1_WORDS)
@@ -274,6 +331,8 @@ def main() -> None:
             built.append(item)
             all_words.append(item)
         day_words[day] = built
+
+    replace_duplicate_lemmas(all_words)
 
     OUT_PACK.mkdir(parents=True, exist_ok=True)
     (OUT_PACK / "words.json").write_text(
@@ -350,6 +409,14 @@ def main() -> None:
     asset_day1.mkdir(parents=True, exist_ok=True)
     shutil.copy2(DAY1_WORDS, asset_day1 / "words.json")
     shutil.copy2(DAY1_LESSON, asset_day1 / "lesson_day1.json")
+
+    if any(w["id"].startswith("w_pad_") for w in all_words):
+        raise SystemExit("Padded lemma ids are still present")
+    unique_bares = {bare(w.get("lemmaImlaei") or w["lemma"]) for w in all_words}
+    if len(unique_bares) != len(all_words):
+        raise SystemExit(
+            f"Expected {len(all_words)} unique lemma forms, got {len(unique_bares)}"
+        )
 
     print(f"Wrote {len(all_words)} words and 40 lessons")
     print(f"Assets: {ASSET_ROOT}")

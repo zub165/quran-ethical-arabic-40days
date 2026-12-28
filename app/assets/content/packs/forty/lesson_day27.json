@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_هزأ",
-    "w_b_لقب",
-    "w_b_ظن_2",
-    "w_b_تجسس",
-    "w_b_عيب",
-    "w_b_عورة",
-    "w_b_سر",
-    "w_b_جهر",
-    "w_b_اسر",
-    "w_b_اعلن",
-    "w_b_خفي",
-    "w_b_ظهر",
-    "w_b_بطن",
-    "w_b_علن",
-    "w_b_سر_2",
-    "w_b_ليل_2",
-    "w_b_نهار_2",
-    "w_b_اجر",
-    "w_b_خوف_2",
-    "w_b_حزن_3",
-    "w_b_مسكين_2",
-    "w_b_اسير_2",
-    "w_b_وجه_2",
-    "w_b_شكر_2",
-    "w_b_جزاء_2"
+    "w_b_فائز",
+    "w_b_بصيرة",
+    "w_b_معاذير",
+    "w_b_عذر",
+    "w_b_انذر",
+    "w_b_بشير",
+    "w_b_نذير",
+    "w_b_بشر",
+    "w_b_بشرى",
+    "w_b_امنوا",
+    "w_b_صالحات",
+    "w_b_انسان",
+    "w_b_الا",
+    "w_u_بسم",
+    "w_u_له",
+    "w_u_رحمن",
+    "w_u_لله",
+    "w_u_عالمين",
+    "w_u_اياك",
+    "w_u_نعبد",
+    "w_u_واياك",
+    "w_u_نستعين",
+    "w_u_اهدنا",
+    "w_u_انعمت",
+    "w_u_عليهم"
   ],
   "ayahs": [
     {
@@ -137,33 +137,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_هزأ",
-      "w_b_لقب",
-      "w_b_ظن_2",
-      "w_b_تجسس",
-      "w_b_عيب"
+      "w_b_فائز",
+      "w_b_بصيرة",
+      "w_b_معاذير",
+      "w_b_عذر",
+      "w_b_انذر"
     ],
-    "sentencePrompt": "Write a short sentence using هزأ.",
-    "modelSentence": "أَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنْتُمْ تَسْتَهْزِئُونَ."
+    "sentencePrompt": "Write a short sentence using فائز.",
+    "modelSentence": "أَصْحَابُ الْجَنَّةِ هُمُ الْفَائِزُونَ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "أَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنْتُمْ تَسْتَهْزِئُونَ.",
-        "transliteration": "هزأ",
-        "translation": "Was it Allah, His verses, and His Messenger that you mocked?",
+        "arabic": "أَصْحَابُ الْجَنَّةِ هُمُ الْفَائِزُونَ.",
+        "transliteration": "فائز",
+        "translation": "The companions of Paradise are the successful.",
         "audio": "audio/phrases/day27_p1.mp3"
       },
       {
-        "arabic": "وَلَا تَنَابَزُوا بِالْأَلْقَابِ.",
-        "transliteration": "لقب",
-        "translation": "Do not insult one another with nicknames.",
+        "arabic": "بَلِ الْإِنْسَانُ عَلَىٰ نَفْسِهِ بَصِيرَةٌ.",
+        "transliteration": "بصيرة",
+        "translation": "Rather, man is a witness against himself.",
         "audio": "audio/phrases/day27_p2.mp3"
       },
       {
-        "arabic": "اجْتَنِبُوا كَثِيرًا مِنَ الظَّنِّ.",
-        "transliteration": "ظن_سوء",
-        "translation": "Avoid much suspicion.",
+        "arabic": "وَلَوْ أَلْقَىٰ مَعَاذِيرَهُ.",
+        "transliteration": "معاذير",
+        "translation": "Even if he presents his excuses.",
         "audio": "audio/phrases/day27_p3.mp3"
       }
     ]

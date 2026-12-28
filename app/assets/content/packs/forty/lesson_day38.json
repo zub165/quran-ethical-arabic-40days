@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_725_عن",
-    "w_pad_726_مع",
-    "w_pad_727_هذا",
-    "w_pad_728_ذلك",
-    "w_pad_729_الذي",
-    "w_pad_730_هو",
-    "w_pad_731_هم",
-    "w_pad_732_نحن",
-    "w_pad_733_انا",
-    "w_pad_734_انت",
-    "w_pad_735_كل",
-    "w_pad_736_بعض",
-    "w_pad_737_غير",
-    "w_pad_738_مثل",
-    "w_pad_739_شيء",
-    "w_pad_740_امر",
-    "w_pad_741_من",
-    "w_pad_742_الى",
-    "w_pad_743_على",
-    "w_pad_744_في",
-    "w_pad_745_عن",
-    "w_pad_746_مع",
-    "w_pad_747_هذا",
-    "w_pad_748_ذلك",
-    "w_pad_749_الذي"
+    "w_u_بحمدك",
+    "w_u_ونقدس",
+    "w_u_لك",
+    "w_u_اعلم",
+    "w_u_وعلم",
+    "w_u_ادم",
+    "w_u_اسماء",
+    "w_u_كلها",
+    "w_u_عرضهم",
+    "w_u_ملايكه",
+    "w_u_فقال",
+    "w_u_انبيوني",
+    "w_u_باسماء",
+    "w_u_هولاء",
+    "w_u_سبحانك",
+    "w_u_لنا",
+    "w_u_علمتنا",
+    "w_u_انك",
+    "w_u_انت",
+    "w_u_حكيم",
+    "w_u_ياادم",
+    "w_u_انبيهم",
+    "w_u_باسمايهم",
+    "w_u_انباهم",
+    "w_u_اقل"
   ],
   "ayahs": [
     {
@@ -185,33 +185,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_725_عن",
-      "w_pad_726_مع",
-      "w_pad_727_هذا",
-      "w_pad_728_ذلك",
-      "w_pad_729_الذي"
+      "w_u_بحمدك",
+      "w_u_ونقدس",
+      "w_u_لك",
+      "w_u_اعلم",
+      "w_u_وعلم"
     ],
-    "sentencePrompt": "Write a short sentence using عن.",
-    "modelSentence": "عَنِ الْمُنْكَرِ."
+    "sentencePrompt": "Write a short sentence using بِحَمْدِكَ.",
+    "modelSentence": "بِحَمْدِكَ"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "عَنِ الْمُنْكَرِ.",
-        "transliteration": "عن",
-        "translation": "From wrong.",
+        "arabic": "بِحَمْدِكَ",
+        "transliteration": "بِحَمْدِكَ",
+        "translation": "with Your praises",
         "audio": "audio/phrases/day38_p1.mp3"
       },
       {
-        "arabic": "مَعَ الصَّابِرِينَ.",
-        "transliteration": "مع_r",
-        "translation": "With the patient.",
+        "arabic": "وَنُقَدِّسُ",
+        "transliteration": "وَنُقَدِّسُ",
+        "translation": "and we sanctify",
         "audio": "audio/phrases/day38_p2.mp3"
       },
       {
-        "arabic": "هٰذَا الْكِتَابُ.",
-        "transliteration": "هذا",
-        "translation": "This Book.",
+        "arabic": "لَكَ ۖ",
+        "transliteration": "لَكَ ۖ",
+        "translation": "[to] You",
         "audio": "audio/phrases/day38_p3.mp3"
       }
     ]

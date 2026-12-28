@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_pad_675_كل",
-    "w_pad_676_بعض",
-    "w_pad_677_غير",
-    "w_pad_678_مثل",
-    "w_pad_679_شيء",
-    "w_pad_680_امر",
-    "w_pad_681_من",
-    "w_pad_682_الى",
-    "w_pad_683_على",
-    "w_pad_684_في",
-    "w_pad_685_عن",
-    "w_pad_686_مع",
-    "w_pad_687_هذا",
-    "w_pad_688_ذلك",
-    "w_pad_689_الذي",
-    "w_pad_690_هو",
-    "w_pad_691_هم",
-    "w_pad_692_نحن",
-    "w_pad_693_انا",
-    "w_pad_694_انت",
-    "w_pad_695_كل",
-    "w_pad_696_بعض",
-    "w_pad_697_غير",
-    "w_pad_698_مثل",
-    "w_pad_699_شيء"
+    "w_u_فوقها",
+    "w_u_فاما",
+    "w_u_فيعلمون",
+    "w_u_انه",
+    "w_u_واما",
+    "w_u_فيقولون",
+    "w_u_ماذا",
+    "w_u_اراد",
+    "w_u_بهذا",
+    "w_u_يضل",
+    "w_u_كثيرا",
+    "w_u_ويهدي",
+    "w_u_فاسقين",
+    "w_u_ينقضون",
+    "w_u_ميثاقه",
+    "w_u_ويقطعون",
+    "w_u_يوصل",
+    "w_u_ويفسدون",
+    "w_u_خاسرون",
+    "w_u_كيف",
+    "w_u_تكفرون",
+    "w_u_وكنتم",
+    "w_u_امواتا",
+    "w_u_فاحياكم",
+    "w_u_ثم"
   ],
   "ayahs": [
     {
@@ -97,33 +97,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_pad_675_كل",
-      "w_pad_676_بعض",
-      "w_pad_677_غير",
-      "w_pad_678_مثل",
-      "w_pad_679_شيء"
+      "w_u_فوقها",
+      "w_u_فاما",
+      "w_u_فيعلمون",
+      "w_u_انه",
+      "w_u_واما"
     ],
-    "sentencePrompt": "Write a short sentence using كل.",
-    "modelSentence": "كُلُّ نَفْسٍ."
+    "sentencePrompt": "Write a short sentence using فَوْقَهَا ۚ.",
+    "modelSentence": "فَوْقَهَا ۚ"
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "كُلُّ نَفْسٍ.",
-        "transliteration": "كل",
-        "translation": "Every soul.",
+        "arabic": "فَوْقَهَا ۚ",
+        "transliteration": "فَوْقَهَا ۚ",
+        "translation": "above it",
         "audio": "audio/phrases/day36_p1.mp3"
       },
       {
-        "arabic": "بَعْضُكُمْ لِبَعْضٍ.",
-        "transliteration": "بعض",
-        "translation": "Some of you to others.",
+        "arabic": "فَأَمَّا",
+        "transliteration": "فَأَمَّا",
+        "translation": "Then as for",
         "audio": "audio/phrases/day36_p2.mp3"
       },
       {
-        "arabic": "غَيْرِ الْمَغْضُوبِ.",
-        "transliteration": "غير",
-        "translation": "Other than those who earned anger.",
+        "arabic": "فَيَعْلَمُونَ",
+        "transliteration": "فَيَعْلَمُونَ",
+        "translation": "[thus] they will know",
         "audio": "audio/phrases/day36_p3.mp3"
       }
     ]

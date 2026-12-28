@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_صوم",
-    "w_b_زكاة",
-    "w_b_حج",
-    "w_b_عمرة",
-    "w_b_طواف",
-    "w_b_سعي",
-    "w_b_صدقة",
-    "w_b_انفق",
-    "w_b_انفاق",
-    "w_b_بخل",
-    "w_b_بخيل",
-    "w_b_كرم",
-    "w_b_عطاء",
-    "w_b_وهب",
-    "w_b_رزق",
     "w_b_رازق",
     "w_b_غنى",
-    "w_b_غني",
     "w_b_فقر",
     "w_b_فقير",
     "w_b_مسكين",
     "w_b_سائل",
     "w_b_محروم",
     "w_b_يتيم",
-    "w_b_ارملة"
+    "w_b_ارملة",
+    "w_b_اسير",
+    "w_b_ضيف",
+    "w_b_جار",
+    "w_b_صاحب",
+    "w_b_صديق",
+    "w_b_عدو",
+    "w_b_اخ",
+    "w_b_اخت",
+    "w_b_اب",
+    "w_b_ام",
+    "w_b_والد",
+    "w_b_والدة",
+    "w_b_ابن",
+    "w_b_ابنة",
+    "w_b_ولد",
+    "w_b_اهل"
   ],
   "ayahs": [
     {
@@ -94,44 +94,46 @@
         },
         {
           "position": 7,
-          "wordId": null,
+          "wordId": "w_b_اهل",
           "textUthmani": "ٱلْجَـٰهِلِينَ",
           "textImlaei": "الْجَاهِلِينَ",
           "transliteration": "l-jāhilīna",
-          "gloss": "the ignorant"
+          "gloss": "the ignorant",
+          "root": "أ ه ل",
+          "lemma": "اهل"
         }
       ]
     }
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_صوم",
-      "w_b_زكاة",
-      "w_b_حج",
-      "w_b_عمرة",
-      "w_b_طواف"
+      "w_b_رازق",
+      "w_b_غنى",
+      "w_b_فقر",
+      "w_b_فقير",
+      "w_b_مسكين"
     ],
-    "sentencePrompt": "Write a short sentence using صوم.",
-    "modelSentence": "كُتِبَ عَلَيْكُمُ الصِّيَامُ."
+    "sentencePrompt": "Write a short sentence using رازق.",
+    "modelSentence": "وَاللَّهُ خَيْرُ الرَّازِقِينَ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "كُتِبَ عَلَيْكُمُ الصِّيَامُ.",
-        "transliteration": "صوم",
-        "translation": "Fasting is prescribed for you.",
+        "arabic": "وَاللَّهُ خَيْرُ الرَّازِقِينَ.",
+        "transliteration": "رازق",
+        "translation": "And Allah is the best of providers.",
         "audio": "audio/phrases/day16_p1.mp3"
       },
       {
-        "arabic": "وَآتُوا الزَّكَاةَ.",
-        "transliteration": "زكاة",
-        "translation": "And give zakah.",
+        "arabic": "وَاللَّهُ الْغَنِيُّ.",
+        "transliteration": "غنى",
+        "translation": "And Allah is Free of need.",
         "audio": "audio/phrases/day16_p2.mp3"
       },
       {
-        "arabic": "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ.",
-        "transliteration": "حج",
-        "translation": "Pilgrimage to the House is a duty to Allah.",
+        "arabic": "الشَّيْطَانُ يَعِدُكُمُ الْفَقْرَ.",
+        "transliteration": "فقر",
+        "translation": "Satan threatens you with poverty.",
         "audio": "audio/phrases/day16_p3.mp3"
       }
     ]

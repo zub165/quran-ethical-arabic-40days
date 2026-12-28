@@ -37,12 +37,22 @@ jobs:
 
       - name: Build web
         working-directory: app
-        run: flutter build web --release --base-href "/quran-ethical-arabic-40days/"
+        run: flutter build web --release --base-href "/quran-ethical-arabic-40days/app/"
+
+      - name: Assemble Pages site
+        run: |
+          mkdir -p site/app
+          cp website/index.html website/privacy.html website/support.html website/delete.html \
+            website/pay.html website/paypal-config.js website/favicon.png website/.nojekyll site/
+          if [ -f website/logo.png ]; then cp website/logo.png site/; fi
+          if [ -f website/flyer.html ]; then cp website/flyer.html site/; fi
+          if [ -f website/flyer.jpg ]; then cp website/flyer.jpg site/; fi
+          cp -R app/build/web/. site/app/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: app/build/web
+          path: site
 
   deploy:
     environment:

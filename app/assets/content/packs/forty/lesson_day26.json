@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_سكن",
-    "w_b_سكن_2",
-    "w_b_راحة",
-    "w_b_تعب",
-    "w_b_نوم",
-    "w_b_سنة",
-    "w_b_يقظة",
-    "w_b_حلم_2",
-    "w_b_رؤيا",
-    "w_b_وحي",
-    "w_b_اوحى",
-    "w_b_الهام",
-    "w_b_الهم",
-    "w_b_فجور",
-    "w_b_زكى",
-    "w_b_دسى",
-    "w_b_خاب",
-    "w_b_افترى",
-    "w_b_بهتان",
-    "w_b_غيبة",
-    "w_b_نميمة",
-    "w_b_همز",
-    "w_b_لمز",
-    "w_b_سخر",
-    "w_b_استهزاء"
+    "w_b_طيبات",
+    "w_b_اخرج",
+    "w_b_اغمض",
+    "w_b_وسع",
+    "w_b_واسع",
+    "w_b_سعة",
+    "w_b_قدر",
+    "w_b_قدير",
+    "w_b_قدرة",
+    "w_b_استطاعة",
+    "w_b_كلف",
+    "w_b_نسي",
+    "w_b_اخطأ",
+    "w_b_اصر",
+    "w_b_حمل",
+    "w_b_طاقة",
+    "w_b_عفا",
+    "w_b_غفر",
+    "w_b_مولى",
+    "w_b_نصر",
+    "w_b_اتقى",
+    "w_b_غد",
+    "w_b_انسى",
+    "w_b_فاسق",
+    "w_b_اصحاب"
   ],
   "ayahs": [
     {
@@ -249,33 +249,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_سكن",
-      "w_b_سكن_2",
-      "w_b_راحة",
-      "w_b_تعب",
-      "w_b_نوم"
+      "w_b_طيبات",
+      "w_b_اخرج",
+      "w_b_اغمض",
+      "w_b_وسع",
+      "w_b_واسع"
     ],
-    "sentencePrompt": "Write a short sentence using سكن.",
-    "modelSentence": "لِتَسْكُنُوا إِلَيْهَا."
+    "sentencePrompt": "Write a short sentence using طيبات.",
+    "modelSentence": "مِنْ طَيِّبَاتِ مَا كَسَبْتُمْ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "لِتَسْكُنُوا إِلَيْهَا.",
-        "transliteration": "سكن",
-        "translation": "That you may find rest in them.",
+        "arabic": "مِنْ طَيِّبَاتِ مَا كَسَبْتُمْ.",
+        "transliteration": "طيبات",
+        "translation": "From the good things you earned.",
         "audio": "audio/phrases/day26_p1.mp3"
       },
       {
-        "arabic": "إِنَّ صَلَاتَكَ سَكَنٌ لَهُمْ.",
-        "transliteration": "سكن_n",
-        "translation": "Indeed your prayer is a comfort for them.",
+        "arabic": "وَمِمَّا أَخْرَجْنَا لَكُمْ مِنَ الْأَرْضِ.",
+        "transliteration": "اخرج",
+        "translation": "And from what We brought forth for you from the earth.",
         "audio": "audio/phrases/day26_p2.mp3"
       },
       {
-        "arabic": "راحة",
-        "transliteration": "راحة",
-        "translation": "rest",
+        "arabic": "إِلَّا أَنْ تُغْمِضُوا فِيهِ.",
+        "transliteration": "غمض",
+        "translation": "Unless you close your eyes to it.",
         "audio": "audio/phrases/day26_p3.mp3"
       }
     ]

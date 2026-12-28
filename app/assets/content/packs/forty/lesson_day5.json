@@ -1,6 +1,6 @@
 {
   "day": 5,
-  "theme": "Speech ethics and truth",
+  "theme": "Honor and knowing one another",
   "title": "Know One Another",
   "skillIds": [
     "vocab.recognition",
@@ -88,13 +88,11 @@
         },
         {
           "position": 6,
-          "wordId": "w_dhakar",
+          "wordId": null,
           "textUthmani": "ذَكَرٍۢ",
           "textImlaei": "ذَكَرٍ",
           "transliteration": "dhakarin",
-          "gloss": "a male",
-          "root": "ذ ك ر",
-          "lemma": "ذَكَر"
+          "gloss": "a male"
         },
         {
           "position": 7,

@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_نظر",
-    "w_b_ابصر",
-    "w_b_سمع_2",
-    "w_b_اطاع",
-    "w_b_عصى",
-    "w_b_معصية",
-    "w_b_طاعة",
-    "w_b_امر_2",
-    "w_b_معروف",
-    "w_b_منكر",
-    "w_b_نهى",
-    "w_b_نصح",
-    "w_b_نصيحة",
-    "w_b_تواصى",
-    "w_b_حق",
-    "w_b_عصر",
-    "w_b_خسر",
-    "w_b_خسران",
-    "w_b_ربح",
-    "w_b_فلح",
-    "w_b_فلاح",
-    "w_b_فوز",
-    "w_b_نجاة",
-    "w_b_نجا",
-    "w_b_هلك"
+    "w_b_وقت",
+    "w_b_اجل",
+    "w_b_ان",
+    "w_b_كان",
+    "w_b_ليس",
+    "w_b_صار",
+    "w_b_رجع",
+    "w_b_رد",
+    "w_b_جاء",
+    "w_b_اتى",
+    "w_b_خرج",
+    "w_b_دخل",
+    "w_b_نزل",
+    "w_b_انزل",
+    "w_b_رفع",
+    "w_b_وضع",
+    "w_b_اخذ",
+    "w_b_اعطى",
+    "w_b_منع",
+    "w_b_ماعون",
+    "w_b_سال",
+    "w_b_اجاب",
+    "w_b_دعا",
+    "w_b_استجاب",
+    "w_b_نادى"
   ],
   "ayahs": [
     {
@@ -185,33 +185,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_نظر",
-      "w_b_ابصر",
-      "w_b_سمع_2",
-      "w_b_اطاع",
-      "w_b_عصى"
+      "w_b_وقت",
+      "w_b_اجل",
+      "w_b_ان",
+      "w_b_كان",
+      "w_b_ليس"
     ],
-    "sentencePrompt": "Write a short sentence using نظر.",
-    "modelSentence": "فَلْيَنْظُرِ الْإِنْسَانُ."
+    "sentencePrompt": "Write a short sentence using وقت.",
+    "modelSentence": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "فَلْيَنْظُرِ الْإِنْسَانُ.",
-        "transliteration": "نظر",
-        "translation": "Let man look.",
+        "arabic": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا.",
+        "transliteration": "وقت",
+        "translation": "Prayer is prescribed for believers at appointed times.",
         "audio": "audio/phrases/day23_p1.mp3"
       },
       {
-        "arabic": "أَفَلَا تُبْصِرُونَ.",
-        "transliteration": "بصر_v",
-        "translation": "Will you not see?",
+        "arabic": "لِكُلِّ أَجَلٍ كِتَابٌ.",
+        "transliteration": "اجل",
+        "translation": "For every term is a decree.",
         "audio": "audio/phrases/day23_p2.mp3"
       },
       {
-        "arabic": "سَمِعْنَا وَأَطَعْنَا.",
-        "transliteration": "سمع_v",
-        "translation": "We hear and we obey.",
+        "arabic": "أَنْ تَقُولُوا.",
+        "transliteration": "ان",
+        "translation": "Lest you say.",
         "audio": "audio/phrases/day23_p3.mp3"
       }
     ]

@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_هالك",
-    "w_b_باقي",
-    "w_b_خلود",
-    "w_b_خالد",
-    "w_b_ابد",
-    "w_b_اول",
-    "w_b_اخر",
-    "w_b_ظاهر",
-    "w_b_باطن",
-    "w_b_قبل",
-    "w_b_بعد",
-    "w_b_حين",
-    "w_b_وقت",
-    "w_b_اجل",
-    "w_b_ساعة_2",
-    "w_b_ان",
-    "w_b_ان_2",
-    "w_b_كان",
-    "w_b_ليس",
-    "w_b_صار",
-    "w_b_رجع",
-    "w_b_رد",
-    "w_b_جاء",
-    "w_b_اتى",
-    "w_b_ذهب_2"
+    "w_b_صرخ",
+    "w_b_بكى",
+    "w_b_ضحك",
+    "w_b_فرح",
+    "w_b_حزن",
+    "w_b_خاف",
+    "w_b_اطمأن",
+    "w_b_سكن",
+    "w_b_راحة",
+    "w_b_تعب",
+    "w_b_نوم",
+    "w_b_سنة",
+    "w_b_يقظة",
+    "w_b_رؤيا",
+    "w_b_وحي",
+    "w_b_اوحى",
+    "w_b_الهام",
+    "w_b_الهم",
+    "w_b_فجور",
+    "w_b_زكى",
+    "w_b_دسى",
+    "w_b_خاب",
+    "w_b_افترى",
+    "w_b_بهتان",
+    "w_b_غيبة"
   ],
   "ayahs": [
     {
@@ -110,11 +110,13 @@
         },
         {
           "position": 9,
-          "wordId": null,
+          "wordId": "w_b_سكن",
           "textUthmani": "لِّتَسْكُنُوٓا۟",
           "textImlaei": "لِّتَسْكُنُوا",
           "transliteration": "litaskunū",
-          "gloss": "that you may find tranquility"
+          "gloss": "that you may find tranquility",
+          "root": "س ك ن",
+          "lemma": "سكن"
         },
         {
           "position": 10,
@@ -209,33 +211,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_هالك",
-      "w_b_باقي",
-      "w_b_خلود",
-      "w_b_خالد",
-      "w_b_ابد"
+      "w_b_صرخ",
+      "w_b_بكى",
+      "w_b_ضحك",
+      "w_b_فرح",
+      "w_b_حزن"
     ],
-    "sentencePrompt": "Write a short sentence using هالك.",
-    "modelSentence": "كُلُّ شَيْءٍ هَالِكٌ إِلَّا وَجْهَهُ."
+    "sentencePrompt": "Write a short sentence using صرخ.",
+    "modelSentence": "وَهُمْ يَصْطَرِخُونَ فِيهَا."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "كُلُّ شَيْءٍ هَالِكٌ إِلَّا وَجْهَهُ.",
-        "transliteration": "هالك",
-        "translation": "Everything is perishing except His Face.",
+        "arabic": "وَهُمْ يَصْطَرِخُونَ فِيهَا.",
+        "transliteration": "صرخ",
+        "translation": "And they cry out therein.",
         "audio": "audio/phrases/day24_p1.mp3"
       },
       {
-        "arabic": "وَيَبْقَىٰ وَجْهُ رَبِّكَ.",
-        "transliteration": "باقي",
-        "translation": "And the Face of your Lord remains.",
+        "arabic": "فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا.",
+        "transliteration": "بكى",
+        "translation": "Let them laugh a little and weep much.",
         "audio": "audio/phrases/day24_p2.mp3"
       },
       {
-        "arabic": "جَنَّاتِ عَدْنٍ خَالِدِينَ فِيهَا.",
-        "transliteration": "خلود",
-        "translation": "Gardens of Eden, abiding therein.",
+        "arabic": "فَضَحِكَتْ.",
+        "transliteration": "ضحك",
+        "translation": "Then she laughed.",
         "audio": "audio/phrases/day24_p3.mp3"
       }
     ]

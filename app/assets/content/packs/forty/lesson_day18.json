@@ -8,31 +8,31 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_ورث",
-    "w_b_وصية",
-    "w_b_دين_2",
-    "w_b_قرض",
-    "w_b_رهن",
-    "w_b_امانة",
-    "w_b_ادى",
-    "w_b_خان",
-    "w_b_خيانة",
-    "w_b_عهد",
-    "w_b_ميثاق",
-    "w_b_وعد",
-    "w_b_وعد_2",
-    "w_b_اوفى",
-    "w_b_عقد",
-    "w_b_يمين",
-    "w_b_حلف",
-    "w_b_نذر",
-    "w_b_نذر_2",
-    "w_b_صدق",
-    "w_b_كذب",
-    "w_b_نفاق",
     "w_b_منافق",
     "w_b_رياء",
-    "w_b_سمعة"
+    "w_b_سمعة",
+    "w_b_كبر",
+    "w_b_متكبر",
+    "w_b_تواضع",
+    "w_b_خفض",
+    "w_b_ذل",
+    "w_b_عزة",
+    "w_b_كرامة",
+    "w_b_حياء",
+    "w_b_عفة",
+    "w_b_غض",
+    "w_b_ستر",
+    "w_b_حفظ",
+    "w_b_حافظ",
+    "w_b_رقيب",
+    "w_b_حفيظ",
+    "w_b_وكيل",
+    "w_b_حسب",
+    "w_b_كفى",
+    "w_b_توكل",
+    "w_b_يقين",
+    "w_b_ايقن",
+    "w_b_شك"
   ],
   "ayahs": [
     {
@@ -193,33 +193,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_ورث",
-      "w_b_وصية",
-      "w_b_دين_2",
-      "w_b_قرض",
-      "w_b_رهن"
+      "w_b_منافق",
+      "w_b_رياء",
+      "w_b_سمعة",
+      "w_b_كبر",
+      "w_b_متكبر"
     ],
-    "sentencePrompt": "Write a short sentence using ورث.",
-    "modelSentence": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ."
+    "sentencePrompt": "Write a short sentence using منافق.",
+    "modelSentence": "إِنَّ الْمُنَافِقِينَ فِي الدَّرْكِ الْأَسْفَلِ."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ.",
-        "transliteration": "ورث",
-        "translation": "And Sulayman inherited Dawud.",
+        "arabic": "إِنَّ الْمُنَافِقِينَ فِي الدَّرْكِ الْأَسْفَلِ.",
+        "transliteration": "منافق",
+        "translation": "Indeed the hypocrites are in the lowest depths.",
         "audio": "audio/phrases/day18_p1.mp3"
       },
       {
-        "arabic": "مِنْ بَعْدِ وَصِيَّةٍ.",
-        "transliteration": "وصية_r",
-        "translation": "After a bequest.",
+        "arabic": "الَّذِينَ هُمْ يُرَاءُونَ.",
+        "transliteration": "رياء",
+        "translation": "Those who make show.",
         "audio": "audio/phrases/day18_p2.mp3"
       },
       {
-        "arabic": "مِنْ بَعْدِ وَصِيَّةٍ يُوصِي بِهَا أَوْ دَيْنٍ.",
-        "transliteration": "دين_debt",
-        "translation": "After a bequest he makes or a debt.",
+        "arabic": "سمعة",
+        "transliteration": "سمعة",
+        "translation": "reputation-seeking",
         "audio": "audio/phrases/day18_p3.mp3"
       }
     ]

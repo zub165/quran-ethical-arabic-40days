@@ -8,23 +8,6 @@
     "speaking.guided"
   ],
   "wordIds": [
-    "w_b_اسير",
-    "w_b_ضيف",
-    "w_b_جار",
-    "w_b_صاحب",
-    "w_b_صديق",
-    "w_b_عدو",
-    "w_b_اخ",
-    "w_b_اخت",
-    "w_b_اب",
-    "w_b_ام",
-    "w_b_والد",
-    "w_b_والدة",
-    "w_b_ابن",
-    "w_b_ابنة",
-    "w_b_ولد",
-    "w_b_اهل",
-    "w_b_ال",
     "w_b_زوج",
     "w_b_زوجة",
     "w_b_نكاح",
@@ -32,7 +15,24 @@
     "w_b_عدة",
     "w_b_مهر",
     "w_b_رحم",
-    "w_b_ميراث"
+    "w_b_ميراث",
+    "w_b_ورث",
+    "w_b_وصية",
+    "w_b_قرض",
+    "w_b_رهن",
+    "w_b_امانة",
+    "w_b_ادى",
+    "w_b_خان",
+    "w_b_خيانة",
+    "w_b_عهد",
+    "w_b_ميثاق",
+    "w_b_وعد",
+    "w_b_اوفى",
+    "w_b_عقد",
+    "w_b_يمين",
+    "w_b_حلف",
+    "w_b_نذر",
+    "w_b_نفاق"
   ],
   "ayahs": [
     {
@@ -161,33 +161,33 @@
   ],
   "writing": {
     "traceWordIds": [
-      "w_b_اسير",
-      "w_b_ضيف",
-      "w_b_جار",
-      "w_b_صاحب",
-      "w_b_صديق"
+      "w_b_زوج",
+      "w_b_زوجة",
+      "w_b_نكاح",
+      "w_b_طلاق",
+      "w_b_عدة"
     ],
-    "sentencePrompt": "Write a short sentence using اسير.",
-    "modelSentence": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا."
+    "sentencePrompt": "Write a short sentence using زوج.",
+    "modelSentence": "وَخَلَقَ مِنْهَا زَوْجَهَا."
   },
   "speaking": {
     "phrases": [
       {
-        "arabic": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا.",
-        "transliteration": "اسير",
-        "translation": "They give food, despite loving it, to the needy, the orphan, and the captive.",
+        "arabic": "وَخَلَقَ مِنْهَا زَوْجَهَا.",
+        "transliteration": "زوج",
+        "translation": "And created from it its mate.",
         "audio": "audio/phrases/day17_p1.mp3"
       },
       {
-        "arabic": "هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ.",
-        "transliteration": "ضيف",
-        "translation": "Has the story of Ibrahim's guests reached you?",
+        "arabic": "زوجة",
+        "transliteration": "زوجة",
+        "translation": "wife",
         "audio": "audio/phrases/day17_p2.mp3"
       },
       {
-        "arabic": "وَالْجَارِ ذِي الْقُرْبَىٰ.",
-        "transliteration": "جار",
-        "translation": "And the near neighbor.",
+        "arabic": "فَانْكِحُوا مَا طَابَ لَكُمْ.",
+        "transliteration": "نكاح",
+        "translation": "Then marry those that please you.",
         "audio": "audio/phrases/day17_p3.mp3"
       }
     ]

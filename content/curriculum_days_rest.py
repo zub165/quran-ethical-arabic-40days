@@ -1,5 +1,162 @@
 """Days 5–40 lemma banks and daily-loop metadata."""
 
+from __future__ import annotations
+
+import json
+import re
+import urllib.request
+from pathlib import Path
+
+_HARAKAT = re.compile(r"[\u064B-\u065F\u0670\u06D6-\u06ED]")
+_ROOT = Path(__file__).resolve().parent
+
+
+def _bare(text: str) -> str:
+    t = _HARAKAT.sub("", text or "")
+    t = (
+        t.replace("ٱ", "ا")
+        .replace("أ", "ا")
+        .replace("إ", "ا")
+        .replace("آ", "ا")
+        .replace("ة", "ه")
+        .replace("ى", "ي")
+        .replace("ؤ", "و")
+        .replace("ئ", "ي")
+        .replace("ـ", "")
+        .replace(" ", "")
+    )
+    if t.startswith("ال"):
+        t = t[2:]
+    return t
+
+
+def _existing_bares() -> set[str]:
+    seen: set[str] = set()
+    day1 = _ROOT / "packs" / "day1" / "words.json"
+    if day1.exists():
+        for word in json.loads(day1.read_text(encoding="utf-8")):
+            seen.add(_bare(word.get("lemmaImlaei") or word.get("lemma") or ""))
+    return {item for item in seen if item}
+
+
+def _http_json(url: str) -> dict:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "QuranEthicalArabic/1.0 (curriculum builder)",
+            "Accept": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as res:
+        return json.loads(res.read().decode("utf-8"))
+
+
+def _ayahs40_candidates() -> list[tuple[str, str, str, str]]:
+    path = _ROOT / "source" / "ayahs40.json"
+    if not path.exists():
+        return []
+    out: list[tuple[str, str, str, str]] = []
+    ayahs = json.loads(path.read_text(encoding="utf-8"))
+    for ayah in ayahs.values():
+        ref = ayah.get("verseKey") or "curriculum"
+        for word in ayah.get("words") or []:
+            lemma = (word.get("textUthmani") or word.get("textImlaei") or "").strip()
+            imlaei = (word.get("textImlaei") or lemma).strip()
+            gloss = (word.get("gloss") or "").strip() or imlaei
+            if lemma and imlaei:
+                out.append((lemma, imlaei, gloss, ref))
+    return out
+
+
+def _quran_com_candidates() -> list[tuple[str, str, str, str]]:
+    cache = _ROOT / "source" / "quran_wordforms.json"
+    if cache.exists():
+        raw = json.loads(cache.read_text(encoding="utf-8"))
+        return [tuple(item) for item in raw]  # type: ignore[misc]
+    out: list[tuple[str, str, str, str]] = []
+    for chapter in range(1, 115):
+        page = 1
+        while True:
+            url = (
+                "https://api.quran.com/api/v4/verses/by_chapter/"
+                f"{chapter}?language=en&words=true"
+                "&word_fields=text_uthmani,text_imlaei,translation"
+                f"&per_page=50&page={page}"
+            )
+            try:
+                payload = _http_json(url)
+            except Exception:
+                return out
+            for verse in payload.get("verses") or []:
+                ref = verse.get("verse_key") or f"{chapter}"
+                for word in verse.get("words") or []:
+                    if word.get("char_type_name") not in (None, "word"):
+                        continue
+                    lemma = (word.get("text_uthmani") or word.get("text") or "").strip()
+                    imlaei = (word.get("text_imlaei") or lemma).strip()
+                    translation = word.get("translation") or {}
+                    gloss = (translation.get("text") or "").strip() or imlaei
+                    if lemma and imlaei:
+                        out.append((lemma, imlaei, gloss, ref))
+            pagination = payload.get("pagination") or {}
+            nxt = pagination.get("next_page")
+            if not nxt:
+                break
+            page = int(nxt)
+    if out:
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps(out, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out
+
+
+def _fill_unique_quran_words(rows: list, seen_ids: set[str], target: int = 800) -> None:
+    seen_bare = _existing_bares()
+    for row in rows:
+        seen_bare.add(_bare(row[2] if len(row) > 2 else row[1]))
+    candidates = _quran_com_candidates()
+    if len(candidates) < (target - len(rows)):
+        candidates.extend(_ayahs40_candidates())
+    rank = 1500
+    for lemma, imlaei, gloss, ref in candidates:
+        if len(rows) >= target:
+            break
+        key = _bare(imlaei or lemma)
+        if not key or key in seen_bare or len(key) < 2:
+            continue
+        id_ = f"w_u_{key}"
+        n = 2
+        while id_ in seen_ids:
+            id_ = f"w_u_{key}_{n}"
+            n += 1
+        seen_ids.add(id_)
+        seen_bare.add(key)
+        meaning = gloss[0].upper() + gloss[1:] if gloss else imlaei
+        if not meaning.endswith("."):
+            meaning += "."
+        rows.append(
+            _w(
+                id_,
+                lemma,
+                _bare(imlaei) or imlaei,
+                "—",
+                "—",
+                "word",
+                "foundations",
+                gloss,
+                meaning,
+                lemma,
+                gloss,
+                ref,
+                rank,
+            )
+        )
+        rank += 1
+    if len(rows) < target:
+        raise RuntimeError(
+            f"Need {target} unique lemmas, only built {len(rows)}. "
+            "Check Quran.com access or ayah source data."
+        )
+
 
 def fill(DAYS_META, EXTRA_WORDS, meta):
     def add(day, theme, title, ayah, output, words, trace, prompt, model, phrases):
@@ -7,7 +164,7 @@ def fill(DAYS_META, EXTRA_WORDS, meta):
         meta(day, theme, title, ayah, output, trace, prompt, model, phrases)
 
     add(
-        5, "Speech ethics and truth", "Know One Another", "49:13",
+        5, "Honor and knowing one another", "Know One Another", "49:13",
         "Learn identity, honor, and knowing one another",
         [
             ("w_khalaqa", "خَلَقَ", "خلق", "خ ل ق", "فَعَلَ", "verb", "truth", "He created", "To create.", "خَلَقَ الْإِنْسَانَ.", "He created the human.", ["49:13"], 26),
@@ -813,6 +970,7 @@ def _eight_hundred():
 '''
     rows = []
     seen = set()
+    seen_bares = _existing_bares()
     for line in raw.strip().splitlines():
         parts = [p.strip() for p in line.split("|")]
         while parts and parts[-1] == "":
@@ -828,7 +986,10 @@ def _eight_hundred():
             exg = gloss
         if ref == "—":
             ref = "curriculum"
-        key = imlaei
+        key = _bare(imlaei or lemma_plain)
+        if not key or key in seen_bares:
+            continue
+        seen_bares.add(key)
         n = 1
         id_ = f"w_b_{imlaei}"
         while id_ in seen:
@@ -837,35 +998,6 @@ def _eight_hundred():
         seen.add(id_)
         lemma = lemma_plain
         rows.append(_w(id_, lemma, imlaei, root, pattern, pos, "foundations", gloss, meaning, example, exg, ref, 200 + len(rows), "production" if len(rows) % 7 == 0 else "recognition"))
-    # Pad or trim to 800
     if len(rows) < 800:
-        # duplicate with unique ids as review cards using extra high-frequency particles
-        extras = [
-            ("من", "من", "—", "—", "particle", "from", "From.", "مِنَ اللَّهِ.", "From Allah.", "1:1"),
-            ("الى", "الى", "—", "—", "particle", "to", "To.", "إِلَى اللَّهِ.", "To Allah.", "2:156"),
-            ("على", "على", "—", "—", "particle", "upon", "Upon.", "عَلَى اللَّهِ.", "Upon Allah.", "3:122"),
-            ("في", "في", "—", "—", "particle", "in", "In.", "فِي سَبِيلِ اللَّهِ.", "In the way of Allah.", "2:154"),
-            ("عن", "عن", "—", "—", "particle", "from; about", "From or about.", "عَنِ الْمُنْكَرِ.", "From wrong.", "3:104"),
-            ("مع_r", "مع", "—", "—", "particle", "with", "With.", "مَعَ الصَّابِرِينَ.", "With the patient.", "2:153"),
-            ("هذا", "هذا", "—", "—", "pronoun", "this", "This.", "هٰذَا الْكِتَابُ.", "This Book.", "2:2"),
-            ("ذلك", "ذلك", "—", "—", "pronoun", "that", "That.", "ذٰلِكَ الْكِتَابُ.", "That is the Book.", "2:2"),
-            ("الذي", "الذي", "—", "—", "pronoun", "who; which", "Who or which.", "الَّذِي خَلَقَ.", "Who created.", "2:21"),
-            ("هو", "هو", "—", "—", "pronoun", "he", "He.", "هُوَ اللَّهُ.", "He is Allah.", "112:1"),
-            ("هم", "هم", "—", "—", "pronoun", "they", "They.", "هُمْ يُوقِنُونَ.", "They are certain.", "2:4"),
-            ("نحن", "نحن", "—", "—", "pronoun", "we", "We.", "نَحْنُ نَقُصُّ.", "We relate.", "12:3"),
-            ("انا", "انا", "—", "—", "pronoun", "I", "I.", "إِنَّنِي أَنَا اللَّهُ.", "Indeed I am Allah.", "20:14"),
-            ("انت", "انت", "—", "—", "pronoun", "you", "You.", "إِنَّكَ أَنْتَ الْعَلِيمُ.", "Indeed You are the Knowing.", "2:32"),
-            ("كل", "كل", "ك ل ل", "فُعْل", "noun", "all; every", "All or every.", "كُلُّ نَفْسٍ.", "Every soul.", "3:185"),
-            ("بعض", "بعض", "ب ع ض", "فَعْل", "noun", "some", "Some.", "بَعْضُكُمْ لِبَعْضٍ.", "Some of you to others.", "2:36"),
-            ("غير", "غير", "غ ي ر", "فَعْل", "noun", "other than", "Other than.", "غَيْرِ الْمَغْضُوبِ.", "Other than those who earned anger.", "1:7"),
-            ("مثل", "مثل", "م ث ل", "فَعَل", "noun", "like; example", "Like or a parable.", "مَثَلُهُمْ كَمَثَلِ.", "Their example is like.", "2:17"),
-            ("شيء", "شيء", "ش ي أ", "فَعْل", "noun", "thing", "A thing.", "عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ.", "Able to do all things.", "2:20"),
-            ("امر_كل", "امر", "أ م ر", "فَعْل", "noun", "matter", "A matter.", "وَإِلَيْهِ يُرْجَعُ الْأَمْرُ كُلُّهُ.", "To Him the whole matter returns.", "11:123"),
-        ]
-        i = 0
-        while len(rows) < 800:
-            lemma_plain, imlaei, root, pattern, pos, gloss, meaning, example, exg, ref = extras[i % len(extras)]
-            id_ = f"w_pad_{len(rows)}_{imlaei}"
-            rows.append(_w(id_, lemma_plain, imlaei, root, pattern, pos, "foundations", gloss, meaning, example, exg, ref, 900 + len(rows)))
-            i += 1
+        _fill_unique_quran_words(rows, seen, 800)
     return rows[:800]
